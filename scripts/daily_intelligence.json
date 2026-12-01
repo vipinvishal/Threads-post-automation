@@ -1,109 +1,96 @@
 {
-  "date_ist": "2026-12-01",
-  "generated_at": "2026-11-30T22:44:24.861336+00:00",
-  "signal_count": 29,
+  "date_ist": "2026-12-02",
+  "generated_at": "2026-12-01T20:22:12.827558+00:00",
+  "signal_count": 26,
   "signals": [
     {
-      "id": "hn-50701252",
+      "id": "hn-50716345",
       "source": "hacker_news",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "published_at": "2026-11-30T15:41:36+00:00",
-      "excerpt": "Hacker News: 439 points and 575 comments.",
-      "signal_score": 1301.5,
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "published_at": "2026-12-01T15:41:50+00:00",
+      "excerpt": "Hacker News: 368 points and 269 comments.",
+      "signal_score": 771.5,
       "community_metrics": {
-        "points": 439,
-        "comments": 575
+        "points": 368,
+        "comments": 269
       }
     },
     {
-      "id": "hn-50699217",
+      "id": "hn-50712416",
       "source": "hacker_news",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev",
-      "published_at": "2026-11-30T13:00:19+00:00",
-      "excerpt": "Hacker News: 456 points and 147 comments.",
-      "signal_score": 676.5,
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api",
+      "published_at": "2026-12-01T08:51:47+00:00",
+      "excerpt": "Hacker News: 496 points and 165 comments.",
+      "signal_score": 743.5,
       "community_metrics": {
-        "points": 456,
-        "comments": 147
+        "points": 496,
+        "comments": 165
       }
     },
     {
-      "id": "hn-50703563",
+      "id": "hn-50718402",
       "source": "hacker_news",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
-      "published_at": "2026-11-30T18:11:45+00:00",
-      "excerpt": "Hacker News: 158 points and 137 comments.",
-      "signal_score": 363.5,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "published_at": "2026-12-01T17:52:30+00:00",
+      "excerpt": "Hacker News: 260 points and 138 comments.",
+      "signal_score": 467.0,
       "community_metrics": {
-        "points": 158,
-        "comments": 137
+        "points": 260,
+        "comments": 138
       }
     },
     {
-      "id": "hn-50705136",
+      "id": "hn-50717029",
       "source": "hacker_news",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net",
-      "published_at": "2026-11-30T19:48:01+00:00",
-      "excerpt": "Hacker News: 178 points and 73 comments.",
-      "signal_score": 287.5,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "published_at": "2026-12-01T16:27:59+00:00",
+      "excerpt": "Hacker News: 244 points and 104 comments.",
+      "signal_score": 400.0,
       "community_metrics": {
-        "points": 178,
-        "comments": 73
+        "points": 244,
+        "comments": 104
       }
     },
     {
-      "id": "hn-50702171",
+      "id": "hn-50713581",
       "source": "hacker_news",
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "published_at": "2026-11-30T16:45:17+00:00",
-      "excerpt": "Hacker News: 121 points and 18 comments.",
-      "signal_score": 148.0,
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev",
+      "published_at": "2026-12-01T11:29:50+00:00",
+      "excerpt": "Hacker News: 179 points and 83 comments.",
+      "signal_score": 303.5,
       "community_metrics": {
-        "points": 121,
-        "comments": 18
+        "points": 179,
+        "comments": 83
       }
     },
     {
-      "id": "hn-50698780",
+      "id": "hn-50715415",
       "source": "hacker_news",
-      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-      "url": "https://github.com/0xSufi/fieldforge",
-      "published_at": "2026-11-30T12:05:44+00:00",
-      "excerpt": "Hacker News: 89 points and 14 comments.",
-      "signal_score": 110.0,
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io",
+      "published_at": "2026-12-01T14:24:52+00:00",
+      "excerpt": "Hacker News: 44 points and 17 comments.",
+      "signal_score": 69.5,
       "community_metrics": {
-        "points": 89,
-        "comments": 14
+        "points": 44,
+        "comments": 17
       }
     },
     {
-      "id": "hn-50703208",
-      "source": "hacker_news",
-      "title": "Compare AI models side by side in a spreadsheet format",
-      "url": "https://gentable.ai",
-      "published_at": "2026-11-30T17:47:14+00:00",
-      "excerpt": "Hacker News: 40 points and 11 comments.",
-      "signal_score": 56.5,
-      "community_metrics": {
-        "points": 40,
-        "comments": 11
-      }
-    },
-    {
-      "id": "ad5ffcfa82c4",
+      "id": "2fbee24bfd23",
       "source": "exa_news",
-      "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed",
-      "published_at": "2026-11-30T12:00:18.000Z",
-      "excerpt": "November 30, 2026\n\n...\n\nSummary\n\nMistral Multimodal Embed, aka Clipstral, is a powerful 1.2B-parameter open-weight multimodal model that unifies images, videos, and multilingual text into a shared embedding space, outperforming larger models in zero-shot image and video retrieval and classification. It handles native-resolution inputs and arbitrarily long text in multiple languages, while optimizing for accuracy, latency, and efficiency, with weights and code available on Hugging Face. Ideal for search, classification, and dataset curation, it offers fast inference and flexible deployment for real-world applications.\n\nToday, we're releasing Mistral Multimodal Embed, aka Clipstral, an open-weight model that embeds images, videos and multilingual text into one shared embedding space. At 1.2B parameters, it delivers the strongest image and video retrieval performance among open-weight multimodal models with up to 4B parameters for image and video retrieval.\n\nClipstral processes images and video clips at their native resolution and aspect ratio, as well as multilingual text of any length. It pushes the Pareto frontier of accuracy versus model size and latency. The weights and the inference code are available on Hugging Face under the Apache 2.0 licence, together with the technical report.\n\n...\n\n## Benchmark results\n\nWe compare Clipstral with 14 open-weight encoders under a unified protocol: 37 benchmarks covering image retrieval, image classification, video retrieval and video classification, each model evaluated at its best input resolution and transform.\n\nClipstral has 1.24B parameters: a 409M vision transformer, a 50M spatio-temporal encoder for video and a 783M text encoder. No smaller open model scores higher on both image and video retrieval and classification. Among larger models, only Qwen3-VL-Embedding (8B in retrieval, 2B and 8B in video classification) and PE-Core-G (image classification) score higher. The plot below compares Clipstral to the four other best-performing models with up to 4B parameters on image and video retrieval and classification.\n\n...\n\n## Technical contributions\n\nSeveral design choices combine to produce these results. Each is described and tested in the technical report.\n\n1. Native-resolution vision encoder. The vision encoder, or vision tower is a ViT with 2D rotary position embeddings that processes any image size and aspect ratio, and max-pools its patch tokens into one embedding. We train on images and videos from low to high resolutions, at their native aspect ratio. The model never specialises in one resolution, which is why performance is consistent from 224 to 1036 px.\n2. A spatio-temporal encoder. For video, each frame goes through the same ViT independently, then a lightweight 4-layer transformer with 3D rotary embeddings attends jointly to all patches of all frames. Any location in one frame can interact with any location in another frame, at a fraction of the cost of running full space–time attention through the whole network.\n3. A long-context, multilingual text tower. Text is embedded by a causal transformer with a 131k-entry multilingual tokenizer and no fixed context limit. The embedding is extracted from the final token.\n4. Two-stage contrastive training. The vision and text towers are first trained contrastively on image–text pairs. A video stage then aligns the from-scratch spatio-temporal encoder before fine-tuning the whole model on a mix of image and video samples. Video training even improves image performance, rather than harming it.",
+      "title": "Amazon’s Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained",
+      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "published_at": "2026-12-01T17:45:06.000Z",
+      "excerpt": "Published: December 01, 2026\n\n...\n\n## Trainium3SR: built for faster, more power-efficient AI inference\n\nWhen an AI model answers, it works in two phases. The first phase is called prefill, where the model reads your entire prompt and builds a working memory of the conversation. Prefill is compute intensive, so it runs well on Trainium3’s high compute capacity. The second phase is called decode, where the model generates its response one token at a time.\n\nDecode is different: for every new token that’s generated, the chip has to read all of the model’s weights from memory, so its speed depends on how fast you can move data. That data movement is the bottleneck. High-end AI chips use high-bandwidth memory (HBM) to move data quickly, but even the fastest HBM limits how fast a model can generate tokens. On-chip memory, called static random-access memory ( SRAM), largely removes that bottleneck.\n\nThat’s why we built Trainium3SR: a new system with a specialized SRAM-based chip that works alongside Trainium3. Trainium3 handles prefill, and the new chip takes over the decode step, speeding up token generation significantly. It all runs on one fully integrated inference stack: two chips, one high-speed scale-out network, and one software development kit (SDK) tying it all together. Because the whole stack is integrated, Amazon can optimize inference in entirely new ways. \n\n## Ergo shows what that speed looks like\n\nAmazon’s new Ergo model, also announced today, shows what Trainium3SR makes possible. Ergo is an agentic reasoning model built for coding and software engineering. On Trainium3 alone, it runs at more than 400 output tokens per second, while models with similar capabilities generally run at less than half that speed. On Trainium3 and Trainium3SR together, Ergo reaches up to 2,200 output tokens per second, nearly 5x Ergo’s already industry-leading standard speed and a record for a model in its class.\n\nTrainium3SR is available today in limited preview, with more capacity to be added over the next few months. Over time, Amazon will optimize more models in Amazon Bedrock to run on Trainium3SR, including models from its partners.\n\nRead more about Amazon Ergo.\n\n...\n\n## Trainium4: ahead of early performance goals\n\nWhile Trainium3SR speeds up inference today, Trainium4 is designed to push both training and inference performance further. When Amazon announced Trainium4 in December 2025, it set a goal of at least 6x the compute and 4x the memory bandwidth of Trainium3. Trainium4 is now on track for 10x the compute, 5x the memory bandwidth, and 2x the memory capacity of Trainium3.\n\nFor customers, that means faster training and inference, along with meaningful reductions in cost and energy per token. Trainium4 also introduces a new quantization technique called Computed Permutation Trellis Coding (CPTC), which delivers higher precision than industry-standard data types. CPTC also shrinks the key-value (KV) cache, the working memory a model keeps for each conversation. In Amazon’s testing, it cut the KV cache by 3.5x while preserving model quality, letting customers serve more users on the same hardware, lowering cost per inference.\n\nA new way of designing chips helped Trainium4 exceed its goals. Amazon built an in-house system that lets teams of AI agents work alongside the tools engineers use to design and test chips. ... Today’s chips are\n\n...\n\nTrainium4 will be available in the second half of 2027.",
       "signal_score": 14.0,
       "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
+        "query": "AI systems GPU serving quantization research release",
         "rank": 1
       }
     },
@@ -121,16 +108,81 @@
       }
     },
     {
-      "id": "a37f7e0f7895",
+      "id": "14f3d097f25b",
       "source": "exa_news",
-      "title": "Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device - DEV Community",
-      "url": "https://dev.to/vahana/introducing-vahana-run-moe-models-bigger-than-your-gpu-with-the-same-bits-on-every-device-4d67",
-      "published_at": "2026-11-29T17:09:57.000Z",
-      "excerpt": "Posted on Nov 29 \n\n# Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device \n\nMy 4 GB laptop GPU runs a 30-billion-parameter model faster than llama.cpp, and the same laptop's CPU can check every answer bit for bit. This post introduces the engine that does it: Vahana, open source under Apache-2.0.\n\nReal output, unedited, waits sped up: Qwen3-30B 4-bit answers on the laptop's RTX 3050 Ti (4 GB) and writes a receipt; then `vahana verify` recomputes every token's logits on the CPU and says PASS.\n\n## The problem: big MoE models, small GPUs, and answers that don't reproduce \n\nMixture-of-Experts models like Qwen3-30B-A3B, Mixtral or DeepSeek-V2 are huge on disk but only use a few experts per token. That makes them a good fit for ordinary hardware: keep attention and the most-used experts on the GPU, and the rest in RAM or on disk.\n\nThe catch is that once a model is split across a GPU and a CPU, the arithmetic is split too. GPU kernels and CPU kernels add numbers in different orders, so they round differently, and the output depends on where each expert happened to run. The same is true of batching: in most engines, a request's output changes with the requests batched around it (I measured this in my previous post).\n\nVahana's answer to both is the same: fix the arithmetic, everywhere.\n\n## What Vahana guarantees \n\nThe same request gives bit-identical tokens and logits regardless of:\n\n- the machine: a CPU-only laptop and an H100 agree bit for bit, on Linux, Windows and macOS, on AVX-512, AVX2, ARM NEON or plain C;\n- where the weights live: GPU, the GPU expert cache, RAM, or streamed from disk;\n- what else is running: batching, continuous batching in the server, padding, speculative decoding, prefill vs decode.\n\nNot \"close\". The same bits. Every rule in the next section exists to make that true.\n\n## How: one arithmetic rule, implemented twice \n\nEvery dot product follows one rule: 16 fp32 FMA lanes accumulate in ascending order, a fixed reduction tree combines them, and bf16 rounding happens at the same points. That rule is implemented identically in C++ (AVX-512, AVX2, NEON, scalar) and in Triton for NVIDIA GPUs, so an expert gives the same bits on either device. Kernels reduce each row in an order that depends only on that row, so batch neighbours and padding can't move a rounding.\n\nFor 4-bit checkpoints, the product of a 4-bit weight and its group scale is exact in fp32, so the same rule carries over unchanged.\n\n## Receipts: verifiable answers \n\nBecause the bits don't depend on the machine, an answer can be checked by anyone with the same weights:\n\n...\n\n```\n\nA receipt records the prompt's token ids, the decoding settings, a fingerprint of the weights, the output tokens, and a SHA-256 of every step's logits. `vahana verify` recomputes all of it in one teacher-forced pass and passes only on an exact match. There is no tolerance. In the GIF, 48 tokens of Qwen3-30B check in 8.3 s on the laptop CPU.\n\n## Does exactness cost speed? I measured it \n\nAgainst llama.cpp (b12494, Q4_K_M) on the same machines, each engine at its own tuned best setting, alternating runs:\n\n- Laptop, RTX 3050 Ti 4 GB, Qwen3-30B 4-bit: decode 1.57× faster on five real prompts (15.3 vs 9.7 tok/s) and 1.86× on the benchmark text (21.4 vs 11.6 tok/s); first token 2.8× sooner (2.9 vs 8.2 s).\n- Free Colab T4: decode 1.96× on the benchmark text and 1.65× on real prompts; first token 3.4× sooner.\n- 16 GB Apple M4 (Vahana on the CPU, llama.cpp on Metal): decode 1.98× on the benchmark text and 5.4× on real prompts; first token 1.9× sooner.\n- Mixtral-8x7B on a T4: decode about level; first token 2.0× sooner.\n- Plain 2-core CPU (Kaggle), no GPU: llama.cpp is about 3.5× faster (7.91 vs 2.21 tok/s). llama.cpp's int8 dot products handle many weights per instruction; a fixed fp32 order can't.\n\nQuality, against the bf16 original on WikiText-2: the 4-bit checkpoint Vahana runs has a mean KL divergence of 0.065, vs 0.093 for Q4_K_M (both scored with llama.cpp's own statistics).\n\nOn a server: DeepSeek-Coder-V2 236B (438 GB) runs at 7.49 tok/s with a 16 GB GPU budget, and Qwen3-30B-A3B serves 64 requests at once at 130 tok/s aggregate, with every response bit-identical to running it alone. On the GPU, exactness costs +1.8% per decode step.\n\nEvery number above comes from a pre-registered experiment in the repo, including the bars it missed. The sources: docs/benchmarks.md, experiments/v15_decode, experiments/v15_quality, and the one-command reproduction in experiments/reproduce.\n\n## Which models \n\n18 MoE families pass the exactness selftest. Real checkpoints are validated for Mixtral, DeepSeek-V2 (Lite and 236B), Qwen1.5-MoE, Qwen3-MoE, Qwen3.5-MoE and OLMoE; DeepSeek-V3, GLM-4-MoE, MiniMax-M2, gpt-oss (bf16 experts) and others are validated on the real architecture with tiny weights. Not yet supported: MXFP4 and FP8 checkpoints, Llama 4, DBRX. One NVIDIA GPU or none; Macs run on the CPU.",
-      "signal_score": 14.0,
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "excerpt": "Advancing the Enterprise Open Model Frontier With Nemotron 4 Super NVIDIA Nemotron 4 is a family of open, frontier multimodal models built for long-running coding and knowledge work agents, spanning complex planning, specialized workflows and high-volume routine tasks. Organizations can use Nemotron open models, training datasets, tools and techniques to post-train their own models while keeping data private and running on their preferred infrastructure.\n\nThe Nemotron 4 open model family features a new architecture that keeps agents running fast as context grows and serves more users per GPU. Nemotron 4 Super will be the first model to debut, followed by Ultra and Lightning models — each right-sized for optimal accuracy, performance and compute flexibility. Nemotron 4 Super achieves up to 5x higher throughput across coding, math and multilingual benchmarks.\n\nNVIDIA partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce have reported accuracy gains of up to 60% and up to 3x faster inference by post-training Nemotron models with their data.\n\n...\n\nPowering Fast Applications and Agents With NVIDIA Nemotron 3.5 Decision Available later this month, Nemotron 3.5 Decision is the first decision model in the Nemotron open model family. Developers can use and post-train with Nemotron 3.5 Decision in a system of models to make fast, accurate choices from a defined set of options.\n\nNemotron 3.5 Decision is a compact 8-billion-parameter model, which enables developers to build responsive, accurate applications and agents that keep operating costs in check when making judgments such as how to classify a document or ticket, which model or tool to select, or whether a proposed action meets defined criteria. It also evaluates when to escalate to a larger model or person for deeper reasoning on complex decisions.\n\nDevelopers can post-train Nemotron 3.5 Decision on examples from their own workflows to adapt it for their requirements. Open weights let organizations run the model on premises or in the",
+      "signal_score": 13.0,
+      "community_metrics": {
+        "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 2
+      }
+    },
+    {
+      "id": "714deed32cb3",
+      "source": "exa_news",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published_at": "2026-12-01T15:56:55.000Z",
+      "excerpt": "Published December 1, 2026 \n\n allenai\n\nToday we’re releasing DR Tulu 2, a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments.\n\nWith just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks.\n\nAverage accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer.\n\nDR Tulu 2 is the second of four releases as part of our Beyond the Model event, a week of fully open research releases to enable greater transparency and accountability in AI.\n\nTraining DR agents today is expensive and difficult to scale. Reinforcement learning (RL) for these agents requires training questions with grading criteria, as well as a search environment—a corpus of candidate documents to search from, and a retriever that executes the agent’s queries to bring back results. Today, the search environment during training is typically outsourced to commercial web search APIs, introducing high costs, rate limits, and dependencies on third-party services that challenge training agents on longer, more complex research tasks—to the point where these third-party APIs become the bottleneck, not training compute. Creating diverse training data grounded in specific documents of interest, such as finance or science, instead of only general web search questions, presents another challenge.\n\nIn other agentic tasks such as coding, automatically synthesizing environments has made it possible to scale agent training. We wanted to bring that approach to deep research, so we developed DR-Anything, which lets researchers automatically generate diverse search tasks and simulated search environments they fully own.\n\nStarting with a document collection and a small set of seed questions, DR-Anything builds a local search environment complete with training questions and grading criteria. By moving search offline during training, the framework makes it practical to train agents on more demanding research tasks without incurring costs for web search. It also gives researchers full control over the training environment, as opposed to outsourcing to third-party APIs, enabling principled research on not just taking an environment as given, but designing better training environments to shape the agent. In our experiments, as few as 100 questions were enough to improve an agent’s performance in a new deep research task.\n\nTraining in these simulated environments transfers to searching on the live web with no observed sim-to-real gap. DR-Tulu2-4B outperforms the strongest open DR baseline, Tongyi DeepResearch with a page summarizer, by 9.7 points on average across ten benchmarks spanning general web, financial, and scientific research. It also outperforms a DR agent built with the much larger Nemotron 3 Super 120B-A12B by more than 8 points on average.\n\nWe’re releasing the DR Tulu 2 model weights, methodology, DR-Anything training infrastructure, and simulated environments so researchers and developers can reproduce our training, examine the data, and build environments of their own.\n\n...\n\n## How DR-Anything builds an environment \n\nDR-Anything starts with a document collection and a set of seeds, such as names, facts, or documents users have clicked on. From these inputs, the framework builds three components:\n\nTraining questions and grading criteria. For each seed, a pretrained DR agent searches the collection for related facts and supporting documents. Drawing on this evidence, it generates a training question and either a reference answer for short questions or a grading rubric for longer research reports.\n\nA web-like document collection. Training on supporting documents alone would give agents an unrealistically clean search environment. To better reflect the live web, DR-Anything generates potential search queries for each question, retrieves the top 10 web results for each query, and adds those pages to the collection before training begins.\n\nA search engine. Our environments use BM25, a deliberately weaker, more efficient retriever, which enables us to scale the size of the environment. In fact, we find that training on such a weaker retriever incentivizes stronger information-seeking ability from the agent, compared to a stronger retriever that makes evidence readily available.\n\n...\n\nYou can continue training DR-Tulu2-4B in that environment, just as we did with\n\n...\n\nTo get started, download DR-Tulu2-4B on Hugging Face, explore our training environments and data, and experiment with DR-Anything and our training code.",
+      "signal_score": 13.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 2
+      }
+    },
+    {
+      "id": "012c9b85ba8a",
+      "source": "exa_news",
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
+      "published_at": "2026-12-01T10:00:02.000Z",
+      "excerpt": "Thinking Machines’ Inkling 2 Mini is a 26.4-billion-parameter open weight model that features a new looped transformer architecture that improves reasoning and agentic capabilities while maintaining a small memory footprint. With Unsloth’s recently released 3-bit quantization, people are successfully running it in as little as 16GB VRAM, enabling users to run agents in consumer-grade hardware such as NVIDIA RTX Spark 32GB Windows laptops. Download the original model weights from Hugging Face or Unsloth’s 3-bit checkpoint.",
+      "signal_score": 13.0,
       "community_metrics": {
         "query": "AI systems GPU serving quantization research release",
-        "rank": 1
+        "rank": 2
+      }
+    },
+    {
+      "id": "fe5c8c7c74fd",
+      "source": "exa_news",
+      "title": "Introducing DataRobot TokenGrid: more agents, same GPUs, every token governed | DataRobot Blog",
+      "url": "https://www.datarobot.com/blog/introducing-tokengrid",
+      "published_at": "2026-12-01T13:46:19.000Z",
+      "excerpt": "Today at NVIDIA GTC™ Washington, D.C., we’re introducing DataRobot TokenGrid, an open inference stack powered by NVIDIA Dynamo, designed to turn enterprise AI infrastructure into a unified, governed inference service.\n\n Built for the Dell AI Factory with NVIDIA, TokenGrid brings together two complementary capabilities.\n\nNVIDIA Dynamo optimizes how models run on GPUs. Its distributed inference capabilities improve inference serving efficiency through techniques such as disaggregated serving, KV-cache aware routing and KV-cache management, SLO-driven scaling and orchestration.\n\nDataRobot TokenGrid manages how enterprises consume that inference. It provides a unified way to deploy models, route workloads, allocate capacity, enforce token budgets, and govern inference across agents, applications, and teams.\n\n...\n\nWe tested DataRobot TokenGrid on two agents, serving NVIDIA Nemotron 3.5 Super VL with NVIDIA Dynamo and comparing it to standard vLLM on the same number of GPUs. The first agent we tested was our security agent. Managing and resolving security vulnerabilities (CVEs) is a constant operational burden for enterprise teams; our security agent automates this process to keep our codebase secure. On NVIDIA H100 GPUs with 192 agents running at once, it finished its work 33% sooner and generated 50% more tokens per second. The second agent we tested is a deep research marketing agent, which fans out to as many as 10 sub-agents at a time. This agent utilizes the model on NVIDIA B200 GPUs in a disaggregated configuration. At 32 concurrent agents, a task that took more than 23 minutes on vLLM finished in under five minutes, with 4.6 times the output throughput. In both tests, the advantage grew as more agents ran at once, up to the capacity of the cluster: the point where shared infrastructure is under the most pressure. \n\nActual results will depend on workload mix, hardware costs, utilization, and model requirements. The accompanying technical paper explains the assumptions and methodology.\n\n...\n\nDataRobot TokenGrid is now in private preview, initially targeting self-managed DataRobot deployments on native Kubernetes, with NVIDIA Dynamo-powered serving and validated configurations for NVIDIA H100 and Blackwell GPUs. Red Hat OpenShift will be a fast follow up in December, 2026.",
+      "signal_score": 12.0,
+      "community_metrics": {
+        "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 3
+      }
+    },
+    {
+      "id": "6f39503cbb42",
+      "source": "exa_news",
+      "title": "Now open source: the Oracle Generative AI Multi-Agent Reasoning Orchestrator SDK, an agentic harness for OCI Generative AI and Oracle AI Database 26ai | ai-data-science",
+      "url": "https://blogs.oracle.com/ai-and-datascience/oracle-generative-ai-multi-agent-locus-sdk",
+      "published_at": "2026-12-01T14:03:45.000Z",
+      "excerpt": "December 1, 2026 20 minute read \n\nFederico Kamelhar\n\nDistinguished Engineer, Agentic AI\n\nBy Federico Kamelhar, Distinguished Engineer, Agentic AI, Oracle\n\n...\n\nTeams on Oracle also want all of that where their models and data already are.\n\nOracle has released the Oracle Generative AI Multi-Agent Reasoning Orchestrator SDK as open source. In the rest of this post it goes by its short name, the Oracle Generative AI – Multi-Agent Locus SDK. It is the runtime around the model: one `Agent` class, eight ways to combine agents, tools, memory, retrieval and observability, and an admission gate in front of consequential actions, built first-class for OCI Generative AI and Oracle AI Database 26ai and open to any other provider that speaks the OpenAI API. It installs from PyPI as `locus-sdk`, the code is at github.com/oracle/locus, and the documentation is at locusagents.ai.\n\nWhat an agentic harness is. The model is the smallest part of an agent in production. Around it sits everything that turns a model call into a dependable worker: the loop that plans and calls tools, the tools themselves, memory of past conversations, retrieval over the company’s documents, guardrails on what goes in and out, observability of every step, a way to serve it, and the control that decides whether an action may run at all. That runtime is the harness. Many teams assemble it from a dozen libraries and their own glue; the Oracle Generative AI – Multi-Agent Locus SDK ships it as one piece, with Oracle Cloud as its native home, and the rest of this post walks through it: what a team gets, how one agent grows into a team, the models and the database it runs on, the control layer, and one complete example.\n\nTry it in a minute. One install, one class, one call:\n\n```\npip install \"locus-sdk[oci,oracledb]\"\n```\n\n```\nfrom locus.agent import Agent\n\nagent = Agent(model=\"oci:openai.gpt-5.5\")\nprint(agent.run_sync(\"What is the capital of France?\").text)\n# → Paris\n```\n\nSwap `oci:openai.gpt-5.5` for `openai:gpt-4o`, `openrouter:x-ai/grok-4.7` or an OpenAI-compatible endpoint of your own behind `vllm:` or `ollama:`, and the call does not change. With an OCI profile configured, the examples in the repository run against OCI Generative AI with no further setup.\n\n...\n\n## What the harness gives a team\n\n- One `Agent`, so one thing to learn. A bounded reasoning loop with tools, typed output, termination rules and one stream of events, the same whatever model, provider or shape it runs in. Code written for one agent carries over to a team of them.\n- A control layer, so an agent can be allowed to act under your policy. A consequential call routed through the gate runs only after a policy the team wrote allows it; it can be held for a person or denied; each gate decision lands on a hash-chained audit trail. That is the difference between an agent that advises and one that is allowed to refund, deploy or delete.\n- Your data and models where they already are. OCI Generative AI first, including your own models on a Dedicated AI Cluster; Oracle AI Database 26ai for what the agent looks up, where each conversation is, and what it has learned, under the access controls, auditing and backup the team already runs on that database; one authentication surface, OCI’s own, with no per-provider API keys to manage.\n- The harness around the model, built once for every agent. Tools with one decorator and MCP in both directions; memory with ten checkpoint backends; retrieval over six vector stores with embeddings and rerankers; guardrails on input, output and tool calls; grounding that checks answers against evidence; forty or more typed events for observability and streaming; a FastAPI server and a container image for OKE; skills, playbooks and an evaluation runner.\n- Eight ways to combine agents, so the shape fits the work. Start with one agent. When the work needs more, combine agents in the shape the work already has: a pipeline when steps follow each other or can run at once, an orchestrator when one coordinator should delegate to specialists, a swarm when peers should pick up work from a shared board, a handoff when a case escalates from tier to tier, a graph when the flow has branches and a point where a person decides, a debate when two views and a judge beat one answer, agents across processes when another team’s agent lives elsewhere, and a DeepAgent for long research. The agents never change, only the shape does, and a cognitive router can pick the shape from the task.\n- Built for builders. Dozens of runnable notebooks, a skill so OpenAI Codex can build on the SDK, `locus-sdk` on PyPI for Python 3.11 to 3.14, open source.\n\n...\n\n## Your data stays in Oracle AI Database 26ai\n\nAn agent in production has three kinds of state, and each needs a durable home. Knowledge is what it looks up: policies, runbooks, product documents, stored as vectors, numeric fingerprints of text that let a database find the passages closest in meaning to a question. Threads are its conversations: every step of a run saved as a checkpoint, so a run that pauses for a person, or a process that restarts, picks up exactly where it stopped. Memory is what it has learned across conversations: a customer’s preference, a standing instruction from a manager. The Oracle Generative AI – Multi-Agent Locus SDK keeps all three in Oracle AI Database 26ai, in the same database as the business tables the agent acts on, under the access controls, auditing and backup the team already runs on that database. One `Agent` reaches them through three arguments, and where the text should stay in the database, chunking and embedding can run inside it.\n\n...\n\nStart with OCI transports, the cognitive router, Oracle 26ai RAG and the payment refund gate.",
+      "signal_score": 12.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 3
+      }
+    },
+    {
+      "id": "c69fde650f38",
+      "source": "exa_news",
+      "title": "Scaling Private Research AI with AMD and Liqid",
+      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "excerpt": "Dec 01, 2026\n\nAMD Instinct™ GPUs, AMD EPYC™ processors and open software help research teams run multiple AI models on premises through a single host.\n\nResearch computing centers are built to support demanding science. Increasingly, researchers also need AI to help them work with the information surrounding that science: published literature, instrument logs, lab notebooks, and recorded interviews.\n\nA genomics team may want to extract findings from thousands of papers. A materials science group may need to search experimental records. Another team may want to transcribe interviews and make them searchable. These inference workloads can require several models operating concurrently, with sensitive or unpublished data that must remain under institutional governance.\n\nAMD and Liqid have collaborated to make on-premises AI inference more accessible to research organizations with high-performance GPUs and open software.\n\n### Designing for multiple models\n\nSizing research AI infrastructure starts with understanding the workflow. A single application may use a small model to route requests, a larger model to extract information, another to generate responses and a speech model to process recordings. As more teams adopt AI, infrastructure must be able to scale to support both a wider range of models and more simultaneous requests.\n\nLiqid and AMD address this challenge with a composable solution by connecting GPU expansion chassis with AMD Instinct™ MI350P GPUs to a single Supermicro server, powered by dual AMD EPYC™ 9005 Series processors. Liqid host bus adapters and a PCIe® Gen 5 fabric attach the external GPUs to the host through Liqid GPU Pooling (see Figure 1 below).\n\nFigure 1: Liqid Scale-up Server Architecture\n\nThe intended deployment places one model instance on each GPU, allowing multiple instances and model types to serve requests in parallel. Research centers can add GPU capacity behind the same host, reducing the need to add a complete CPU server for each increment of inference capacity. This approach serves multi-model inference alongside an institution’s existing HPC resources.\n\n### AMD memory capacity and open software\n\nEach AMD Instinct MI350P GPU provides 144 GB of HBM3E memory, enabling supported models and their working data to reside on a single accelerator. This includes appropriately quantized models in the 120-billion-parameter class. Available capacity for KV cache and other runtime needs depends on the model and configuration.\n\nModel fit depends on precision, architecture, context length and concurrency. Selecting the right configuration matters as much as selecting the model itself, particularly for long-context applications and services supporting many users.\n\nAMD EPYC processors provide the host computing foundation, while AMD ROCm™ software supports GPU execution. Liqid uses vLLM on ROCm for language model serving, giving organizations an open software foundation for deploying supported models. The air-cooled PCIe architecture also offers a deployment path for facilities planning AI expansion within their existing infrastructure, subject to power, cooling and rack capacity.\n\n### A shared platform for research workflows\n\nLiqid highlights the utility of this server for shared research workflows in their blog. They describe an illustrative 10-GPU deployment for literature analysis and research data processing. Four GPUs could each host a gpt-oss-120b instance for reasoning and response generation. Three could run Llama 3.3 70B instances for information extraction. The remaining GPUs could support Mistral Small 3.2 for translation and summarization, Llama 3.1 8B for routing, and a Whisper-class model for transcription.\n\nThis example illustrates how a research center could provide several AI services through one host, with model formats and serving software validated for each workload. Retrieval and citation workflows would also require the appropriate document processing, indexing and application components.\n\nRunning these services on premises allows institutions to keep inference and research data within their managed environment. Access controls, logging and data handling policies remain essential parts of the deployment.\n\n### Measured scaling with Liqid UltraStack\n\nLiqid’s published testing reports aggregate output throughput for a 7B-class model of 4,653 tokens per second on one GPU, 44,383 on ten GPUs and approximately 89,000 on twenty GPUs. These results, retrieved from Liqid’s MI350P performance benchmarks page here, used FP4 precision, concurrency of 128 and one model instance per GPU; the throughput test was not latency-gated (see Figure 2 below) 1.\n\nFigure 2: Near-linear performance scaling with GPU count\n\nThe results demonstrate near-linear aggregate throughput scaling for this tested workload. Each model instance executes on its own GPU, avoiding the synchronization required when a model is partitioned across accelerators. The single-host design also avoids an inter-server GPU network for these independent inference instances.\n\n...\n\n1. Unless stated otherwise, AMD has not tested or verified the third-party claims found herein. GD-182a. Results vary by model, precision, prompt and output lengths, concurrency, software versions and system configuration. Measured results extend through 20 GPUs; 30-GPU throughput figures are projections and are subject to validation. The illustrative model layout is not a benchmark or a guarantee of application performance.",
+      "signal_score": 12.0,
+      "community_metrics": {
+        "query": "AI systems GPU serving quantization research release",
+        "rank": 3
       }
     },
     {
@@ -138,103 +190,38 @@
       "source": "exa_news",
       "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "url": "https://huggingface.co/blog/allenai/olmicro",
-      "published_at": "2026-11-30T16:17:39.000Z",
-      "excerpt": "Published November 30, 2026\n\n...\n\nToday we’re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources.\n\nModel suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on MMLU and supports a context length of just 2,048 tokens.\n\nResearchers have asked us for small, open models they can study on modest hardware. With Olmicro, we’re bringing Pythia’s approach to a newer generation of language models.\n\nOur largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers. All five models support context lengths of up to 64K tokens, and their hybrid architecture reduces the memory required to work with long inputs. We also demonstrate that even the smallest Olmicro models can be post-trained to substantially improve their mathematical reasoning capabilities with relatively little compute.\n\nWe’re opening the entire training process, including all five models, intermediate checkpoints, training data and code, and evaluation results. We hope these resources make it easier for academic labs and independent developers to study how language models learn, test new training techniques, and build models for their own applications without access to frontier-scale compute.\n\n...\n\n## Five sizes, one open recipe \n\nAll Olmicro models share a hybrid architecture that combines 80% recurrent Gated DeltaNet layers with 20% full-attention layers, building on our Olmo Hybrid architecture. Olmicro also dispenses with positional encodings, a design choice we explain below.\n\nWe train all five sizes (275M, 450M, 810M, 1.4B and 2.7B parameters) with the same three-stage recipe. Pretraining covers 423 billion to 5.07 trillion tokens, depending on size. Mid-training adds 100 billion curated tokens, and long-context extension adds another 100 billion, which extends the context length to 64k tokens.\n\nPretraining our smallest model, Olmicro 275M, takes about a day on a single eight-GPU NVIDIA B300 node. Training Olmicro 2.7B takes about a week on 16 such nodes.\n\nThe architecture of each Olmicro model. Dark teal represents recurrent Gated DeltaNet layers, and pink represents full-attention layers. Training token counts include pretraining, mid-training, and long-context extension.\n\nAcross all three training stages and five model sizes, we’re releasing 1,707 intermediate checkpoints, saved every 1,000 training steps (every 5,000 steps during long-context extension for models smaller than 2.7B). Researchers can use these checkpoints to investigate when particular capabilities emerge, resume training runs, or compare training methods from the same starting point.\n\n## How Olmicro performs \n\nWe evaluated Olmicro alongside 37 other open base models on OlmoBaseEval, the benchmark suite we introduced with Olmo 3 that covers multiple-choice questions, reading comprehension, math, and coding.\n\nOlmicro is competitive with similarly sized models despite training on fewer tokens in many cases. For example, Olmicro 2.7B averages 56.5 across OlmoBaseEval’s five task clusters, roughly matching SmolLM3 3B at 56.7 while using less than half the training tokens (5.27 trillion versus 11.2 trillion). We also estimated training compute for non-distilled models with published token counts. In this comparison, only Falcon-H1 scored higher than Olmicro at a similar compute budget.\n\nTraining all five models with a consistent recipe also gives us insight into how performance scales. A trend line fitted to the results of the four smaller Olmicro models predicts the score of Olmicro 2.7B on OlmoBaseEval to within 0.3 points. This predictability makes Olmicro a useful testbed for small-scale experimentation.\n\n...\n\nWe also examined the model sizes and compute budgets at which different capabilities begin to emerge. Many of the capabilities we measure are already evident at 275M parameters: our smallest model answers multiple-choice questions well above chance and solves math and coding problems on which older models like Pythia score at random chance or near zero.\n\nOlmicro is particularly strong at reading comprehension and question answering. On OlmoBaseEval’s generative QA cluster, which includes reading comprehension, open-domain question answering, and commonsense tasks such as DROP, SQuAD, and CoQA, Olmicro matches or exceeds the best comparable open models at most sizes. Olmicro 2.7B scores 68.6, compared with 67.8 for SmolLM3 3B and 64.5 for Qwen2.5 3B.\n\nWhile Olmicro trails some base models trained with a greater emphasis on math and code, our post-training experiments, described below, show that its math performance can be improved substantially with relatively little additional compute.\n\nOlmicro also performs comparably to other open-model baselines on long-context tasks. At 32,768 tokens, the longest context length supported by all models in our comparison, Olmicro outperforms most similarly sized base models on HELMET, which evaluates realistic long-context tasks, and RULER, which tests capabilities such as retrieving information from long inputs.\n\n...\n\nAt 65,536 tokens, we estimate that Olmicro 2.7B requires just 1.55 gibibytes (GiB) of context memory, roughly a fifth of what an equivalent all-attention model would require (7.50 GiB) and considerably less than SmolLM3 3B (4.50 GiB) or Llama 3.2 3B (7.00 GiB).",
-      "signal_score": 13.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 2
-      }
-    },
-    {
-      "id": "4d36289e0faf",
-      "source": "exa_news",
-      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL - InfoQ",
-      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector",
-      "published_at": "2026-11-29T08:08:00.000Z",
-      "excerpt": "# Pinecone Introduces Open Source Vector Search Extension for PostgreSQL \n\nNov 29, 2026 2 min read \n\nby\n\n- Renato Losio \n\nPinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries.\n\nKnown primarily for its managed vector database for AI applications, Pinecone says that filters are applied during search, avoiding the need to retrieve a larger set of candidates before filtering. The extension runs entirely within the local PostgreSQL database. Harshita Daddala, staff product manager at Pinecone, and Anthony Mahanna, software engineer at Pinecone, explain how the new extension works:\n\n> It indexes the vector columns you already have. Rather than a graph, its index stores a compact summary of each vector, so search stays fast on a small memory footprint and indexes build quickly. It applies the filter during search, not after, so a narrow scope still returns a full set of results.\n\nSource: Pinecone blog\n\nUnlike graph-based indexes designed for static, high-QPS workloads, pg_pinecone's native engine uses IVF to cluster similar vectors and RaBitQ to compress them to roughly one bit per dimension, plus correction values. This approach allows searches to read contiguous memory pages rather than traverse graph nodes. Traditional pg_vector applies filters after retrieving nearest neighbors, meaning highly selective filters can discard most results, returning fewer rows than requested or requiring additional scans that increase latency and may reduce accuracy. Daddala and Mahanna add:\n\n> The native engine filters during the search, and picks its strategy based on selectivity. It stores the value of one filter column next to each row’s RaBitQ code and, at build time, counts how many rows carry each value (...) With 10% of rows matching, the native engine uses single-stage filtering and reaches 1.000 recall in 12.3 ms. HNSW with iterative scans reaches 0.920 recall at best, in 5.9 ms.\n\nAdam Hevenor, CEO and founder of hev min, comments:\n\n> Filtering during search without leaving Postgres is a useful combination.\n\nIn benchmarks using one million 768-dimensional vectors, Pinecone reports a 136 MB index, compared with 2 GB for pgvector HNSW using half-precision vectors. The extension also supports existing pgvector indexes and an optional remote engine that offloads search to Pinecone's managed service without requiring changes to SQL queries. Khalid Alhabibie comments:\n\n> The tenant filtering part is interesting. I'd be curious to see how recall and query latency behave when tenant sizes vary a lot. That's where benchmarks can get tricky.\n\nPinecone is not the only company bringing vector search closer to PostgreSQL, with alternatives including TensorChord's VectorChord extension and managed PostgreSQL offerings such as Databricks Lakebase. As recently reported by InfoQ, Tiger Data has introduced pg_vectorsearch, another extension aimed at improving vector search performance and index efficiency.\n\nJenna Pederson, head of developer relations at Pinecone, recorded a video demonstrating how the new search works inside PostgreSQL. The performance figures for the extension are based on Pinecone's own benchmarks and have not been independently verified yet.\n\nThe pg_pinecone project is available on GitHub under the Apache 2.0 license.",
-      "signal_score": 13.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 2
-      }
-    },
-    {
-      "id": "a9013a8f2215",
-      "source": "exa_news",
-      "title": "线性注意力大「瘦身」！循环状态无损压到6-bit_新浪科技_新浪网",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-30/doc-inkanstr0110728.shtml",
-      "published_at": "2026-11-30T04:07:39.000Z",
-      "excerpt": "2026年11月30日 12:05 市场资讯 \n\n在大模型推理的显存账本里，最为人熟知的两项是权重和 KV Cache。线性注意力（Linear Attention）改写了后者：它把历史信息压缩进一个固定大小的循环状态（Recurrent State），不再随序列变长而膨胀。\n\nQwen3.8、Kimi Linear 等新一代混合架构模型，都已把基于 Delta 规则的线性注意力引入主干。\n\n但「固定大小」并不等于「免费」。\n\n在高并发服务中，每个请求都要独占一份常驻状态，状态池的显存随并发数线性增长，与上下文长短无关。在官方 SGLang 部署中，Qwen3.8-27B 的 FP32 状态池在约 70 个并发请求时，就已经超过了 BF16 权重本身的显存占用。更麻烦的是，直接把状态量化到低比特，精度会大幅下滑。\n\n为此，浙江大学、中科院自动化所等机构的研究者提出了 STEPQuant：一个面向 Delta 规则循环状态的时空联合后训练量化框架。它从误差「何时累积、落在何处」两个维度入手，在名义 6-bit 预算下几乎追平 FP32 状态的精度，并在 SGLang 中实现了超过 5 倍的状态压缩，总服务显存最高降低 68.7%。\n\n- 论文标题：STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization\n- 论文链接：https://arxiv.org/abs/2609.38169\n- 项目仓库：https://github.com/Dreamer-Toby/STEPQuant\n\n量化误差为何会「滚雪球」？\n\n权重量化的误差是静态的，循环状态则不同。Delta 规则在每个解码步都要读取旧状态、写入新信息，再把结果存回去。一旦状态以低比特存储，每一步都是在「带误差的旧状态」上更新，随后又被量化一次：旧误差被带往下一步，新误差继续叠加。\n\n在 Qwen3.8-27B 的七个长推理任务上，均匀 INT6 把平均准确率从 80.60% 拉低到 45.04%，INT4 只剩 12.73%，即便是 INT8 也有近 9 个点的差距。\n\n论文把误差的影响拆成两个互补的问题：\n\n- 何时（When）：\n\n误差会在状态里停留多久？\n\n- 何处（Where）：\n\n误差落在状态矩阵的哪个位置？\n\n记忆越「长寿」，越值得更高的精度\n\n理论分析表明，累积误差靠两种机制消退：一是保留门的衰减，二是 Delta 更新对当前 key 方向的修正。对于很少被后续 key 命中的方向，误差只能依赖门衰减；当保留率接近 1 时，它会存活很多步。\n\n研究者在 Qwen3.8-27B 的 2304 个循环 head 上验证了这一点：门半衰期越长，累积状态误差越大，两者的 Spearman 相关系数约为 0.80。\n\n据此，论文提出寿命感知比特分配（Lifetime-aware Bit Allocation）：\n\n- 按寿命加权分配精度：\n\n离线校准时，估计每个状态单元在不同位宽下的失真，以及它的记忆寿命；在固定的平均比特预算下，把更多 bit 分给「误差大、寿命长」的单元。\n\n- 稀疏 pivot 保护：\n\n极少数高风险单元即使用混合精度也难以量化，直接保留为 FP16。在 Qwen 上，只需保护 1.39% 的 head，几乎不带来额外的存储压力。\n\n分配方案离线确定，对所有请求固定，推理时不引入额外的分配开销。\n\n行有轻重，异常值横跨两个轴\n\n除了「停留多久」，误差「落在哪里」同样关键。论文在状态矩阵的空间结构上有两个发现。\n\n1. Key 行的重要性并不均等\n\n同样大小的误差落在不同的 key 行，对输出的影响并不相同。论文为每一行定义了影响分数，并按分数把 key 行分成八组，每次只把其中一组量化到 INT4。结果显示，分数越高的组，困惑度上升越明显。\n\n2. 异常值同时出现在行和列上\n\n传统 LLM 量化通常只需处理单一轴上的异常值，循环状态则不然：在 key 行与 value 列两个方向上，最大幅值与中位幅值之比分别达到 10.3 倍和 19.4 倍，并且在整个解码过程中持续存在。只沿一个轴缩放，必然顾此失彼。\n\n为此，论文提出 Key 行感知的双轴拟合（Key-Row-Aware Dual-Axis Fitting）：给每一行、每一列各配一个独立的缩放系数，状态中的每个元素由「行系数 × 列系数 × 低比特整数」还原。\n\n- 行系数\n\n兼顾幅值与重要性。幅值大的行获得更宽的量化范围，影响大的行获得更细的量化刻度。\n\n- 列系数：\n\n在行系数确定后拟合，并让高影响行上的重构误差受到更重的惩罚。\n\n融合 Kernel 接入 SGLang\n\n只做模拟量化省不下真实显存。团队把 STEPQuant 实现为打包状态 kernel，并接入 SGLang 的循环状态池：\n\n- 融合计算：\n\n状态重构、Delta 更新与当前 token 的读出融合在同一个 kernel 中，避免为了重构而额外遍历整个状态。\n\n- 异步写回：\n\n读出完成后，后续层继续处理该 token，尺度拟合与打包写回则在独立的 CUDA stream 上进行。\n\n状态在 token 之间始终保持压缩形态。以 Qwen 为例，每个请求的循环状态从 144 MiB 降到 28.6 MiB。\n\n五、实验结果\n\n6-bit 几乎无损，4-bit 超过 INT8\n\n实验覆盖 Qwen3.8-27B 与 Kimi-Linear-48B-A3B-Instruct 两个模型，包含七个长推理任务（LiveCodeBench、AIME 2026、GPQA Diamond 等，单条最长生成 65536 token）和六个短生成任务，校准仅需 32 段 WikiText-2 文本。下表为七个长推理任务的平均准确率（%）：\n\n- 精度：\n\n6-bit STEPQuant 与 FP32 状态的差距不到 0.1 个点；4-bit 配置在两个模型上都超过了均匀 INT8。叠加 4-bit AWQ 权重量化后，6-bit 配置依然几乎无损。\n\n- 消融：\n\n两个模块缺一不可。在 Qwen 的 4-bit 预算下，仅用空间模块为 73.95%，仅用时间模块为 12.87%，两者结合达到 84.72%，与 FP32（84.61%）持平。\n\n- 生成长度：\n\n均匀量化会让模型「越想越长」。Kimi 在 INT4 下的 AIME 输出平均长达 63.4K token，逼近上限，准确率却为 0；STEPQuant 的输出长度则与 FP32 基本一致。\n\nbatch size 为 512 时，Qwen（4-bit 权重）的总服务显存从 419.73 GiB 降到 131.18 GiB，降幅 68.7%；循环状态显存压缩 5.03 倍，状态更新提速 2.91 倍。在 BF16 权重下，整体解码吞吐也提升了约 20%。\n\n六、总结与展望\n\nSTEPQuant 指出了一个容易被忽视的事实：线性注意力省掉了随序列增长的 KV Cache，却把显存压力转移到了随并发增长的状态池上。论文的贡献可以概括为三点：\n\n- 误差分析：\n\n从记忆寿命和空间结构两个角度，解释了量化误差为何会在 Delta 更新中被放大。\n\n- 量化方法：\n\n寿命感知比特分配加 Key 行感知双轴拟合，让 6-bit 状态接近 FP32 精度。\n\n- 系统实现：\n\n融合 kernel 接入 SGLang，把压缩比真正转化为显存与速度上的收益。\n\n随着越来越多的模型采用「线性注意力 + 少量全注意力」的混合架构，状态压缩有望与权重量化、KV Cache 量化一道，成为推理显存优化的常规手段。",
-      "signal_score": 13.0,
-      "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
-        "rank": 2
-      }
-    },
-    {
-      "id": "44a85f7c7a1e",
-      "source": "exa_news",
-      "title": "New Granite models help agents put documents to work - IBM Research",
-      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
-      "published_at": "2026-11-30T15:00:00.000Z",
-      "excerpt": "30 Nov 2026\n\n# New Granite models help agents put enterprise documents to work\n\nGranite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 are small, open models that convert, read, and retrieve documents directly from the page.\n\n...\n\nToday, IBM is releasing three open Granite models that work from the page itself: Granite Docling V2 in 500M and 2B sizes, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2. Granite Docling converts the document, Granite Vision extracts the data from complex visuals, and Granite Embedding Vision makes it all searchable. All three are released under the Apache 2.0 license.\n\n## Whole pages, converted in a single pass\n\nGranite Docling V2 turns each page image into a complete, structured record of the document in one pass. Instead of Markdown or HTML, which lose layout and element types, the models write DocLang, a markup language in which every element carries its type, its position on the page, and its place in the reading order. Headings, paragraphs, nested lists, tables with full cell structure, formulas, code, pictures and their captions are all captured just as they appear in your documents.\n\nDocLang is also compact. Every tag and location is a single token, so a page takes far fewer tokens than it does when converted to Markdown or HTML, and fewer tokens means faster conversion. A DocLang page converts losslessly into Markdown, HTML or JSON, and a short task prompt can ask for only the tables, text, or formulas when that's all you need. The smaller model adds a density router that spends extra compute only on dense pages.\n\nAcross more than 16,000 pages from nine benchmarks, both Granite Docling V2 models were more accurate than every other document conversion model we tested, including models up to 10 times their size. The 2B model scored 96.5 at 3.8 pages per second on one H100, and the 500M model scored 94.9 at 6 pages per second, nearly matching the fastest model we tested. All scores come from the Docling Benchmark Explorer, an open evaluation space where every benchmark is re-annotated natively in DocLang. You can browse the pages, compare model outputs side by side, and check each score yourself: Benchmark Explorer. Both models run with Hugging Face Transformers, vLLM, mlx-vlm, and the Docling library. Read more in the paper, or try the models in the demo.\n\n...\n\nSome parts of a page need more than conversion. Granite Vision 5.0 4B is built for structured visual extraction: the data behind a chart, the structure of a complex table, or specific fields on a form, returned as JSON against a schema you provide. It plugs straight into Docling: Docling detects the charts on each page, and Granite Vision summarizes them or extracts their data.\n\nCompared with Granite Vision 4.1 4B, Granite Vision 5.0 delivers higher accuracy on chart, table, and key-value extraction. These gains are driven by redesigned training data and a reinforcement learning stage with task-specific rewards. The model also introduces support for multi-panel charts and stronger multilingual performance across charts and tables. Granite Vision 5.0 outperforms open models up to six times its size on chart and table extraction tasks, and achieves better results than the frontier models we evaluated on chart-to-CSV conversion and cropped-table extraction. Learn more in the blog, or try it in the Document Intelligence and Document Chat demos.\n\n...\n\n## Finding the right page, straight from the image\n\nGranite Embedding 748M Vision R2 finds the right page directly from its image, with no OCR or chunking. One forward pass produces both a single vector for fast search and multi-vectors for high-accuracy reranking. Across eight visual document retrieval benchmarks it averages 0.721 nDCG, and every model we compared that scores higher encodes pages more slowly.\n\nFigure 3: Granite Embedding Vision R2 is the fastest of 21 visual document retrievers, at 35.3 pages per second on one H200. Every model that scores higher is slower.\n\nIt's also fast enough for large collections: At 35.3 pages per second on one H200 GPU, it's faster than any of the 20 other visual document retrievers we tested, so a million pages takes about eight hours to encode. Read more about it in the Hugging Face technical blog, or try the demo.",
-      "signal_score": 12.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 3
-      }
-    },
-    {
-      "id": "86ed7d1f0292",
-      "source": "exa_news",
-      "title": "Introducing Kanon 2.5 Embedder - Isaacus",
-      "url": "https://isaacus.com/blog/introducing-kanon-2-5-embedder",
-      "published_at": "2026-11-30T22:11:01.000Z",
-      "excerpt": "30 Nov 2026 · Product · 8 min read\n\n...\n\n## tl;dr\n\nWe’re releasing Kanon 2.5 Embedder, the world’s best legal embedding model, ranking first on both the Massive Legal Embedding Benchmark (MLEB) and Legal RAG Bench as of 30 November 2026.\n\nKanon 2.5 Embedder scores 83.7% on MLEB, up from 81.8% for its predecessor, Kanon 2 Embedder, while remaining just as fast.\n\nThanks to RotaMatryoshka, a new approach to optimizing Matryoshka embeddings we developed in the process of building Kanon 2.5 Embedder, the dimensionality of its embeddings can be reduced by 7x, from 1,792 to 256, with minimal loss in accuracy. At 256 dimensions, Kanon 2.5 Embedder still outperforms all other models on MLEB, including Kanon 2 Embedder.\n\n...\n\nKanon 2.5 Embedder is available today on the Isaacus API at the same price as Kanon 2 Embedder. To upgrade, simply change your model name from `kanon-2-embedder` to `kanon-2.5-embedder` and re-embed your corpus.\n\n...\n\n## Legal intelligence today and beyond\n\nMost legal AI applications, from research assistants to contract review tools, are built on retrieval-augmented generation (RAG). Before a generative model answers a question, an embedding model searches a corpus for the passages most likely to contain the answer, and those passages become the model’s context. A generative model can only reason over what it’s given, so if the embedding model surfaces the wrong passages, even the best generative model may get the answer wrong or fill in the gap with a hallucination.\n\nFinding the needle in the haystack that answers any given query is especially hard in law.\n\n...\n\nOur most recent paper, Legal RAG Bench, tested legal RAG systems on exactly the sort of questions lawyers struggle to answer with AI. Our benchmark paired 100 expert-level legal questions with roughly 5,000 extracts from the Judicial College of Victoria’s Criminal Charge Book, each question worded differently from the extract that answered it. In the first full factorial experiment of its kind for legal RAG, we tested every combination of state-of-the-art embedding and generative models to trace each failure to its source.\n\nTake one question inspired by the widely publicized Erin Patterson mushroom murders, whose answer depends on a subtle distinction between coincidence evidence and circumstantial evidence under Victorian law. Every system using a general-purpose embedding model answered incorrectly, while every system using a legal embedding model got it right. When we scrutinized the retrieved passages, we found that none of the general-purpose models had surfaced the one passage containing the answer, so the generative model never saw the right context. (As of 30 November 2026, internal testing shows that state-of-the-art models like Fable 5.2 and GPT-6 still fail to answer that question correctly, even with access to the internet.)\n\nThis pattern held across our benchmark. Using a legal-specialized embedding model over a general-purpose embedding model lifted end-to-end accuracy by around 17 points and more than halved hallucinations, while swapping frontier generative models had a far more muted effect.\n\n...\n\nOn speed, Kanon 2.5 Embedder extends the Pareto frontier set ... Against Voyage 4 Large, which is ranked third on MLEB, Kanon 2.5 Embedder is 1.5x faster.\n\n...\n\n## Getting started with Kanon 2.5 Embedder\n\n...\n\nTo get started using Kanon 2.5 Embedder, sign up for our platform, create an API key, and start embedding your documents.\n\nFor a sense of what you can build with our models, try one of our ready-made, open-source apps, such as our hallucination-free tabular review, which runs without a generative model, or our legal document conflict detector. Both are MIT-licensed and free to use commercially. You can also find the rest of our ready-made apps in our cookbooks repo.\n\nIf you already use Kanon 2 Embedder, upgrading takes a single change: set your model name to `kanon-2.5-embedder` and then re-embed your corpus, since embeddings from different models can’t be compared with each other.\n\nPython JavaScript\n\nCopy code\n\n```\nresponse = client.embeddings.create(\n    model=\"kanon-2.5-embedder\",\n    texts=corpus,\n    task=\"retrieval/document\",\n)\n```\n\nTo learn more about our embedding API, check out our docs.",
-      "signal_score": 12.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 3
-      }
-    },
-    {
-      "id": "8cd975c49b07",
-      "source": "exa_news",
-      "title": "ISTA's DASLab compresses Inkling 2 Mini to 11.4 GB in its largest build, reporting 99.2% of its three-benchmark average — On The Wire",
-      "url": "https://onthewire.ai/article/ista-s-daslab-compresses-inkling-2-mini-to-11-4-gb-reporting-99-2-of-its-three-b",
-      "published_at": "2026-11-29T03:47:22.000Z",
-      "excerpt": "29 November 2026 Share\n\nThe Deep Algorithms and Systems Lab (DASLab) at the Institute of Science and Technology Austria (ISTA) published four compressed GGUF builds of Thinking Machines' Inkling 2 Mini on Hugging Face on 26 November 2026, according to the repository's creation date. The model card says the largest build, the one it recommends, is 11.43 GB and keeps 99.2% of the base model's average score on three benchmarks, in the lab's own tests.\n\n## What is new here\n\nWe covered Inkling 2 Mini's release on 21 November, as a looped open-weights model Thinking Machines says can run on a laptop, and on 27 November llama.cpp v1.1.0, which added Inkling 2 support and a quantiser that picks a type per tensor to hit a size target. What is new is a set of ready-made files built with ISTA's own compression methods, and the lab's published scores for them.\n\n## How the files were made\n\nThe card describes the builds as \"Non-uniform GGUF quantizations\". In its words: \"In contrast to uniform quantization, which applies a single quantization type to all weight tensors, each model here assigns a separate quantization type to every tensor.\"\n\nTwo methods, both from DASLab, do the work:\n\n- GSQ (Gumbel-Softmax Quantization, arXiv, April 2026) quantises each tensor. The card says it \"closes most of the gap between scalar and vector quantization at 2 to 3 bits while remaining deployable in standard scalar formats such as GGUF\". The paper's abstract reports a narrower result: closing most of the gap to the QTIP frontier at 2 and 3 bits on Llama-3.1-8B/70B-Instruct.\n- RCO (Riemannian Constrained Optimization, arXiv, May 2026) chooses which type each tensor gets under a total size budget, using \"gradient-based optimization directly on the task loss while enforcing the budget exactly\", according to the card.\n\nThe search covers 169 tensors. The routed experts get a type per layer, \"not per expert, which GGUF cannot express\". The token embedding stays at BF16 in every build; the card says llama.cpp keeps it in system memory, \"so it takes no VRAM\". Each build ships a file listing the type given to every tensor.\n\nThe card does not compare its method with llama.cpp's own size-target quantiser, or with uniform quantisations of the same model.\n\n## The numbers\n\nThe card's results table has five rows, the base and four builds. Scores are for AIME25 (averaged over 10 runs), GPQA-Diamond and LiveCodeBench v6 (3 runs each), all at reasoning effort `xhigh`. \"Task average\" is the mean of the three.\n\n- Base (as released): task average 88.61\n- IQ2_S, 2.75 bits per weight, 8.98 GB: 83.52, or 94.3% of base\n- Q2_K_XL, 3.00, 9.79 GB: 86.83 (98.0%)\n- IQ3_XXS, 3.25, 10.61 GB: 86.59 (97.7%)\n- IQ3_S, 3.50, 11.43 GB: 87.86 (99.2%)\n\nIQ3_S is 1.00 point below the base on AIME25, 0.67 on GPQA-Diamond and 0.57 on LiveCodeBench v6, per the card. The smallest build drops further: 92.33 against 99.33 on AIME25, and 73.90 against 79.62 on LiveCodeBench v6.\n\nThe base is Thinking Machines' checkpoint \"as released (routed experts in NVFP4 and MXFP8)\", itself a reduced-precision release, not a full-precision original. And these are ISTA's own measurements on three benchmarks; we found no independent test in the sources we read.\n\n## Running it\n\nThe card says the files need llama.cpp build b12611 \"or newer\". Of the IQ3_S build's 11.43 GB, it puts 10.50 GB on the GPU and 0.93 GB (the embedding) in system memory. A vision projector (0.64 GB) and a conversion of the DSpark draft model that ships with the base model, for speculative decoding, are also in the repository; the draft needs build b12720 or newer and is optional.",
-      "signal_score": 12.0,
-      "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
-        "rank": 3
-      }
-    },
-    {
-      "id": "hn-50696035",
-      "source": "hacker_news",
-      "title": "TrenTorch: Learn machine learning by building it",
-      "url": "https://trentorch.com",
-      "published_at": "2026-11-30T05:25:11+00:00",
-      "excerpt": "Hacker News: 11 points and 0 comments.",
-      "signal_score": 11.0,
-      "community_metrics": {
-        "points": 11,
-        "comments": 0
-      }
-    },
-    {
-      "id": "9fda0f1c3218",
-      "source": "exa_news",
-      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips\n            \n            \n            - Google Developers Blog",
-      "url": "https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips",
-      "published_at": "2026-11-30T17:47:25.000Z",
-      "excerpt": "## Overview\n\nLarge Mixture-of-Experts (MoE) models stress every part of a training system: compute, memory, and interconnect. To evaluate how Ironwood (TPU7x), Google Cloud's seventh-generation TPU, handles this class of workload, we benchmarked DeepSeek-V3 671B pre-training. As an open-weight, industry-standard model combining multi-head latent attention (MLA), 256 fine-grained routed experts, and multi-token prediction (MTP), DeepSeek-V3 reflects the architectural demands of today's large-scale MoEs. Holding the model, dataset, global batch size, and target validation loss fixed, we measured time to train—the wall-clock time to reach that target—at 2,048, 4,096, and 8,192 chips.\n\nEach Ironwood chip delivers 4,614 TFLOP/s of FP8 compute and 192 GiB of HBM at 7.38 TB/s, and a single pod connects up to 9,216 chips over the inter-chip interconnect (ICI). We trained DeepSeek-V3 in 1.70 minutes on 8,192 chips, with all communication inside one ICI domain. At 2,048 chips, the final result reached an effective model FLOPs utilization (EMFU) of 56%. Convergence scaling efficiency was 96% from 2,048 to 4,096 chips and 74% from 2,048 to 8,192 chips. In internal runs, we also measured nearly 100% efficiency from 512 to 2,048 chips, using gradient accumulation to keep the global batch size the same.\n\nWe pursued this work in two workstreams. This post covers the first, the FSDP + EP track that built a MaxText recipe matching the reference training setup, scaled it to 8,192 chips, and developed many of the features our final configuration relies on: the FP8 quantization recipe, Pallas kernels for grouped matmuls and token sorting, attention optimizations, MoE token chunking with dropless fallback, rematerialization and tile size tuning, and pre-run warm-up. This track could not hide every collective. At 8,192 chips, the small per-device batch leaves little compute to overlap with communication, so the EP reduce-scatter remains exposed. The batch-split schedule hides nearly all of these collectives, and we will share details about it in Part 2 of this series later this month.\n\nThis post explains how we scaled and optimized a 671B-parameter Mixture-of-Experts (MoE) model with MaxText and JAX on Google Cloud TPUs in a matter of weeks. For each optimization, we describe the bottleneck it addressed, how it works, and what it gained, and we close with the lessons that carry over to other large MoE models.\n\n## Results\n\nWe trained with a global batch of 16,384 sequences of 4,096 tokens at every scale, and each run stops at the first evaluation at or below a log perplexity of 3.6. In one week of optimization, from September 28 to October 5, the FSDP + EP track raised throughput per chip by 1.56–1.82× at all three scales while keeping the model, dataset, global batch size, and target loss unchanged.\n\n- 2,048 chips: about 2,057 → 3,736 tokens/s/chip (+82%), with EMFU of 42.8%\n- 4,096 chips: about 1,971 → 3,084 tokens/s/chip (+56%), with EMFU of 34.9%\n- 8,192 chips: about 1,568 → 2,501 tokens/s/chip (+60%), with EMFU of 28.9%\n\n Figure 1. Throughput per chip of the FSDP + EP track on Ironwood at 2,048, 4,096, and 8,192 chips. These results are from runs of the FSDP + EP track alone and don't include the batch-split schedule described in Part 2. Throughput includes the evaluation that runs during training.\n\n...\n\n## Reproduce it yourself\n\nThe recipes for all three scales (2,048, 4,096, and 8,192 Ironwood chips) are available in the MaxText repository at benchmarks/deepseek3_671b_tpu7x. Each recipe includes the full configuration used in this post, so you can reproduce our results or use them as a starting point for your own MoE models.",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "excerpt": "Published November 30, 2026 \n\nKyle Wiggers\n\nToday we’re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources.\n\nModel suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on MMLU and supports a context length of just 2,048 tokens.\n\nResearchers have asked us for small, open models they can study on modest hardware. With Olmicro, we’re bringing Pythia’s approach to a newer generation of language models.\n\nOur largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers. All five models support context lengths of up to 64K tokens, and their hybrid architecture reduces the memory required to work with long inputs. We also demonstrate that even the smallest Olmicro models can be post-trained to substantially improve their mathematical reasoning capabilities with relatively little compute.\n\nWe’re opening the entire training process, including all five models, intermediate checkpoints, training data and code, and evaluation results. We hope these resources make it easier for academic labs and independent developers to study how language models learn, test new training techniques, and build models for their own applications without access to frontier-scale compute.\n\nOlmicro is the first of four releases in our Beyond the Model series, a week of fully open research releases designed to enable greater transparency and accountability in AI.\n\n## Five sizes, one open recipe \n\nAll Olmicro models share a hybrid architecture that combines 80% recurrent Gated DeltaNet layers with 20% full-attention layers, building on our Olmo Hybrid architecture. Olmicro also dispenses with positional encodings, a design choice we explain below.\n\nWe train all five sizes (275M, 450M, 810M, 1.4B and 2.7B parameters) with the same three-stage recipe. Pretraining covers 423 billion to 5.07 trillion tokens, depending on size. Mid-training adds 100 billion curated tokens, and long-context extension adds another 100 billion, which extends the context length to 64k tokens.\n\nPretraining our smallest model, Olmicro 275M, takes about a day on a single eight-GPU NVIDIA B300 node. Training Olmicro 2.7B takes about a week on 16 such nodes.\n\nThe architecture of each Olmicro model. Dark teal represents recurrent Gated DeltaNet layers, and pink represents full-attention layers. Training token counts include pretraining, mid-training, and long-context extension.\n\nAcross all three training stages and five model sizes, we’re releasing 1,707 intermediate checkpoints, saved every 1,000 training steps (every 5,000 steps during long-context extension for models smaller than 2.7B). Researchers can use these checkpoints to investigate when particular capabilities emerge, resume training runs, or compare training methods from the same starting point.\n\n## How Olmicro performs \n\nWe evaluated Olmicro alongside 37 other open base models on OlmoBaseEval, the benchmark suite we introduced with Olmo 3 that covers multiple-choice questions, reading comprehension, math, and coding.\n\nOlmicro is competitive with similarly sized models despite training on fewer tokens in many cases. For example, Olmicro 2.7B averages 56.5 across OlmoBaseEval’s five task clusters, roughly matching SmolLM3 3B at 56.7 while using less than half the training tokens (5.27 trillion versus 11.2 trillion). We also estimated training compute for non-distilled models with published token counts. In this comparison, only Falcon-H1 scored higher than Olmicro at a similar compute budget.\n\nTraining all five models with a consistent recipe also gives us insight into how performance scales. A trend line fitted to the results of the four smaller Olmicro models predicts the score of Olmicro 2.7B on OlmoBaseEval to within 0.3 points. This predictability makes Olmicro a useful testbed for small-scale experimentation.\n\nThe solid line shows a log-linear fit to the four smaller Olmicro models. The dashed line extrapolates that fit to the held-out 2.7B model. Training budgets increase with model size.\n\nWe also examined the model sizes and compute budgets at which different capabilities begin to emerge. Many of the capabilities we measure are already evident at 275M parameters: our smallest model answers multiple-choice questions well above chance and solves math and coding problems on which older models like Pythia score at random chance or near zero.\n\nOlmicro is particularly strong at reading comprehension and question answering. On OlmoBaseEval’s generative QA cluster, which includes reading comprehension, open-domain question answering, and commonsense tasks such as DROP, SQuAD, and CoQA, Olmicro matches or exceeds the best comparable open models at most sizes. Olmicro 2.7B scores 68.6, compared with 67.8 for SmolLM3 3B and 64.5 for Qwen2.5 3B.\n\nWhile Olmicro trails some base models trained with a greater emphasis on math and code, our post-training experiments, described below, show that its math performance can be improved substantially with relatively little additional compute.\n\nOlmicro also performs comparably to other open-model baselines on long-context tasks. At 32,768 tokens, the longest context length supported by all models in our comparison, Olmicro outperforms most similarly sized base models on HELMET, which evaluates realistic long-context tasks, and RULER, which tests capabilities such as retrieving information from long inputs.\n\n...\n\nAt 65,536 tokens, we estimate that Olmicro 2.7B requires just 1.55 gibibytes (GiB) of context memory, roughly a fifth of what an equivalent all-attention model would require (7.50 GiB) and considerably less than SmolLM3 3B (4.50 GiB) or Llama 3.2 3B (7.00 GiB).",
       "signal_score": 11.0,
       "community_metrics": {
         "query": "latest technical AI model infrastructure release benchmark developer",
         "rank": 4
+      }
+    },
+    {
+      "id": "032f059fedbb",
+      "source": "exa_news",
+      "title": "Zilliz Announces General Availability of Vector Lakebase on Zilliz Cloud",
+      "url": "https://www.businesswire.com/news/home/20261201938285/en/Zilliz-Announces-General-Availability-of-Vector-Lakebase-on-Zilliz-Cloud",
+      "published_at": "2026-12-01T16:02:00.000Z",
+      "excerpt": "LAS VEGAS--(BUSINESS WIRE)-- Zilliz, the company behind Milvus, the world's most widely adopted open-source vector database, today announced at AWS re:Invent 2026 the general availability of Vector Lakebase on Zilliz Cloud, the lake-native architecture that brings large-scale real-time serving and on-demand lake search together on a shared data foundation.\n\n...\n\nWith general availability, on-demand lake search is production-ready. Teams can index Iceberg and Lance tables or Parquet and Vortex files where they already live in object storage, search them with compute that starts on demand and suspends when idle, and pay only for the minutes it runs.\n\n...\n\n- On-Demand Search and External Data Lake Search: elastic compute that searches existing data lakes in place, now also on GCP alongside AWS and Azure. \n- Talon: a new NVMe SSD caching layer between object storage and query compute brings repeated searches down to roughly 100 milliseconds to 2 seconds, making interactive search over lake-scale datasets practical. \n- Milvus 3.0 feature set: StructArray multi-vector retrieval, the SINDI sparse index, aggregation and facets, MinHash deduplication, Apache Spark integration, and snapshots. \n\n One Platform for Real-Time and On-Demand Workloads \n\n Both share one Full-Spectrum AI Search engine, combining dense, sparse, and multi-vector retrieval, BM25 full-text search, structured filtering, aggregation, and reranking. Real-time serving supports trillions of vectors for AI agents, RAG, recommendations, and multimodal search. On-demand lake search lets autonomous driving teams find rare scenarios in petabytes of sensor data, and lets foundation model developers curate and deduplicate training corpora and detect contamination between training and evaluation sets.\n\n...\n\nVector Lakebase is generally available today on Zilliz Cloud across Amazon Web Services, Google Cloud, and Microsoft Azure, and through AWS Marketplace.",
+      "signal_score": 11.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 4
+      }
+    },
+    {
+      "id": "bd168c1da0f4",
+      "source": "exa_news",
+      "title": "AWS builds for more ambitious agents | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+      "published_at": "2026-12-01T17:52:24.000Z",
+      "excerpt": "economics\n\n...\n\nBecause Ergo’s weights are open, customers can run it on their own\n\n...\n\nTeams can first run the router in shadow mode against production traffic to see how it would route real requests before switching their applications over.",
+      "signal_score": 10.0,
+      "community_metrics": {
+        "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 5
       }
     },
     {
@@ -243,33 +230,7 @@
       "title": "Introducing AgentEnv: An Open-Source Framework for Building RL Environments | Scale Labs",
       "url": "https://labs.scale.com/blog/introducing-agentenv",
       "published_at": "2026-11-29T21:03:38.000Z",
-      "excerpt": "10/5/2026\n\n# Introducing AgentEnv: An Open-Source Framework for Building RL Environments\n\nBy Edgar Arakelyan, Tejas Polakam, Yzabelle Go\n\nAn agent is only as good as the world it operates in, and building worlds that are realistic, accurate, and scalable all at once is the hard part of scaling RL. Every RL environment Scale builds runs on AgentEnv. Today we're open-sourcing it.\n\n...\n\nMost tools for agent training start from the task and build a world around it. AgentEnv’s philosophy starts from the world first, so one Environment can host many Tasks and many agents. AgentEnv is built on two core principles\n\nBuilding blocks: What an Environment is made of. An Environment is built from versioned composable blocks: Environments like Slack or Gmail, an Artifact of data that populates them, and Rules (the clock, triggers, and roles) that govern how it behaves.\n\nInteroperability: What an Environment works with. An Environment doesn't assume anything about who or what runs it. Any agent can connect to it, any sandbox can host it, and your cloud can run it, all through open protocols instead of custom glue.\n\n...\n\n#### Designed for Interoperability\n\nAgent Agnostic. An Environment's card tells an agent which tools it serves and how to reach them, over MCP, REST or a generated CLI. An agent's Agent Card, from the open A2A protocol, does the same in the other direction.\n\nPair any Environment Card with any Agent Card and the agent can start work, with no custom wiring. The same Task runs unchanged and consistent on Claude Code, OpenAI's agents, or any of your own custom agents.\n\n...\n\nInfra Agnostic.",
-      "signal_score": 11.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 4
-      }
-    },
-    {
-      "id": "b908a2443d86",
-      "source": "exa_news",
-      "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided",
-      "published_at": "2026-11-29T18:56:00.000Z",
-      "excerpt": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in production. Teams moving generative AI applications to production often spend weeks building an evaluation dataset, improving models that fall short, and checking quality after launch. They often use a separate tool for each step. With SageMaker AI optimizer, an AI agent turns your use case into evaluation criteria and connects SageMaker AI data preparation, evaluation, model customization, deployment, and monitoring in one workflow. You can use it in SageMaker Studio or in a coding agent such as Claude, Codex, or Kiro.\n\nThe agent evaluates candidate models, including the model you use today, and ranks them against your criteria on a leaderboard. If a model meets your criteria, you deploy it, and SageMaker AI scores a sample of its live traffic and alerts you when quality drops. If no model meets your criteria, the agent lays out optimization options and shows which is least expensive. Options include prompt optimization, hyperparameter optimization, supervised fine-tuning (SFT), reinforcement fine-tuning (RFT), and direct preference optimization (DPO). The agent runs the options you choose until a model meets your criteria and is ready to deploy.\n\nSageMaker AI optimizer is available in the US East (N. Virginia) and US West (Oregon) AWS Regions.",
-      "signal_score": 10.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 5
-      }
-    },
-    {
-      "id": "9c36cecc967d",
-      "source": "exa_news",
-      "title": "Mistral Opens Managed Agents and Agents SDK to Public Preview | AI Weekly",
-      "url": "https://aiweekly.co/alerts/mistral-opens-managed-agents-and-agents-sdk-to-public-preview",
-      "published_at": "2026-11-30T11:04:57.000Z",
-      "excerpt": "By Alexis Dufresne · Published November 30, 2026 at 11:04 UTC · Updated November 30, 2026 at 22:17 UTC \n\n## TL;DR\n\n- Default permission_mode is 'auto', so tool calls execute without developer approval on every Studio deployment unless a PermissionPolicy with deny rules is explicitly attached.\n- Self-hosted deployments still send session state and traces to Mistral, contradicting sovereignty claims made to at least two European bank customers.\n- Agents resume from their last completed model or tool call after crashes, addressing a core production reliability gap competitors have not publicly solved.\n\nMistral has opened Managed Agents and the Agents SDK in public preview, a durable runtime for agents built to work for hours or days without a babysitter. The documentation frames the pitch plainly: \"Build autonomous agents that work for hours or days, survive crashes and stay under your control, then deploy them with Studio.\"\n\nThe reliability piece is the part that matters. Mistral's docs say that \"if the machine running it crashes, the turn continues from its last finished model call or tool call, and your app can exit and come back for the result.\" Sessions default to a 24-hour lifetime or four hours idle, both adjustable, and pending approvals wait an hour by default, so a human reviewer does not need to keep the calling app alive while deciding.\n\nThe Python SDK (mistralai-agents) runs in three places: inside the developer's own process, self-hosted via `agents serve`, or on Mistral's infrastructure via `agents deploy`. Private-cloud and on-premises versions are \"scheduled for the end of November,\" per ai-primer's write-up of the launch.\n\nOne design choice is worth flagging. By default, tool calls run without asking: the SDK's permission_mode is \"auto,\" so an agent will execute a connected tool unless the developer attaches a PermissionPolicy with \"ask\" or \"deny\" rules. A dev.to walkthrough argues teams should write that policy on day one.",
+      "excerpt": "An agent's Agent Card, from the open A2A protocol, does the same in the other direction.\n\nPair any Environment Card with any Agent Card and ... The same Task runs unchanged and consistent on Claude Code, OpenAI's agents, or any of your own custom agents.",
       "signal_score": 10.0,
       "community_metrics": {
         "query": "latest LLM agents RAG inference open source developer tool",
@@ -277,106 +238,106 @@
       }
     },
     {
-      "id": "8692267b1fd5",
-      "source": "exa_news",
-      "title": "Announcing Amazon EC2 M9i instances (Preview)  - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview",
-      "published_at": "2026-11-29T16:00:00.000Z",
-      "excerpt": "These instances deliver up to 47% higher compute performance, and higher ... They are up to 47% faster on Java-based workloads, up to 67% faster for CPU-based inference, and up to 65% faster for web applications such as NGINX compared to M8i instances.",
-      "signal_score": 9.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 6
-      }
-    },
-    {
-      "id": "7a5ba0b2f8f8",
-      "source": "exa_news",
-      "title": "Google open-sources TorchTPU to make PyTorch a first-class TPU workload - CodeGangsta",
-      "url": "https://codegangsta.io/hardware/google-torchtpu-open-source-pytorch-tpu-stack",
-      "published_at": "2026-11-28T23:00:00.000Z",
-      "excerpt": "Google is trying to make its TPU accelerators feel less like a separate programming destination. In a Google Cloud announcement from PyTorch Conference 2026, the company said TorchTPU, its native PyTorch stack for Google TPUs, is now open source. The project is designed to let developers train, serve and deploy models on TPUs using tools they already know, rather than translating an entire workflow into a vendor-specific framework.\n\nThe strategic target is hardware choice. AI teams increasingly run a mixture of CPUs, GPUs and specialized accelerators, but each new device can bring a different compiler, runtime, distributed layer and serving stack. TorchTPU is Google’s attempt to move more of that boundary into standard PyTorch APIs and the open-source systems around them.\n\n## PyTorch stays the front door\n\nGoogle says TorchTPU lets existing PyTorch workloads run on TPUs with minimal code changes. Developers can begin in eager mode while debugging, then use `torch.compile` to move toward production performance and lower memory overhead. The stack also includes native distributed primitives and diagnostics, which are the kinds of details that determine whether a model can move from a notebook into a reliable training or inference service.\n\nThe choice of familiar APIs matters because the surrounding PyTorch ecosystem has become the real application layer for AI. Google says TorchTPU works with tools including vLLM, SGLang, llm-d, TorchTitan, Ray, TorchRec, Hugging Face and LiteRT. Hugging Face Transformers v5 can target a TPU with `device_map=\"tpu\"`, while Diffusers supports eager mode, compilation and tensor parallelism. Those integrations reduce the number of bespoke decisions a team must make before it can test an accelerator.\n\n## Serving moves toward a common control plane\n\nGoogle is pairing the backend with open-source serving and routing projects rather than presenting TPU support as an isolated hardware feature. The company says llm-d 1.0 connects PyTorch serving engines with Kubernetes, adding production-oriented features such as multi-tenant flow control, high availability, stable version-one APIs and session-aware routing for agents.\n\nThe routing problem is increasingly important for inference. A request may be cheaper and faster when it reaches the replica that already holds the relevant prompt prefix or conversation state. llm-d can also separate prefill, which is compute-heavy, from decode, which is more dependent on memory movement. On Google Kubernetes Engine, the same endpoint can route workloads to GPUs or TPUs, letting an operator choose hardware by model shape, latency target or price rather than by changing the application interface.",
-      "signal_score": 9.0,
-      "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
-        "rank": 6
-      }
-    },
-    {
-      "id": "2e0ff0a31709",
-      "source": "exa_news",
-      "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)   - AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview",
-      "published_at": "2026-11-29T16:00:00.000Z",
-      "excerpt": "These instances deliver up to 20% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) bandwidth than C8a instances. They are up to 20% faster for video encoding and up to 37% faster for CPU-based AI inference",
-      "signal_score": 8.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 7
-      }
-    },
-    {
-      "id": "07fa0a8bf3c7",
-      "source": "exa_news",
-      "title": "Naget Mines ‘Golden Nuggets’ of Information to Improve AI Searching : Manning College of Information & Computer Sciences : UMass Amherst",
-      "url": "https://www.cics.umass.edu/news/naget-offers-verifiable-facts-not-hallucinations",
-      "published_at": "2026-11-30T19:36:31.000Z",
-      "excerpt": "November 30, 2026 \n\nAnyone who has read an AI-based search synopsis knows that made-up information—also known as AI hallucination—is an inconvenient downside of AI-based searching. If users cannot tell whether search results are reliable or fabricated, those results must be either discarded or painstakingly fact-checked. This happens because the AI search agents themselves struggle to determine whether information is reliable or fabricated. \n\nTo fix this, Manning CICS Associate Professor Hamed Zamani and Manning CICS doctoral student Chris Samarinas have created Naget (pronounced “nugget”).\n\nNaget constructs a reliable information layer that helps human searchers and AI search agents find “golden nuggets of information” that can be easily verified and easily incorporated by agents, Samarinas says.\n\nAs AI-based searching continues to evolve, these nuggets of information will be ever more important. “AI is moving from chatting to doing,” Samarinas says. “Assistants now research a market or plan a trip on their own, and people call them ‘agents.’ To do that, an agent has to look things up. \n\n“But the web was made for people: Search engines hand back links, pages are full of ads, and an agent can't always tell a good source from a bad one. When it can't find something, it may make it up.”\n\nNaget, instead, focuses on the facts. “Naget gives agents only the facts that answer their question in either raw text or structured form, each with a link to where it came from. It leaves out anything that no source backs up,” Samarinas says.\n\nBecause of this focus on reliability, “our deep research agent beats multiple existing systems in coverage and factuality, including OpenAI (Codex), Perplexity, Parallel and Exa agents,” Samarinas says. In addition, the search framework the team developed is more than 40% faster than the best currently available open-source software, he says. \n\nNaget also can incorporate information that has not been uploaded to the web, he added. This makes Naget both adaptable and scalable, incorporating individuals’ or organizations’ proprietary datasets or scaling across millions of custom search engines. “Anyone can turn their own data – a spreadsheet, a folder of documents, a database – into a search engine on Naget, just as anyone can publish a website,” Samarinas says. \n\n“In the future, we envision that people will use Naget's marketplace to build their own search agents, combine multiple search agents together, and create a new ecosystem for data and information access, an equivalent of the ‘GitHub of search,’” he adds.\n\n...\n\nThe team presented the technology at the Conference on Language Modeling 2026 in San Francisco. They are now building Naget Proactive, a specialized agent that can plug into existing AI agents to enrich their context. They have found Naget Proactive improves responses from AI agents in up to 70% of sessions requiring critical information, Samarinas says.",
-      "signal_score": 8.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 7
-      }
-    },
-    {
-      "id": "f4809715340e",
-      "source": "exa_news",
-      "title": "Open-Source Advances Push GPU Optimization Firms Toward Managed Services < IT·Gaming < 기사본문 - The Elec Inc.",
-      "url": "https://www.thelec.net/news/articleView.html",
-      "published_at": "2026-11-30T08:41:50.000Z",
-      "excerpt": "Nvidia and open-source developers are increasingly making key features of graphics processing unit (GPU) optimization software available to users, prompting South Korean GPU optimization companies to reshape their business strategies. Rather than competing primarily on individual optimization technologies, domestic firms are placing greater emphasis on integrated operations and management of artificial intelligence (AI) infrastructure.\n\n​Companies can increasingly allocate GPU resources and optimize AI inference without purchasing separate commercial software. South Korean firms such as Lablup and XIilab are seeking to differentiate themselves through integrated AI infrastructure management platforms tailored to enterprise requirements.\n\n​Nvidia expanded its inference optimization software, including Dynamo and TensorRT-LLM, last month while releasing the source code for Run:ai, its GPU resource management platform. Open-source projects such as vLLM, SGLang and llm-d are also making rapid advances in core functions, including inference engines, batch processing, distributed inference, key-value (KV) cache management and GPU resource scheduling.\n\n​Domestic companies are responding by adopting proven open-source technologies while strengthening their capabilities in integration and operations tailored to enterprise environments.\n\n​The companies say the convergence of GPU optimization technologies is increasing the value of operational platforms. They argue that open-source inference engines do not handle operational management beyond the models themselves, leaving room for specialized enterprise solutions.\n\n...\n\nThe growing complexity of enterprise AI infrastructure is also creating opportunities. Companies need systems for allocating GPUs and settling usage costs by department and project, controlling access privileges and maintaining security audit logs, automatically recovering from system failures, and integrating with legacy systems while verifying version compatibility. Management becomes even more complicated when accelerators from multiple manufacturers are used together or when training and serving environments operate simultaneously. In particular, public-sector, financial and manufacturing companies in South Korea often operate closed-network environments, requiring specialized technical capabilities for installing, updating and maintaining open-source software.",
-      "signal_score": 8.0,
-      "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
-        "rank": 7
-      }
-    },
-    {
-      "id": "f651174fa92d",
-      "source": "exa_news",
-      "title": "Tencent Launches Hy3D 3.6 to Advance Professional 3D Asset Generation - Tencent",
-      "url": "https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation",
-      "published_at": "2026-11-30T10:26:00.000Z",
-      "excerpt": "Tencent today announced the release of Hy3D 3.6, its latest AI model for generating 3D assets. Designed for professional 3D workflows, the new model improves the generation of detailed, high-polygon (high-poly) models and physically based rendering (PBR) textures.\n\nWith cleaner surfaces, better-defined structures, finer geometric detail, and higher-quality textures, Hy3D 3.6 provides artists, modelers, technical artists, and 3D content creators with high-quality 3D assets.\n\nHy3D 3.6 is now available via API on Tencent Cloud TokenHub. It has also been integrated into Tencent Design Miora, an agentic creative studio; LAP, Tencent Games’ professional asset generation platform; and WorkRally, an AI platform for professional film and television production. Users can access the model directly within these products.",
-      "signal_score": 7.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 8
-      }
-    },
-    {
-      "id": "6d44a51c3af5",
-      "source": "exa_news",
-      "title": "Neptune Graph Sessions gives each AI agent a graph that can pause between queries | SourceVane",
-      "url": "https://sourcevane.com/signals/amazon-neptune-graph-sessions-generally-available-44fb130c",
-      "published_at": "2026-11-28T00:02:56.000Z",
-      "excerpt": "Services Published briefing Source announcement Nov 27, 2026 2 sources\n\n# Neptune Graph Sessions gives each AI agent a graph that can pause between queries\n\nFor a GraphRAG assistant with long gaps between conversations, the graph can keep its state across those gaps.\n\nFirst published by SourceVane 2026-11-28\n\n## In practice\n\nTeams building AI assistants can keep a separate graph for each conversation. After 15 idle minutes, compute scales to zero while the data stays in place.\n\nAccount for the short wake-up on the first query after a pause.\n\n## What changed\n\nThe next query brings the graph back in seconds. An assistant can pick up its previous context without loading the data again.\n\n## Launch history\n\n- 2026-11-27 · Official announcement · Official source",
-      "signal_score": 7.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 8
-      }
-    },
-    {
-      "id": "80b65b638505",
+      "id": "9fda0f1c3218",
       "source": "exa_news",
       "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips\n            \n            \n            - Google Developers Blog",
-      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips",
-      "published_at": "2026-11-30T17:10:44.000Z",
-      "excerpt": "## FP8 quantization\n\nFP8 was the largest single win: on 512 chips with PBS=1, it cuts step time by 31%, from 4.375 s to 3.015 s (Figure 4). Ironwood runs FP8 natively in its matrix units: each chip peaks at 4,614 TFLOP/s in FP8, twice its 2,307 TFLOP/s in BF16, and FP8 tensors take half the bytes of BF16 in HBM and over ICI. Our recipe takes advantage of both. Faster matmuls were the smaller part of the gain: switching the matmuls to FP8 saved only 4.7%, because matmuls are only part of each step and quantization adds work outside the matrix units. Even with FP8 splash attention included, compute accounts for only 19% of the total saving. About two-thirds (68%) came from quantized-collective features. Most came from the quantized weight all-gather, which turns the expert weight-gradient all-reduce into a reduce-scatter; the quantized token all-gather and backward pre-quantization add the rest by sending FP8 payloads, which halves their bytes and avoids re-quantizing downstream. Static scaling and weight layout account for the remaining 13%.\n\nPer-feature gains are config-dependent: our 2,048–8,192-chip recipes use a wider FSDP axis than this ablation, and at 2,048 and 4,096 chips a larger PBS, which changes which collectives are exposed and how much of the",
-      "signal_score": 7.0,
+      "url": "https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips",
+      "published_at": "2026-11-30T15:38:51.000Z",
+      "excerpt": "Large Mixture-of-Experts (MoE) models stress every part of a training system: compute, memory, and interconnect. To evaluate how Ironwood (TPU7x), Google Cloud's seventh-generation TPU, handles this class of workload, we benchmarked DeepSeek-V3 671B pre-training. As an open-weight, industry-standard model combining multi-head latent attention (MLA), 256 fine-grained routed experts, and multi-token prediction (MTP), DeepSeek-V3 reflects the architectural demands of today's large-scale MoEs. Holding the model, dataset, global batch size, and target validation loss fixed, we measured time to train—the wall-clock time to reach that target—at 2,048, 4,096, and 8,192 chips.\n\nEach Ironwood chip delivers 4,614 TFLOP/s of FP8 compute and 192 GiB of HBM at 7.38 TB/s, and a single pod connects up to 9,216 chips over the inter-chip interconnect (ICI). We trained DeepSeek-V3 in 1.70 minutes on 8,192 chips, with all communication inside one ICI domain. At 2,048 chips, the final result reached an effective model FLOPs utilization (EMFU) of 56%. Convergence scaling efficiency was 96% from 2,048 to 4,096 chips and 74% from 2,048 to 8,192 chips. In internal runs, we also measured nearly 100% efficiency from 512 to 2,048 chips, using gradient accumulation to keep the global batch size the same.\n\nWe pursued this work in two workstreams. This post covers the first, the FSDP + EP track that built a MaxText recipe matching the reference training setup, scaled it to 8,192 chips, and developed many of the features our final configuration relies on: the FP8 quantization recipe, Pallas kernels for grouped matmuls and token sorting, attention optimizations, MoE token chunking with dropless fallback, rematerialization and tile size tuning, and pre-run warm-up. This track could not hide every collective. At 8,192 chips, the small per-device batch leaves little compute to overlap with communication, so the EP reduce-scatter remains exposed. The batch-split schedule hides nearly all of these collectives, and we will share details about it in Part 2 of this series later this month.\n\n...\n\n## FP8 quantization\n\nFP8 was the largest single win: on 512 chips with PBS=1, it cuts step time by 31%, from 4.375 s to 3.015 s (Figure 4). Ironwood runs FP8 natively in its matrix units: each chip peaks at 4,614 TFLOP/s in FP8, twice its 2,307 TFLOP/s in BF16, and FP8 tensors take half the bytes of BF16 in HBM and over ICI. Our recipe takes advantage of both. Faster matmuls were the smaller part of the gain: switching the matmuls to FP8 saved only 4.7%, because matmuls are only part of each step and quantization adds work outside the matrix units. Even with FP8 splash attention included, compute accounts for only 19% of the total saving. About two-thirds (68%) came from quantized-collective features. Most came from the quantized weight all-gather, which turns the expert weight-gradient all-reduce into a reduce-scatter; the quantized token all-gather and backward pre-quantization add the rest by sending FP8 payloads, which halves their bytes and avoids re-quantizing downstream. Static scaling and weight layout account for the remaining 13%.\n\nPer-feature gains are config-dependent: our 2,048–8,192-chip recipes use a wider FSDP axis than this ablation, and at 2,048 and 4,096 chips a larger PBS, which changes which collectives are exposed and how much of the step is spent in matmuls. The split between compute and communication savings can therefore differ at those scales.",
+      "signal_score": 10.0,
       "community_metrics": {
         "query": "AI systems GPU serving quantization research release",
+        "rank": 5
+      }
+    },
+    {
+      "id": "hn-50692129",
+      "source": "hacker_news",
+      "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+      "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+      "published_at": "2026-11-29T21:05:26+00:00",
+      "excerpt": "Hacker News: 9 points and 0 comments.",
+      "signal_score": 9.0,
+      "community_metrics": {
+        "points": 9,
+        "comments": 0
+      }
+    },
+    {
+      "id": "4f601c367a78",
+      "source": "exa_news",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "2026-12-01T15:50:26.000Z",
+      "excerpt": "Published December 1, 2026 \n\n> TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tools, executes multi-step tasks, and produces answers. These improvements are reusable configuration options, not benchmark-specific fixes. CUGA now outperforms a LangGraph ReAct agent using the same model across all four VAKRA capabilities. On multihop tasks, its success rate increased from 19% to 52.8%. All improvements are open source, with VAKRA-specific integration kept in a separate adapter.\n\n...\n\n## Three new configuration points \n\nEach lesson became a setting that any CUGA deployment can use.\n\n1. Native function calling. This is a second execution mode, next to code-first execution. The agent makes one real tool call, examines the result, and then selects the next call. Use it for tasks that are a conversation with an API. This mode broke the ceiling on multihop tasks.\n\n2. A configurable shortlister. The shortlister reduces the tool catalog to a small set of candidate tools before the model selects one. The strategy that it uses is now a setting for each deployment. You can choose one of three built-in strategies, or plug in your own: llm, where the model picks the tools (the default); embedding, a fast similarity search that needs no model call; and hybrid, where the similarity search shortens the list and then the model picks.\n\n3. A final-answer pipeline. One controlled step produces the answer: a strict output format, deterministic cleanup, and retry gates. The agent gives an answer that you can score, also when the run fails before it finishes.\n\n...\n\n## Results \n\nThese are the final results on the VAKRA test set. CUGA and the reference agent both use GPT-OSS-120B.\n\n| Capability | CUGA, first run | Reference agent | CUGA, now |\n| --- | --- | --- | --- |\n| 1 · BI APIs | ~20% * | 41.9% | 47.2% |\n| 2 · Tool Selection | 12% | 50.4% | 67.9% |\n| 3 · Multihop | 19% | 27.9% | 52.8% |\n| 4 · Multihop, many sources, with policy | ~16% * | 18.7% | 33.4% |\n\n* The first-run scores for capabilities 1 and 4 are estimates.\n\nRelative to the LangGraph ReAct reference agent, the largest gains are on multihop tasks (+24.9 percentage points), followed by Tool Selection (+17.5 points) and multihop under policy (+14.7 points). On BI APIs, the gain is the smallest (+5.3 points).\n\n...\n\n## What the numbers do not show \n\nThe results come from one benchmark and one model, and they have limits.\n\nA frontier model still does better on most capabilities. GPT-5.5 with a ReAct agent scores 50.3%, 72.2% and 54.7% on capabilities 1 to 3. CUGA on GPT-OSS-120B scores higher only on capability 4, with 33.4% against 28.8%. A better harness made the gap to the frontier model smaller on an open-weight model. It did not remove the gap.\n\nSome numbers are estimates. The first-run scores for capabilities 1 and 4 are estimates, so the gain on those two is approximate. The split of the gain between the three configuration points is also an estimate, because we did not test each one alone.",
+      "signal_score": 9.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 6
+      }
+    },
+    {
+      "id": "8cd96e99a373",
+      "source": "exa_news",
+      "title": "DeepSeek Opens Production Inference Code for Huawei Ascend Chips | TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/66050",
+      "published_at": "2026-12-01T12:29:48.000Z",
+      "excerpt": "The DeepInfer release optimizes operators, communications, memory management, inference workflows and task scheduling. DeepInfer is handling large-scale traffic for DeepSeek V4.1 Flash in production.\n\n...\n\nPublished Dec 1, 2026, 7:29 AM EST\n\n...\n\nDeepSeek has open-sourced production-grade inference code for DeepInfer on Huawei’s Ascend platform, releasing optimizations across the system’s core computing and scheduling functions.\n\nThe release covers core operators, communications, memory management, inference workflows and task scheduling. DeepInfer is handling large-scale user traffic for DeepSeek V4.1 Flash in production.\n\nThe code release provides production infrastructure for running DeepSeek inference workloads on Huawei Ascend hardware.",
+      "signal_score": 9.0,
+      "community_metrics": {
+        "query": "AI systems GPU serving quantization research release",
+        "rank": 6
+      }
+    },
+    {
+      "id": "e82cc36cadb4",
+      "source": "exa_news",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "published_at": "2026-12-01T18:00:22.000Z",
+      "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.\n\n...\n\n## Bringing NVIDIA Vera Rubin to AWS Customers\n\nNow generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fine-tuning large models and, at EC2 UltraCluster scale, training and serving the largest frontier models.\n\nIn addition, Amazon EC2 P7-Rubin instances deliver 2.6x the GPU compute of previous-generation P6-B300 instances. \n\nAccelerated by NVIDIA Rubin GPUs, they support medium- to large-scale training and inference, including reasoning and multimodal inference for models of up to approximately 1 trillion parameters, as well as reinforcement learning-based post-training. The instances help customers reduce training time and deliver high-throughput, low-latency inference for larger, more complex AI models.",
+      "signal_score": 8.0,
+      "community_metrics": {
+        "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 7
+      }
+    },
+    {
+      "id": "8242f915a506",
+      "source": "exa_news",
+      "title": "NVIDIA Nemotron is now available in Elastic Inference Service (EIS) | Elastic Blog",
+      "url": "https://www.elastic.co/blog/nvidia-nemotron-elastic-inference-service",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "excerpt": "We are excited to announce NVIDIA Nemotron open models, including Nemotron 3 Ultra, Nemotron 3 Nano, 3.5 Lightning, and 3.5 Super VL, are now generally available across all Elastic cloud regions in Elastic Inference Service (EIS). Organizations can instantly access these pre-integrated models to power AI agents and assistants without additional infrastructure or operational overhead.\n\nUse Nemotron to power conversations with Elastic AI Agent in Elastic Agent Builder or with our AI Assistant. EIS handles models serving, so your team can focus on asking questions, exploring data, and building useful agents without deploying or managing model infrastructure.",
+      "signal_score": 8.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 7
+      }
+    },
+    {
+      "id": "f4bd8dc1e042",
+      "source": "exa_news",
+      "title": "What’s new in AI infrastructure and orchestration in November",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "excerpt": "November 30, 2026\n\n...\n\n#### Product, technology, and tools updates\n\n- New TPUs: TPU 8tx and TPU 8i Max expand our eighth-generation TPU portfolio alongside TPU 8t and 8i — making that four purpose-built TPU systems introduced in a single year. TPU 8tx pairs TPU 8t silicon with 5th Gen AMD EPYC host CPUs and the Boardfly network, providing hardware-level confidential inference and fine-tuning for regulated industries, while TPU 8i Max packs dual TPU 8i dies onto a single package, doubling compute, on-chip SRAM, and HBM bandwidth (384 GB HBM at 17.2 TB/s) per rack for massive context windows.\n- New open-source library: TPU Sync is an open-source, native C++ model-state library that unifies chip HBM, host DRAM, shared storage, and data center networking across Cloud TPU clusters. It accelerates zero-copy KV cache tiering and transfers for disaggregated LLM inference, slashing KV transfer latency and time-to-first-token by over 90%, alongside rapid model weight transfers for reinforcement learning (RL) loops.\n- AI Hypercomputer product update: Cloud Pathways is now generally available on GKE, bringing the native Google DeepMind distributed ML runtime behind Gemini to Google Cloud customers. Its single-controller architecture lets a single Python/JAX client coordinate multi-slice and multi-host Cloud TPU workloads across thousands of chips, with built-in elastic training, suspend-resume to Cloud Storage, and slice hot-swapping.\n- GKE product update: GKE dynamic slicing for TPUs, now generally available, decouples logical TPU slice formation from physical node-pool provisioning using optical circuit switching (OCS) to dynamically stitch together or partition TPU topologies on the fly. It reduces AI workload startup times by up to 5x and recovery times by 4.5x across configurations scaling up to 8,000-chip slices.\n- Open-source agent infrastructure: Ahead of KubeCon + CloudNativeCon North America, Agent Substrate, gVisor, and OpenRL were accepted into the CNCF Sandbox, while Agent Substrate reached 1.0 and became generally available on GKE. Agent Substrate decouples stateful agent sessions from active compute, restoring snapshotted idle sessions onto warm worker pools in under 500 milliseconds at up to 10x the density of standard containers. OpenRL, meanwhile, adds Kubernetes-native orchestration for RL post-training and evaluation loops.\n\n...\n\n- Benchmark report: In New AI training performance benchmarks for Google TPUs and NVIDIA GPUs on Google Cloud, we published 10 MLPerf Training v6.1 submissions built on AI Hypercomputer across seventh-generation Ironwood TPUs (scaling up to 8,192 chips) and NVIDIA Blackwell and Blackwell Ultra GPUs — including inaugural benchmark results for agentic reinforcement learning using open software stacks like JAX, MaxText, and vLLM.\n\n...\n\n- New open-source product: Working with Meta, we open-sourced TorchTPU, a native PyTorch stack that integrates Google TPUs directly into the PyTorch ecosystem alongside GPUs and CPUs. Now developers can train, serve, and deploy models natively on TPUs using familiar frameworks like Hugging Face, vLLM, and TorchTitan.",
+      "signal_score": 7.0,
+      "community_metrics": {
+        "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 8
+      }
+    },
+    {
+      "id": "a3827f18c8f9",
+      "source": "exa_news",
+      "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes - InfoQ",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters",
+      "published_at": "2026-12-01T10:08:00.000Z",
+      "excerpt": "Hugging Face has published a reproducible recipe for harness adapters: small LoRA adapters trained with reinforcement learning inside a specific agent harness, while the base model stays frozen. The release includes adapters for Qwen3.8-27B under Pi, OpenCode, and Hermes Agent, plus a merged super-adapter, GGUF builds, training tasks, and a safeagents plugin, all in a Hugging Face collection.",
+      "signal_score": 7.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
         "rank": 8
       }
     }
