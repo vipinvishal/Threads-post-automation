@@ -42,19 +42,19 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-03 IST
+Last refreshed: 2026-12-04 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
 - RAG vs MCP for Agent Data Retrieval | angle: Compare static retrieval-augmented generation against dynamic model-driven tool fetching on identical product datasets. | objective: reply | score: 8.67 | sources: 99e71af69b11
-- Scoped Hybrid Search for Coding Agents | angle: Explain why combining local BM25 keyword search with vector embeddings in a single MCP server outperforms full repository dumps. | objective: share | score: 8.5 | sources: 18ceb2e42aa3
+- Code Mode vs Standard Tool Calling in Agent APIs | angle: Show how letting agents write short Python scripts instead of round-tripping tool payloads saves context and latency. | objective: reply | score: 8.5 | sources: 8af22e3ced1a
 - Online vs Offline Quantization for Large Models | angle: Explain why online quantization at model load time skips offline export calibration without accuracy loss. | objective: share | score: 8.33 | sources: 98b2a3a6f74b
-- Code Mode vs Standard Tool Calling in Agent APIs | angle: Show how letting agents write short Python scripts instead of round-tripping tool payloads saves context and latency. | objective: reply | score: 8.33 | sources: 8af22e3ced1a
+- KV Cache Quantization for Low-Bit Inference | angle: Explain how grid-coded quantization seals and compresses KV cache blocks to boost decode throughput. | objective: share | score: 8.33 | sources: 128c6029d218
+- Agentic Harness Configuration over Model Swapping | angle: Examine how tuning agent configuration points like native function calling outperforms swapping underlying base models. | objective: reply | score: 8.33 | sources: 4f601c367a78
+- Open-Weight Mixture-of-Experts Architecture Trade-offs | angle: Break down how hybrid MoE designs balance active parameters, multi-modal inputs, and token context windows. | objective: share | score: 8.33 | sources: 654530d66fc0
 - Microscaling FP4 vs FP8 for Long-Context Serving | angle: Break down how 4-bit MXFP4 checkpoints free up decode node memory for concurrent long-context sessions compared to FP8. | objective: share | score: 8.17 | sources: c2b8876735b3
-- HTTP/1.1 vs HTTP/2 for Terabyte Model Distribution | angle: Explain why switching from multiplexed HTTP/2 to independent HTTP/1.1 connections speeds up terabyte model transfers 50x. | objective: share | score: 8.0 | sources: 6a9364c7372d
-- Speculative Decoding with Draft Models | angle: Show how tiny draft models accelerate massive LLM text generation by verifying multiple tokens in a single parallel forward pass. | objective: share | score: 8.0 | sources: b62ce134d722
 - Agentic Harness SDK Architecture | angle: Examine how decoupling agent runtimes from underlying models using structured orchestrator SDKs simplifies production tool orchestration. | objective: reply | score: 8.0 | sources: 6f39503cbb42
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
