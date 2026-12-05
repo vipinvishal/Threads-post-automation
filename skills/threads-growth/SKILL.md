@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Code Mode in Agent APIs | angle: Show how letting agents write short Python scripts instead of round-tripping tool payloads saves context and latency. | objective: reply | score: 8.83 | sources: 8af22e3ced1a
-- Sparse Attention and KV Cache Compression | angle: Explain how sparse attention blocks and customized KV compression reduce HBM memory overhead during long context inference. | objective: share | score: 8.67 | sources: fad78cdb95dc
-- Native 3-Bit KV Caching on Consumer and Enterprise GPUs | angle: Explain how octave KV codebooks and custom HIP kernels squeeze KV cache memory footprint down to 3 bits. | objective: share | score: 8.67 | sources: d8249a2a43dd
-- Microscaling FP4 vs FP8 for Long-Context Serving | angle: Break down how 4-bit MXFP4 checkpoints free up decode node memory for concurrent long-context sessions compared to FP8. | objective: share | score: 8.5 | sources: c2b8876735b3
-- vLLM Model Runner V2 and Engine Upgrades | angle: Explore how vLLM's transition to Model Runner V2 and standardized KV layouts impacts custom serving engine pipelines. | objective: reply | score: 8.5 | sources: dbac5f379fe1
-- Day-0 Multimodal MoE Serving on AMD and NVIDIA | angle: Examine how new MoE architectures with N-gram embeddings and MTP modules execute efficiently on single GPU nodes. | objective: share | score: 8.5 | sources: 722cb11cfc0d, 2728b6317d1c
-- Neural-Symbolic Multi-Agent Frameworks | angle: Compare traditional pure-LLM agent loops against hybrid neural-symbolic frameworks with formal logic and persistent memory. | objective: reply | score: 8.5 | sources: 30b9303795ec
-- GraphRAG with Exact Cell Citations | angle: Show how table-aware GraphRAG architectures extract precise spreadsheet cells and layout artifacts instead of flattened text. | objective: share | score: 8.5 | sources: ee6ad99c3fc0
+- Native 3-Bit KV Caching | angle: Explain how octave KV codebooks and custom HIP kernels squeeze KV cache memory footprint down to 3 bits on AMD and consumer hardware. | objective: share | score: 8.67 | sources: 5aab0dbbd1c1
+- Table-Aware GraphRAG | angle: Show how layout-aware document processing extracts precise spreadsheet cells and charts instead of flattened text. | objective: share | score: 8.67 | sources: ee6ad99c3fc0, 00bcf2f392de
+- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how 4-bit MXFP4 checkpoints and fused MoE kernels free up decode node memory for high concurrency. | objective: share | score: 8.5 | sources: 2728b6317d1c, 948a11d06828
+- RAG vs. Model Context Protocol (MCP) | angle: Compare static text indexing against live agent tool calls on identical test questions to evaluate retrieval accuracy. | objective: reply | score: 8.5 | sources: 99e71af69b11
+- Pixel-Based Retrieval (PixelRAG) | angle: Explore how rendering documents into screenshot tiles preserves tables and charts for direct reader model interpretation. | objective: share | score: 8.33 | sources: f24393959a36
+- Type-Safe Agentic Workflows in Enterprise | angle: Examine how Java and Kotlin backends handle agent state compaction, durability, and type-safe graphs. | objective: reply | score: 8.17 | sources: e5d9d3d3d627
+- Hardware-Specific Inference Acceleration | angle: Review how hardware vendors tune open models to achieve 2x throughput under strict inter-token latency limits. | objective: share | score: 8.17 | sources: 51915f8ecaee
+- Autonomous Agent Harnesses and Local Control | angle: Look at how open-source agent harnesses built around plugin ecosystems allow self-hosted LLMs to manage dev environments. | objective: reply | score: 8.17 | sources: b456b3a93468
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
