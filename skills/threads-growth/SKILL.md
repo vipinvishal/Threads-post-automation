@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-05 IST
+Last refreshed: 2026-12-06 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
 - Native 3-Bit KV Caching | angle: Explain how octave KV codebooks and custom HIP kernels squeeze KV cache memory footprint down to 3 bits on AMD and consumer hardware. | objective: share | score: 8.67 | sources: 5aab0dbbd1c1
-- Table-Aware GraphRAG | angle: Show how layout-aware document processing extracts precise spreadsheet cells and charts instead of flattened text. | objective: share | score: 8.67 | sources: ee6ad99c3fc0, 00bcf2f392de
-- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how 4-bit MXFP4 checkpoints and fused MoE kernels free up decode node memory for high concurrency. | objective: share | score: 8.5 | sources: 2728b6317d1c, 948a11d06828
-- RAG vs. Model Context Protocol (MCP) | angle: Compare static text indexing against live agent tool calls on identical test questions to evaluate retrieval accuracy. | objective: reply | score: 8.5 | sources: 99e71af69b11
+- RAG vs. Model Context Protocol (MCP) | angle: Compare static text indexing against live agent tool calls on identical test questions to evaluate retrieval accuracy. | objective: reply | score: 8.67 | sources: 99e71af69b11
+- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how 4-bit MXFP4 checkpoints and fused MoE kernels free up decode node memory for high concurrency. | objective: share | score: 8.5 | sources: 2728b6317d1c
 - Pixel-Based Retrieval (PixelRAG) | angle: Explore how rendering documents into screenshot tiles preserves tables and charts for direct reader model interpretation. | objective: share | score: 8.33 | sources: f24393959a36
-- Type-Safe Agentic Workflows in Enterprise | angle: Examine how Java and Kotlin backends handle agent state compaction, durability, and type-safe graphs. | objective: reply | score: 8.17 | sources: e5d9d3d3d627
+- Context Window Management for Coding Agents | angle: Examine how local stashing prevents agents from burning context space and tokens on massive tool output files. | objective: reply | score: 8.33 | sources: cf0fb7003005
 - Hardware-Specific Inference Acceleration | angle: Review how hardware vendors tune open models to achieve 2x throughput under strict inter-token latency limits. | objective: share | score: 8.17 | sources: 51915f8ecaee
-- Autonomous Agent Harnesses and Local Control | angle: Look at how open-source agent harnesses built around plugin ecosystems allow self-hosted LLMs to manage dev environments. | objective: reply | score: 8.17 | sources: b456b3a93468
+- Distributed Serving and Hierarchical Caching | angle: Break down how prefill-decode disaggregation and unified radix trees speed up large model inference serving. | objective: share | score: 8.17 | sources: 7c015ce14ce6
+- Trillion-Parameter MoE Infrastructure | angle: Analyze the hardware and memory requirements needed to run massive 1.1T open-weight mixture-of-experts models. | objective: share | score: 8.17 | sources: 1fbd928aab2f
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
