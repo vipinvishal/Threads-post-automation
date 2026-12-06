@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
+- Agent Memory Architecture | angle: Examine why naive context accumulation fails for autonomous coding agents and how proper memory tiering solves it. | objective: reply | score: 8.83 | sources: hn-50779419
 - Native 3-Bit KV Caching | angle: Explain how octave KV codebooks and custom HIP kernels squeeze KV cache memory footprint down to 3 bits on AMD and consumer hardware. | objective: share | score: 8.67 | sources: 5aab0dbbd1c1
-- RAG vs. Model Context Protocol (MCP) | angle: Compare static text indexing against live agent tool calls on identical test questions to evaluate retrieval accuracy. | objective: reply | score: 8.67 | sources: 99e71af69b11
-- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how 4-bit MXFP4 checkpoints and fused MoE kernels free up decode node memory for high concurrency. | objective: share | score: 8.5 | sources: 2728b6317d1c
-- Pixel-Based Retrieval (PixelRAG) | angle: Explore how rendering documents into screenshot tiles preserves tables and charts for direct reader model interpretation. | objective: share | score: 8.33 | sources: f24393959a36
-- Context Window Management for Coding Agents | angle: Examine how local stashing prevents agents from burning context space and tokens on massive tool output files. | objective: reply | score: 8.33 | sources: cf0fb7003005
-- Hardware-Specific Inference Acceleration | angle: Review how hardware vendors tune open models to achieve 2x throughput under strict inter-token latency limits. | objective: share | score: 8.17 | sources: 51915f8ecaee
-- Distributed Serving and Hierarchical Caching | angle: Break down how prefill-decode disaggregation and unified radix trees speed up large model inference serving. | objective: share | score: 8.17 | sources: 7c015ce14ce6
-- Trillion-Parameter MoE Infrastructure | angle: Analyze the hardware and memory requirements needed to run massive 1.1T open-weight mixture-of-experts models. | objective: share | score: 8.17 | sources: 1fbd928aab2f
+- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how 4-bit MXFP4 checkpoints and fused MoE kernels free up decode node memory for high concurrency. | objective: share | score: 8.67 | sources: 2728b6317d1c
+- Pixel-Based Retrieval (PixelRAG) | angle: Explore how rendering documents into screenshot tiles preserves tables and charts for direct reader model interpretation. | objective: share | score: 8.5 | sources: f24393959a36
+- Distributed Serving and Hierarchical Caching | angle: Break down how prefill-decode disaggregation and unified radix trees speed up large model inference serving. | objective: share | score: 8.5 | sources: 9c676438c9e7, 7c015ce14ce6
+- Coding Agent Evaluation Challenges | angle: Analyze the reward-hacking pitfalls and tool-schema brittleness exposed when training specialized coding agents. | objective: reply | score: 8.5 | sources: b5fe04544804
+- Production AI Observability and Tracing | angle: Explain how integrated OpenTelemetry-based tracing catches retrieval and prompt failures before they impact users. | objective: share | score: 8.5 | sources: 0f25bb031334
+- Local Low-Bit Inference Paths | angle: Break down how quantization-aware distillation pipelines achieve stable 3-bit execution on local CPUs and GPUs. | objective: share | score: 8.33 | sources: 550b421a538f
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
