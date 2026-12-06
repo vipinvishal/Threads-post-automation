@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-06 IST
+Last refreshed: 2026-12-07 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Agent Memory Architecture | angle: Examine why naive context accumulation fails for autonomous coding agents and how proper memory tiering solves it. | objective: reply | score: 8.83 | sources: hn-50779419
-- Native 3-Bit KV Caching | angle: Explain how octave KV codebooks and custom HIP kernels squeeze KV cache memory footprint down to 3 bits on AMD and consumer hardware. | objective: share | score: 8.67 | sources: 5aab0dbbd1c1
-- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how 4-bit MXFP4 checkpoints and fused MoE kernels free up decode node memory for high concurrency. | objective: share | score: 8.67 | sources: 2728b6317d1c
-- Pixel-Based Retrieval (PixelRAG) | angle: Explore how rendering documents into screenshot tiles preserves tables and charts for direct reader model interpretation. | objective: share | score: 8.5 | sources: f24393959a36
-- Distributed Serving and Hierarchical Caching | angle: Break down how prefill-decode disaggregation and unified radix trees speed up large model inference serving. | objective: share | score: 8.5 | sources: 9c676438c9e7, 7c015ce14ce6
-- Coding Agent Evaluation Challenges | angle: Analyze the reward-hacking pitfalls and tool-schema brittleness exposed when training specialized coding agents. | objective: reply | score: 8.5 | sources: b5fe04544804
-- Production AI Observability and Tracing | angle: Explain how integrated OpenTelemetry-based tracing catches retrieval and prompt failures before they impact users. | objective: share | score: 8.5 | sources: 0f25bb031334
-- Local Low-Bit Inference Paths | angle: Break down how quantization-aware distillation pipelines achieve stable 3-bit execution on local CPUs and GPUs. | objective: share | score: 8.33 | sources: 550b421a538f
+- Native 3-Bit KV Caching | angle: Explain how Octave KV's 3-bit format and native HIP kernels on AMD hardware expand context capacity without hitting VRAM bottlenecks. | objective: share | score: 8.67 | sources: 5aab0dbbd1c1
+- Pixel-Based Retrieval (PixelRAG) | angle: Explore how rendering documents into screenshot tiles preserves structured data like tables and charts for direct reader model ingestion. | objective: share | score: 8.67 | sources: f24393959a36
+- Agent Memory Architecture | angle: Examine why naive context accumulation fails for autonomous coding agents and how proper memory tiering and pruning solve it. | objective: reply | score: 8.67 | sources: hn-50779419
+- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how MXFP4 fused MoE kernels and monokernel mode eliminate small kernel launch overheads for MoE models on ROCm/vLLM. | objective: share | score: 8.5 | sources: 2728b6317d1c
+- Context Offloading and Stash Tools | angle: Explain how offloading large tool outputs to local folders with short previews protects model context windows from token bloat. | objective: share | score: 8.5 | sources: cf0fb7003005
+- Expert Pruning for KV Cache Expansion | angle: Explore how sparse expert pruning mechanisms (like MoNE) free up substantial GPU memory space to maximize KV cache allocation. | objective: share | score: 8.5 | sources: 9b8a30118ece
+- Distributed Serving and Hierarchical Caching | angle: Break down how prefill-decode disaggregation and advanced serving engines like vLLM and SGLang v1.0 scale throughput for large models. | objective: share | score: 8.33 | sources: 9c676438c9e7, 7c015ce14ce6
+- Production AI Observability and Tracing | angle: Show how integrated OpenTelemetry-based tracing and prompt management catch silent agent execution and retrieval errors early. | objective: share | score: 8.33 | sources: 0f25bb031334
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
