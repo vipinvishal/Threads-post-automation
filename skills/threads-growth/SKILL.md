@@ -42,14 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-07 IST
+Last refreshed: 2026-12-08 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Why RAG quality often fails before retrieval starts | angle: Show how document cleaning and chunk boundaries corrupt otherwise good retrieval. | objective: share | score: 6.0 | sources: evergreen fallback
-- KV-cache pressure versus GPU utilization | angle: Explain why a busy GPU can still deliver poor inference throughput. | objective: reply | score: 5.5 | sources: evergreen fallback
+- Offloading KV cache to NVMe SSDs | angle: Explain how MiniMax's MFlashKV uses SSDs instead of scarce HBM for context caching to cut costs. | objective: share | score: 8.83 | sources: 26133994834c
+- Microsoft Freehand agent harness performance | angle: Analyze why minimal runtime harnesses outperform complex first-party tool wrappers for coding agents. | objective: reply | score: 8.67 | sources: 7bca412c996e
+- Agentic inference tuning with NVIDIA NIM | angle: Show how automated agentic tuning doubles throughput for open models without hardware changes. | objective: reply | score: 8.5 | sources: cb065b2f968f
+- Agentfile standard in Llamafile 0.10.7 | angle: Show how embedding agent runtimes into single executable files simplifies local multi-tool execution. | objective: reply | score: 8.5 | sources: bcd7d1b9a76d, 540210d03bf1
+- LangChainRust 0.33.0 observability and decision ledgers | angle: Explain why Rust-based agent frameworks are adding decision ledgers for deterministic debugging. | objective: reply | score: 8.33 | sources: 6e0c6c0da127
+- KV cache quantization on AMD MI300X | angle: Show how storing KV cache in FP8 or INT4 fits 2.7x more long-context users on single accelerators. | objective: share | score: 8.33 | sources: 6f81cc53338d
+- MoE active parameters vs total weights | angle: Clarify how models like Qwen4-35B-A3B and Poolside Laguna S 2.1 deliver frontier performance using tiny active counts. | objective: reply | score: 8.33 | sources: 47907761361a, b5fe04544804
+- Extremely low-bit model compression via LittleBit | angle: Examine how binary latent factors and low-rank factorization achieve 31x memory cuts on large models. | objective: share | score: 8.33 | sources: 37d3f84d445b
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
