@@ -48,14 +48,8 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Native 3-Bit KV Caching | angle: Explain how Octave KV's 3-bit format and native HIP kernels on AMD hardware expand context capacity without hitting VRAM bottlenecks. | objective: share | score: 8.67 | sources: 5aab0dbbd1c1
-- Pixel-Based Retrieval (PixelRAG) | angle: Explore how rendering documents into screenshot tiles preserves structured data like tables and charts for direct reader model ingestion. | objective: share | score: 8.67 | sources: f24393959a36
-- Agent Memory Architecture | angle: Examine why naive context accumulation fails for autonomous coding agents and how proper memory tiering and pruning solve it. | objective: reply | score: 8.67 | sources: hn-50779419
-- MoE Day-0 Serving and MXFP4 Quantization | angle: Break down how MXFP4 fused MoE kernels and monokernel mode eliminate small kernel launch overheads for MoE models on ROCm/vLLM. | objective: share | score: 8.5 | sources: 2728b6317d1c
-- Context Offloading and Stash Tools | angle: Explain how offloading large tool outputs to local folders with short previews protects model context windows from token bloat. | objective: share | score: 8.5 | sources: cf0fb7003005
-- Expert Pruning for KV Cache Expansion | angle: Explore how sparse expert pruning mechanisms (like MoNE) free up substantial GPU memory space to maximize KV cache allocation. | objective: share | score: 8.5 | sources: 9b8a30118ece
-- Distributed Serving and Hierarchical Caching | angle: Break down how prefill-decode disaggregation and advanced serving engines like vLLM and SGLang v1.0 scale throughput for large models. | objective: share | score: 8.33 | sources: 9c676438c9e7, 7c015ce14ce6
-- Production AI Observability and Tracing | angle: Show how integrated OpenTelemetry-based tracing and prompt management catch silent agent execution and retrieval errors early. | objective: share | score: 8.33 | sources: 0f25bb031334
+- Why RAG quality often fails before retrieval starts | angle: Show how document cleaning and chunk boundaries corrupt otherwise good retrieval. | objective: share | score: 6.0 | sources: evergreen fallback
+- KV-cache pressure versus GPU utilization | angle: Explain why a busy GPU can still deliver poor inference throughput. | objective: reply | score: 5.5 | sources: evergreen fallback
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
