@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-08 IST
+Last refreshed: 2026-12-09 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
 - KV Cache Offloading to SSDs | angle: Explain how MiniMax's MFlashKV uses NVMe SSDs instead of scarce HBM for context caching to cut costs. | objective: share | score: 8.83 | sources: 8811819a323a, b3afa0f71de9
-- Minimal Agent Harnesses | angle: Analyze why minimal runtime harnesses outperform complex first-party tool wrappers for coding agents. | objective: reply | score: 8.83 | sources: 9151035578a0
-- Agent Execution Reporting Failures | angle: Discuss the silent failure mode where coding agents report success despite OS permission errors. | objective: reply | score: 8.67 | sources: hn-50805448
-- Agentic Inference Tuning | angle: Show how automated agentic tuning doubles throughput for open models without hardware changes. | objective: reply | score: 8.5 | sources: cb065b2f968f
+- Agentic Inference Tuning | angle: Show how automated agentic tuning doubles throughput for open models without hardware changes. | objective: reply | score: 8.67 | sources: cb065b2f968f
+- Agent Token Cost Governance | angle: Provide patterns for calculating and controlling agent token costs before shipping code. | objective: share | score: 8.67 | sources: 83de1dce688f
 - Single Executable Agent Runtimes | angle: Show how embedding agent runtimes into single executable files simplifies local multi-tool execution. | objective: reply | score: 8.5 | sources: bcd7d1b9a76d
-- Agent Token Cost Governance | angle: Provide patterns for calculating and controlling agent token costs before shipping code. | objective: share | score: 8.5 | sources: 83de1dce688f
-- RAG Pipeline Hallucination Detection | angle: Explain how programmatic document loading and answer-grounding checks improve RAG reliability. | objective: reply | score: 8.5 | sources: 5ed0a8e76b38
-- Rust-Based Agent Observability | angle: Explain why Rust-based agent frameworks are adding decision ledgers for deterministic debugging. | objective: reply | score: 8.33 | sources: 6e0c6c0da127
+- Rust-Based Agent Observability | angle: Explain why Rust-based agent frameworks are adding decision ledgers for deterministic debugging. | objective: reply | score: 8.5 | sources: 6e0c6c0da127
+- Co-Designed Inference Hardware | angle: Analyze how co-designing open-weight models with specialized chips like Trainium3 reduces serving costs. | objective: reply | score: 8.5 | sources: 818fcf59a568
+- MoE Model Pretraining Recipes | angle: Examine the pretraining innovations behind open-weight mixture-of-experts architectures like Beam 2. | objective: share | score: 8.33 | sources: 20de6b1093b0
+- Production Inference Bottlenecks | angle: Review how distributed serving frameworks handle multi-tenant quality of service and cache routing. | objective: share | score: 8.33 | sources: aecfe3bda5e0
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
