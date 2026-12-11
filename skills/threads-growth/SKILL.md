@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-11 IST
+Last refreshed: 2026-12-12 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- KV Cache Offloading with NVMe SSDs | angle: Explain how offloading KV cache blocks to NVMe SSDs via engines like MFlashKV helps maintain high throughput for 1M-token agent prompts without hitting HBM walls. | objective: reply | score: 8.83 | sources: b01f7272a12e
-- Session History Memory Tools for Coding Agents | angle: Explore how local SQLite-based search tools like cocomem let coding agents index and retrieve past session logs after context compaction. | objective: click | score: 8.67 | sources: 6f1aee0e0b2f
+- KV Cache Offloading with NVMe SSDs | angle: Explain how offloading KV cache blocks to NVMe SSDs via engines like MFlashKV helps maintain high throughput for massive agent prompts without hitting HBM walls. | objective: reply | score: 8.83 | sources: b01f7272a12e
+- Sparse Indexing for 1M-Token Contexts | angle: Explain how sparse indexers allow models to selectively attend to relevant parts of a 1M-token context window without blowing up memory. | objective: share | score: 8.83 | sources: 05e87074e4d8
 - Long-Context KV Cache Quantization with NVFP4 | angle: Examine how execution pipelines like BiTonic handle NVFP4 KV cache decoding on Hopper tensor cores without massive dequantization overhead. | objective: reply | score: 8.67 | sources: bfceba8054c8
-- Self-Speculating Diffusion Language Models | angle: Break down how self-speculative diffusion models like ZAYA1.5-8B-Diffusion draft and verify in a single forward pass to accelerate enterprise agent workflows. | objective: share | score: 8.67 | sources: 34c396ad4832
-- Diffusion LLM Dynamic GPU Serving Systems | angle: Break down how dLLMSlice uses elastic SM partitioning and layer-preemptible refresh to cut diffusion LLM serving costs by 23%. | objective: share | score: 8.5 | sources: 402f92c7b48d
-- Mixture-of-Experts Pretraining and Inference | angle: Analyze how massive open-weight MoE models like Amazon Ergo maintain high token throughput with sparse active parameters. | objective: share | score: 8.5 | sources: c72da979d48f
-- Command-Line Agent Files and Portable LLMs | angle: Analyze how Mozilla.ai's Llamafile introduces Agentfile and agent.cpp for running local decision models in a single executable. | objective: share | score: 8.5 | sources: bcd7d1b9a76d
+- Self-Speculating Diffusion Language Models | angle: Break down how self-speculative diffusion models like ZAYA1.5-8B-Diffusion draft and verifies in a single forward pass to accelerate enterprise agent workflows. | objective: share | score: 8.67 | sources: 34c396ad4832
 - Local Speculative Decoding on Client Hardware | angle: Analyze day-0 deployment benchmarks for models using speculative decoding and multi-token prediction on local client processors. | objective: reply | score: 8.5 | sources: ab32732c5ccd
+- Agent Context Management via Autonomous Pruning | angle: Explore how letting models manage their own context history reduces token overhead and improves agent task performance. | objective: share | score: 8.5 | sources: eadff5267444
+- Mixture-of-Experts Inference Parallelism | angle: Analyze how massive open-weight MoE models like Amazon Ergo maintain high token throughput with sparse active parameters. | objective: share | score: 8.5 | sources: d4c814ff1867
+- Specialized Retrieval Models for Enterprise Agents | angle: Discuss how dedicated agentic search models reduce latency and improve relevance compared to general frontier LLMs. | objective: click | score: 8.5 | sources: ecdf95285003
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
