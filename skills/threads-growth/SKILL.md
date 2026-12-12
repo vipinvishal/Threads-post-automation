@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-12 IST
+Last refreshed: 2026-12-13 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- KV Cache Offloading with NVMe SSDs | angle: Explain how offloading KV cache blocks to NVMe SSDs via engines like MFlashKV helps maintain high throughput for massive agent prompts without hitting HBM walls. | objective: reply | score: 8.83 | sources: b01f7272a12e
+- KV Cache Offloading with NVMe SSDs | angle: Explain how offloading KV cache blocks to NVMe SSDs via engines like MFlashKV helps maintain high throughput for massive agent prompts without hitting HBM walls. | objective: reply | score: 9.0 | sources: b01f7272a12e
 - Long-Context KV Cache Quantization with NVFP4 | angle: Examine how execution pipelines like BiTonic handle NVFP4 KV cache decoding on Hopper tensor cores without massive dequantization overhead. | objective: reply | score: 8.67 | sources: bfceba8054c8
 - Self-Speculating Diffusion Language Models | angle: Break down how self-speculative diffusion models like ZAYA1.5-8B-Diffusion draft and verify in a single forward pass to accelerate enterprise agent workflows. | objective: share | score: 8.67 | sources: 34c396ad4832
+- Compiler-Driven KV Cache Optimizations | angle: Explain how compiler frameworks like KVCC compile multiple KV cache optimizations into vLLM and SGLang without manual source code rewrites. | objective: reply | score: 8.67 | sources: c3beac75288e
+- Graph Memory Systems for Persistent AI Agents | angle: Explore how connecting coding agents to shared graph memory layers prevents repeated mistakes across independent sessions. | objective: share | score: 8.67 | sources: 61dec2b89f10
 - Agent Context Management via Autonomous Pruning | angle: Explore how letting models manage their own context history reduces token overhead and improves agent task performance. | objective: share | score: 8.5 | sources: eadff5267444
 - Mixture-of-Experts Inference Parallelism | angle: Analyze how massive open-weight MoE models like Amazon Ergo maintain high token throughput with sparse active parameters. | objective: share | score: 8.5 | sources: d4c814ff1867
-- Graph Memory Systems for Persistent AI Agents | angle: Explore how connecting coding agents to shared graph memory layers prevents repeated mistakes across independent sessions. | objective: share | score: 8.5 | sources: 61dec2b89f10
-- Inference Engine Optimization in Rust | angle: Examine how custom Rust inference engines like Cloudflare's Infire experiment with type-safe memory management and custom GPU kernel tuning. | objective: click | score: 8.5 | sources: bdc60f609981
-- Compiler-Driven KV Cache Optimizations | angle: Explain how compiler frameworks like KVCC compile multiple KV cache optimizations into vLLM and SGLang without manual source code rewrites. | objective: reply | score: 8.5 | sources: c3beac75288e
+- Search Rigging and Benchmarking Bias | angle: Examine how evaluation setups and search tools can be implicitly rigged to favor specific model architectures in research benchmarks. | objective: reply | score: 8.5 | sources: hn-50863065
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
