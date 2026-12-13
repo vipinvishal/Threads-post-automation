@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-13 IST
+Last refreshed: 2026-12-14 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Zyphra ZAYA Diffusion Language Models | angle: Decoding text faster with non-autoregressive diffusion models that activate fewer active parameters. | objective: share | score: 9.0 | sources: 5859918b057f
 - Coordinated KV Cache Residency Engine (CoRE) | angle: Sharing KV blocks globally across instances to cut agentic LLM time-to-first-token by up to 52%. | objective: reply | score: 9.0 | sources: 87f25d450e50
-- Databricks Instructed-Retriever-2 | angle: Using a dedicated agentic search model to filter enterprise documents before hitting main LLMs. | objective: reply | score: 8.83 | sources: ecdf95285003
+- Zyphra ZAYA Diffusion Language Models | angle: Decoding text faster with non-autoregressive diffusion models that activate fewer active parameters. | objective: share | score: 9.0 | sources: 4dc01edcf2f8
 - Cross-Layer KV Cache Compression | angle: Using single latent vectors per 16-layer blocks to bypass the 20x KV cache compression limit. | objective: reply | score: 8.83 | sources: 5a0e998681b8
+- Databricks Instructed-Retriever-2 | angle: Using a dedicated agentic search model to filter enterprise documents before hitting main LLMs. | objective: reply | score: 8.83 | sources: ecdf95285003
 - AWS NeptuneMemory Agent Graph | angle: Storing agent memory in an open-source graph via Model Context Protocol for cross-session persistence. | objective: share | score: 8.83 | sources: 61dec2b89f10
 - Cloudflare Infire | angle: Open-sourcing Cloudflare's custom inference engine in Rust to improve throughput per GPU. | objective: share | score: 8.67 | sources: bdc60f609981
-- Google Genkit for Go | angle: Building production AI apps and RAG workflows using Google's new Go framework. | objective: share | score: 8.67 | sources: 893570d4ca09
 - Amazon Ergo 1.1T Open-Weight Model | angle: Examining Amazon's 1.1T parameter mixture-of-experts model built for coding agents. | objective: reply | score: 8.67 | sources: d4c814ff1867
+- APRO-MoE Adaptive Precision Offloading | angle: Using SSD offloading with adaptive precision to serve massive MoE models without breaking VRAM budgets. | objective: reply | score: 8.67 | sources: 10c39d708eb7
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
