@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- KV Cache Offloading with NVMe SSDs | angle: Explain how offloading KV cache blocks to NVMe SSDs via engines like MFlashKV helps maintain high throughput for massive agent prompts without hitting HBM walls. | objective: reply | score: 9.0 | sources: b01f7272a12e
-- Long-Context KV Cache Quantization with NVFP4 | angle: Examine how execution pipelines like BiTonic handle NVFP4 KV cache decoding on Hopper tensor cores without massive dequantization overhead. | objective: reply | score: 8.67 | sources: bfceba8054c8
-- Self-Speculating Diffusion Language Models | angle: Break down how self-speculative diffusion models like ZAYA1.5-8B-Diffusion draft and verify in a single forward pass to accelerate enterprise agent workflows. | objective: share | score: 8.67 | sources: 34c396ad4832
-- Compiler-Driven KV Cache Optimizations | angle: Explain how compiler frameworks like KVCC compile multiple KV cache optimizations into vLLM and SGLang without manual source code rewrites. | objective: reply | score: 8.67 | sources: c3beac75288e
-- Graph Memory Systems for Persistent AI Agents | angle: Explore how connecting coding agents to shared graph memory layers prevents repeated mistakes across independent sessions. | objective: share | score: 8.67 | sources: 61dec2b89f10
-- Agent Context Management via Autonomous Pruning | angle: Explore how letting models manage their own context history reduces token overhead and improves agent task performance. | objective: share | score: 8.5 | sources: eadff5267444
-- Mixture-of-Experts Inference Parallelism | angle: Analyze how massive open-weight MoE models like Amazon Ergo maintain high token throughput with sparse active parameters. | objective: share | score: 8.5 | sources: d4c814ff1867
-- Search Rigging and Benchmarking Bias | angle: Examine how evaluation setups and search tools can be implicitly rigged to favor specific model architectures in research benchmarks. | objective: reply | score: 8.5 | sources: hn-50863065
+- Zyphra ZAYA Diffusion Language Models | angle: Decoding text faster with non-autoregressive diffusion models that activate fewer active parameters. | objective: share | score: 9.0 | sources: 5859918b057f
+- Coordinated KV Cache Residency Engine (CoRE) | angle: Sharing KV blocks globally across instances to cut agentic LLM time-to-first-token by up to 52%. | objective: reply | score: 9.0 | sources: 87f25d450e50
+- Databricks Instructed-Retriever-2 | angle: Using a dedicated agentic search model to filter enterprise documents before hitting main LLMs. | objective: reply | score: 8.83 | sources: ecdf95285003
+- Cross-Layer KV Cache Compression | angle: Using single latent vectors per 16-layer blocks to bypass the 20x KV cache compression limit. | objective: reply | score: 8.83 | sources: 5a0e998681b8
+- AWS NeptuneMemory Agent Graph | angle: Storing agent memory in an open-source graph via Model Context Protocol for cross-session persistence. | objective: share | score: 8.83 | sources: 61dec2b89f10
+- Cloudflare Infire | angle: Open-sourcing Cloudflare's custom inference engine in Rust to improve throughput per GPU. | objective: share | score: 8.67 | sources: bdc60f609981
+- Google Genkit for Go | angle: Building production AI apps and RAG workflows using Google's new Go framework. | objective: share | score: 8.67 | sources: 893570d4ca09
+- Amazon Ergo 1.1T Open-Weight Model | angle: Examining Amazon's 1.1T parameter mixture-of-experts model built for coding agents. | objective: reply | score: 8.67 | sources: d4c814ff1867
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
