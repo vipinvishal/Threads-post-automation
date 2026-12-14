@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-14 IST
+Last refreshed: 2026-12-15 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Dynamic KV Cache Precision in Inference Engines | angle: Using dynamic KV cache precision adjustments (like Downshift) on single GPUs to prevent request preemption during agentic burst traffic. | objective: reply | score: 8.83 | sources: 1e1a7ef640de
-- MoE Inference with High-Bandwidth Flash Memory | angle: Integrating High-Bandwidth Flash (HBF) with heterogeneous memory architectures to serve large Mixture-of-Experts models that exceed GPU VRAM. | objective: reply | score: 8.83 | sources: 31a2e75718b3
-- Context Engineering vs. Legacy Prompt Engineering | angle: Treating context windows as a managed pipeline of instructions, retrieved knowledge, memory, and structured data delimiters. | objective: share | score: 8.83 | sources: bf98a32f8098
-- Agent Tokenomics and Cost Control Frameworks | angle: Separating application and control planes to track token loops and runaway costs in multi-agent Bedrock or open-source deployments. | objective: share | score: 8.67 | sources: 82611dc2ce36
-- Parallel Tool Calling vs. Sequential Execution in Agents | angle: How simultaneous multi-tool invocations reduce intermediate wait steps and lower agent task completion latency. | objective: reply | score: 8.67 | sources: 562c943576e0
-- Handling AI Deployment Anxiety and Hype Fatigue | angle: Pragmatic developer strategies for filtering out architectural noise and focusing on stable engineering foundations. | objective: reply | score: 8.67 | sources: hn-50890747
-- Lightweight Coding Agent Harnesses vs. Heavy Frameworks | angle: Comparing raw Bash-only agent setups against complex heavy harnesses for local development workflows. | objective: share | score: 8.67 | sources: 0c2c5bcb7ba0
-- Disaggregated Prefill and Decode in Rust Inference Engines | angle: Splitting prefill and decode phases across separate server pools over RDMA to maximize GPU throughput. | objective: share | score: 8.5 | sources: 913a385b6272
+- Dynamic KV Cache Precision | angle: Using dynamic KV cache precision adjustments (like Downshift) on single GPUs to prevent request preemption during agentic burst traffic. | objective: reply | score: 8.83 | sources: 1e1a7ef640de
+- MoE Inference with High-Bandwidth Flash | angle: Integrating High-Bandwidth Flash (HBF) with heterogeneous memory architectures to serve large Mixture-of-Experts models that exceed GPU VRAM. | objective: reply | score: 8.67 | sources: 31a2e75718b3
+- Context Engineering vs Prompt Engineering | angle: Treating context windows as a managed pipeline of instructions, retrieved knowledge, memory, and structured data delimiters. | objective: share | score: 8.67 | sources: bf98a32f8098
+- Agent Tokenomics and Cost Control | angle: Separating application and control planes to track token loops and runaway costs in multi-agent Bedrock or open-source deployments. | objective: share | score: 8.67 | sources: 82611dc2ce36
+- Lightweight Agent Harnesses | angle: Comparing raw Bash-only agent setups against complex heavy harnesses for local development workflows. | objective: share | score: 8.67 | sources: 0c2c5bcb7ba0
+- Handling AI Deployment Anxiety | angle: Pragmatic developer strategies for filtering out architectural noise and focusing on stable engineering foundations. | objective: reply | score: 8.5 | sources: hn-50890747
+- Apple GPU Support in Local Embeddings | angle: Accelerating embedding and reranking batches locally on Apple Silicon using FastEmbed 0.10 and Core ML. | objective: reply | score: 8.5 | sources: 9220e2d85f8d
+- Disaggregated Prefill and Decode | angle: Splitting prefill and decode phases across separate server pools over RDMA to maximize GPU throughput. | objective: share | score: 8.33 | sources: 913a385b6272
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
