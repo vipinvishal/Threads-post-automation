@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Dynamic KV Cache Precision | angle: Using dynamic KV cache precision adjustments (like Downshift) on single GPUs to prevent request preemption during agentic burst traffic. | objective: reply | score: 8.83 | sources: 1e1a7ef640de
+- Decision Models for Agent Safety | angle: Offloading security checks and routing choices to small, fast specialized decision models before invoking heavy reasoning LLMs. | objective: share | score: 8.83 | sources: caab61b182b7
+- Agent Token Cost Control Frameworks | angle: Implementing control planes and optimization patterns to prevent runaway multi-agent token loops and surprise bills. | objective: share | score: 8.83 | sources: 82611dc2ce36
 - Context Engineering vs Prompt Engineering | angle: Treating context windows as a managed pipeline of instructions, retrieved knowledge, memory, and structured data delimiters. | objective: share | score: 8.67 | sources: bf98a32f8098
-- Agent Code REPL Persistence | angle: Allowing coding agents to define and reuse utility functions across conversation turns via an embedded interpreter instead of regenerating code. | objective: reply | score: 8.67 | sources: f0d112a78700
-- Decision Models for Agent Safety | angle: Offloading security checks and routing choices to small, fast specialized decision models before invoking heavy reasoning LLMs. | objective: share | score: 8.67 | sources: caab61b182b7, 9381a63ac1cf
 - Lossless KV Cache Compression in MoE | angle: Recovering gigabytes of inference VRAM for KV caches by compressing NVFP4 expert scales in long-context MoE serving. | objective: share | score: 8.5 | sources: 07d3965e0f7b
-- Profiling Distributed Inference Bottlenecks | angle: Checking profiler traces against physical roofline bounds to avoid misdiagnosing host-side CPU contention as All-Reduce latency. | objective: reply | score: 8.5 | sources: e38fd0916b61
 - Attention Backend Optimization on AMD Hardware | angle: Accelerating long-context inference on AMD Radeon hardware by splitting request histories across work groups and sharing KV loads. | objective: share | score: 8.5 | sources: 34e2d942235c
-- Kubernetes Policy-Driven Inference Control | angle: Placing dedicated control planes on top of vLLM in Kubernetes to handle self-hosted routing, load balancing, and policy enforcement. | objective: share | score: 8.33 | sources: f3724752a3aa
+- Multi-Node Disaggregated Inference Scaling | angle: Using disaggregated prefill and decode across multiple nodes to maximize TCO and throughput on accelerator hardware. | objective: share | score: 8.5 | sources: 830a6082ceb0
+- KV Cache Quantization Bug Fixes | angle: Restoring collapsed model accuracy under aggressive KV cache quantization by subtracting prompt-derived means before RoPE. | objective: share | score: 8.5 | sources: b7ae054345bd
+- Post-Trained Token Efficiency Models | angle: Applying post-training techniques like Nibbling to slash output token counts while preserving core benchmark accuracy. | objective: share | score: 8.33 | sources: a2af800ac098
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
