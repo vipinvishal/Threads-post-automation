@@ -48,14 +48,8 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Decision Models for Agent Safety | angle: Offloading security checks and routing choices to small, fast specialized decision models before invoking heavy reasoning LLMs. | objective: share | score: 8.83 | sources: caab61b182b7
-- KV Cache Quantization Bug Fixes | angle: Restoring collapsed model accuracy under aggressive KV cache quantization by subtracting prompt-derived means before RoPE. | objective: share | score: 8.83 | sources: b7ae054345bd
-- Context Engineering vs Prompt Engineering | angle: Treating context windows as a managed pipeline of instructions, retrieved knowledge, memory, and structured data delimiters. | objective: share | score: 8.67 | sources: bf98a32f8098
-- Lossless KV Cache Compression in MoE | angle: Recovering gigabytes of inference VRAM for KV caches by compressing NVFP4 expert scales in long-context MoE serving. | objective: share | score: 8.67 | sources: 07d3965e0f7b
-- Multi-Node Disaggregated Inference Scaling | angle: Using disaggregated prefill and decode across multiple nodes to maximize TCO and throughput on accelerator hardware. | objective: share | score: 8.5 | sources: 830a6082ceb0
-- Durable Execution in Agent Frameworks | angle: Recovering agent runs from network crashes and process failures using native durable execution backends. | objective: share | score: 8.5 | sources: 6090aa573136
-- Host-Side Bottlenecks in GPU Profiling | angle: Diagnosing whether slow distributed collectives stem from hardware bandwidth or host-side CPU contention and incomplete graph capture. | objective: share | score: 8.5 | sources: e38fd0916b61
-- Lightweight vs Heavy Coding Agent Harnesses | angle: Comparing minimalist bash-only agent harnesses against feature-heavy frameworks for developer coding tasks. | objective: share | score: 8.5 | sources: 0c2c5bcb7ba0
+- Why RAG quality often fails before retrieval starts | angle: Show how document cleaning and chunk boundaries corrupt otherwise good retrieval. | objective: share | score: 6.0 | sources: evergreen fallback
+- KV-cache pressure versus GPU utilization | angle: Explain why a busy GPU can still deliver poor inference throughput. | objective: reply | score: 5.5 | sources: evergreen fallback
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
