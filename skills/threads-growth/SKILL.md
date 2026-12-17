@@ -42,14 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-17 IST
+Last refreshed: 2026-12-18 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Why RAG quality often fails before retrieval starts | angle: Show how document cleaning and chunk boundaries corrupt otherwise good retrieval. | objective: share | score: 6.0 | sources: evergreen fallback
-- KV-cache pressure versus GPU utilization | angle: Explain why a busy GPU can still deliver poor inference throughput. | objective: reply | score: 5.5 | sources: evergreen fallback
+- KV Cache Quantization Bug Fix | angle: Explain how subtracting a prompt-derived mean before RoPE fixes KV cache quantization accuracy without retraining. | objective: share | score: 8.67 | sources: b7ae054345bd, f499f0ef8c6a
+- GPU Profiling Misleading Bottlenecks | angle: Show how CPU contention and incomplete graph captures can make all-reduce look like the bottleneck in profilers. | objective: reply | score: 8.67 | sources: e38fd0916b61
+- Multi-Node Disaggregated Inference Scaling | angle: Break down how splitting prefill and decode across nodes on AMD MI355X hardware changes serving economics. | objective: click | score: 8.5 | sources: 830a6082ceb0
+- Claim-Level RAG Retrieval Databases | angle: Examine how claim-level extraction instead of whole-chunk retrieval saves tokens and grounds agent responses. | objective: share | score: 8.5 | sources: 0608064e517c
+- MoE Expert Scale Compression | angle: Explain how range coding compresses NVFP4 expert scales for long-context mixture-of-experts serving. | objective: reply | score: 8.5 | sources: 07d3965e0f7b
+- Decision Models for Agent Safety Calls | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.5 | sources: caab61b182b7
+- MXFP4 MoE Weight Compression on H200 | angle: Break down how compressing MoE expert weights to MXFP4 frees memory for KV caches without sacrificing H200 throughput. | objective: share | score: 8.33 | sources: cc8ed12f1ebf
+- Graph-Based Agent Workflows in Production | angle: Compare traditional loose agent loops with deterministic, strongly-typed graph workflows for enterprise apps. | objective: reply | score: 8.17 | sources: 4259681bb295
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
