@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- KV Cache Quantization Bug Fix | angle: Explain how subtracting a prompt-derived mean before RoPE fixes KV cache quantization accuracy without retraining. | objective: share | score: 8.67 | sources: b7ae054345bd, f499f0ef8c6a
-- GPU Profiling Misleading Bottlenecks | angle: Show how CPU contention and incomplete graph captures can make all-reduce look like the bottleneck in profilers. | objective: reply | score: 8.67 | sources: e38fd0916b61
-- Multi-Node Disaggregated Inference Scaling | angle: Break down how splitting prefill and decode across nodes on AMD MI355X hardware changes serving economics. | objective: click | score: 8.5 | sources: 830a6082ceb0
-- Claim-Level RAG Retrieval Databases | angle: Examine how claim-level extraction instead of whole-chunk retrieval saves tokens and grounds agent responses. | objective: share | score: 8.5 | sources: 0608064e517c
-- MoE Expert Scale Compression | angle: Explain how range coding compresses NVFP4 expert scales for long-context mixture-of-experts serving. | objective: reply | score: 8.5 | sources: 07d3965e0f7b
-- Decision Models for Agent Safety Calls | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.5 | sources: caab61b182b7
-- MXFP4 MoE Weight Compression on H200 | angle: Break down how compressing MoE expert weights to MXFP4 frees memory for KV caches without sacrificing H200 throughput. | objective: share | score: 8.33 | sources: cc8ed12f1ebf
-- Graph-Based Agent Workflows in Production | angle: Compare traditional loose agent loops with deterministic, strongly-typed graph workflows for enterprise apps. | objective: reply | score: 8.17 | sources: 4259681bb295
+- KV Cache Quantization Fix | angle: Explain how PRO-KV fixes KV cache quantization accuracy without retraining by addressing hidden variance bugs. | objective: share | score: 8.67 | sources: b7ae054345bd, f499f0ef8c6a
+- Lossless Weight Compression | angle: Explore how ECF8 achieves lossless model weight compression with identical outputs, validated at ICLR 2026. | objective: click | score: 8.58 | sources: 5155c9e58b5b
+- Agent Decision Models | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.5 | sources: caab61b182b7
+- Production Agentic RAG Stack | angle: Break down the containerized service graph required for robust production agentic RAG using OpenSearch, Airflow, and Redis. | objective: share | score: 8.5 | sources: 169fd8357d32
+- Equal-Time Prefill in DEP Serving | angle: Explain how combining equal-time prefill and chunked KV offload resolves rank stalls in colocated Data-Parallel + Expert-Parallel setups. | objective: click | score: 8.5 | sources: b1b61636a496
+- MoE Expert Scale Compression | angle: Break down how range coding compresses NVFP4 expert scales to reclaim memory for long-context KV caches. | objective: reply | score: 8.42 | sources: 07d3965e0f7b
+- MXFP4 MoE Serving Optimization | angle: Explain how compressing MoE expert weights to MXFP4 frees memory for KV caches without sacrificing H200 throughput. | objective: share | score: 8.42 | sources: cc8ed12f1ebf
+- PostgreSQL Vector Latency Reduction | angle: Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds. | objective: share | score: 8.42 | sources: d432106ff99f
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
