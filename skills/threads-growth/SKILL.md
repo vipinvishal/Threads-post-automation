@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-18 IST
+Last refreshed: 2026-12-19 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- KV Cache Quantization Fix | angle: Explain how PRO-KV fixes KV cache quantization accuracy without retraining by addressing hidden variance bugs. | objective: share | score: 8.67 | sources: b7ae054345bd, f499f0ef8c6a
-- Lossless Weight Compression | angle: Explore how ECF8 achieves lossless model weight compression with identical outputs, validated at ICLR 2026. | objective: click | score: 8.58 | sources: 5155c9e58b5b
-- Agent Decision Models | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.5 | sources: caab61b182b7
-- Production Agentic RAG Stack | angle: Break down the containerized service graph required for robust production agentic RAG using OpenSearch, Airflow, and Redis. | objective: share | score: 8.5 | sources: 169fd8357d32
-- Equal-Time Prefill in DEP Serving | angle: Explain how combining equal-time prefill and chunked KV offload resolves rank stalls in colocated Data-Parallel + Expert-Parallel setups. | objective: click | score: 8.5 | sources: b1b61636a496
-- MoE Expert Scale Compression | angle: Break down how range coding compresses NVFP4 expert scales to reclaim memory for long-context KV caches. | objective: reply | score: 8.42 | sources: 07d3965e0f7b
-- MXFP4 MoE Serving Optimization | angle: Explain how compressing MoE expert weights to MXFP4 frees memory for KV caches without sacrificing H200 throughput. | objective: share | score: 8.42 | sources: cc8ed12f1ebf
-- PostgreSQL Vector Latency Reduction | angle: Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds. | objective: share | score: 8.42 | sources: d432106ff99f
+- Disaggregated Inference KV Compression | angle: Explain how homomorphic compression of key-value caches minimizes overhead between prefill and decode disaggregated nodes. | objective: share | score: 8.67 | sources: d24f0a8a72ac
+- Verified Parser Reliability | angle: Discuss the importance of formal verification in developer-facing LLM tool languages and parsers. | objective: reply | score: 8.67 | sources: hn-50953345, hn-50958822
+- Lossless Model Weight Compression | angle: Explore how ECF8 achieves lossless model weight compression with identical outputs, validated at ICLR 2026. | objective: click | score: 8.5 | sources: 5155c9e58b5b
+- MXFP4 MoE Weight Compression | angle: Explain how compressing MoE expert weights to MXFP4 frees memory for KV caches without sacrificing H200 throughput. | objective: share | score: 8.5 | sources: cc8ed12f1ebf
+- PostgreSQL Vector Latency Reduction | angle: Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds. | objective: share | score: 8.5 | sources: d432106ff99f
+- Agentic Switch Adapters | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.5 | sources: f55bb0acdb93
+- Looped Prediction Transformers | angle: Examine how sharing memory across transformer loops reduces context memory consumption by 2x to 5x. | objective: share | score: 8.5 | sources: cc6decb9ced6
+- Zero-Dependency RAG Frameworks | angle: Examine the architectural benefits of decoupling orchestration from implementation in open-source RAG libraries. | objective: reply | score: 8.33 | sources: 1cde50202193
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->

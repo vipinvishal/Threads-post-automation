@@ -1,67 +1,106 @@
 {
-  "date_ist": "2026-12-18",
-  "generated_at": "2026-12-18T09:07:20.225319+00:00",
-  "signal_count": 27,
+  "date_ist": "2026-12-19",
+  "generated_at": "2026-12-19T08:52:55.082252+00:00",
+  "signal_count": 29,
   "signals": [
     {
-      "id": "hn-50938868",
+      "id": "hn-50953587",
       "source": "hacker_news",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "published_at": "2026-12-17T17:05:34+00:00",
-      "excerpt": "Hacker News: 582 points and 347 comments.",
-      "signal_score": 1102.5,
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "published_at": "2026-12-18T16:33:12+00:00",
+      "excerpt": "Hacker News: 677 points and 555 comments.",
+      "signal_score": 1509.5,
       "community_metrics": {
-        "points": 582,
-        "comments": 347
+        "points": 677,
+        "comments": 555
       }
     },
     {
-      "id": "hn-50947359",
+      "id": "hn-50960304",
       "source": "hacker_news",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "published_at": "2026-12-18T05:30:04+00:00",
-      "excerpt": "Hacker News: 81 points and 40 comments.",
-      "signal_score": 141.0,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published_at": "2026-12-19T01:45:19+00:00",
+      "excerpt": "Hacker News: 497 points and 507 comments.",
+      "signal_score": 1257.5,
       "community_metrics": {
-        "points": 81,
-        "comments": 40
+        "points": 497,
+        "comments": 507
       }
     },
     {
-      "id": "hn-50946994",
+      "id": "hn-50953345",
       "source": "hacker_news",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
-      "published_at": "2026-12-18T04:32:10+00:00",
-      "excerpt": "Hacker News: 45 points and 19 comments.",
-      "signal_score": 73.5,
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "published_at": "2026-12-18T16:15:01+00:00",
+      "excerpt": "Hacker News: 646 points and 380 comments.",
+      "signal_score": 1216.0,
       "community_metrics": {
-        "points": 45,
-        "comments": 19
+        "points": 646,
+        "comments": 380
       }
     },
     {
-      "id": "hn-50948271",
+      "id": "hn-50958822",
       "source": "hacker_news",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "url": "https://arxiv.org/abs/2612.28743",
-      "published_at": "2026-12-18T07:55:04+00:00",
-      "excerpt": "Hacker News: 13 points and 4 comments.",
-      "signal_score": 19.0,
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "published_at": "2026-12-18T23:17:24+00:00",
+      "excerpt": "Hacker News: 455 points and 107 comments.",
+      "signal_score": 615.5,
       "community_metrics": {
-        "points": 13,
-        "comments": 4
+        "points": 455,
+        "comments": 107
       }
     },
     {
-      "id": "caab61b182b7",
+      "id": "hn-50960937",
+      "source": "hacker_news",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "published_at": "2026-12-19T03:07:18+00:00",
+      "excerpt": "Hacker News: 209 points and 61 comments.",
+      "signal_score": 300.5,
+      "community_metrics": {
+        "points": 209,
+        "comments": 61
+      }
+    },
+    {
+      "id": "hn-50958326",
+      "source": "hacker_news",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "published_at": "2026-12-18T22:32:29+00:00",
+      "excerpt": "Hacker News: 83 points and 6 comments.",
+      "signal_score": 92.0,
+      "community_metrics": {
+        "points": 83,
+        "comments": 6
+      }
+    },
+    {
+      "id": "hn-50921806",
+      "source": "hacker_news",
+      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+      "published_at": "2026-12-16T16:23:24+00:00",
+      "excerpt": "Hacker News: 42 points and 6 comments.",
+      "signal_score": 51.0,
+      "community_metrics": {
+        "points": 42,
+        "comments": 6
+      }
+    },
+    {
+      "id": "f0448d18d3fd",
       "source": "exa_news",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
-      "published_at": "2026-12-15T16:00:00.000Z",
-      "excerpt": "Dec 15, 2026\n\n...\n\nNVIDIA Nemotron 3.5 Decision—an open, customizable 8B model that’s available today—addresses this problem. The first decision model from NVIDIA makes fast, accurate choices from a set of options you define. It makes routine calls quickly, including security checks before an agent acts, which makes agents more efficient and more secure. Its probabilities let your application hand low-confidence calls to a larger model or a person. \n\nThis post will walk through what Nemotron 3.5 Decision is and where it fits in an agentic system. The model sits on the speed-accuracy frontier on two independent leaderboards: the Decision Index on Hugging Face, where it’s the fastest model with 5 billion to 10 billion parameters, and EXO Labs’ local.ai benchmark on NVIDIA DGX Spark.\n\n...\n\nDecision models work differently. You give them three things:\n\n1. A state: The evidence. For example, a support ticket, a document, a proposed agent action, or the latest stretch of a reasoning trace. The state can be plain text or JSON.\n2. A question: What you want decided.\n3. The options: A choice from a list, a yes or no, or a score on an ordered rubric.\n\nThe model reads all of it at once and returns a probability for every option, without generating any text.\n\n...\n\n### One model, two modes\n\nNemotron 3.5 Decision can answer your questions in two modes, and you can switch between them. In fast mode, it reads the state once and answers every question about it in the same pass, which saves time and compute when you ask several questions about the same input. In accurate mode, it reads the state together with each question, so it can interpret the evidence in light of what’s being asked. That pays off on long inputs, where the same passage can matter differently depending on the question.\n\n### How accurate and fast is it?\n\nOn the Decision Index, Nemotron 3.5 Decision’s median latency is about 18 ms per decision on one NVIDIA RTX PRO 6000, the lowest of any model with 5 billion to 10 billion parameters. Models its size that score higher take longer per decision, and the only faster models on the board are much smaller and score far lower.\n\nAnd in EXO Labs’ independent local.ai benchmark, Nemotron 3.5 Decision lands on the speed-accuracy frontier on NVIDIA DGX Spark (Figure 2). The benchmark averages four evaluations and times each task end to end on DGX Spark.\n\n...\n\n- Try the developer examples.\n- Fine-tune it with the open post-training recipes in NVIDIA NeMo AutoModel or PyTorch.",
+      "title": "Co-designing the next Olmo model on Google Cloud TPUs | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
+      "published_at": "2026-12-18T16:42:55.000Z",
+      "excerpt": "December 18, 2026\n\n##### Max Sapo\n\nSr. Product Manager, TPU Co-Design & Performance\n\n##### Gagik Amirkhanyan\n\nGoogle Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the architecture, Dolma data, training recipe, and evaluations. Google Cloud provided TPU v4 capacity and tuned JAX, MaxText, custom Pallas kernels, Cloud Pathways, and Google Kubernetes Engine.\n\nStarting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and supervised fine-tuning (SFT) in open-source MaxText, with reinforcement learning now underway across the open-source TPU stack.\n\nThis U.S.-based 72.6B-parameter (4.1B active) hybrid Mixture-of-Experts (MoE) model uses roughly 70% less pretraining compute than dense Olmo 3 32B while scoring 7.7 points higher on OlmoBaseEval before mid-training (69.1 vs. 61.4). OlmoBaseEval averages 35 tasks across math, code, STEM, non-STEM, and general language and QA, including MMLU, ARC, GSM8K, MATH, HumanEval, MBPP, HellaSwag, and SQuAD. Every Olmo release shares open weights, training data, code, and recipes, and teams can apply now for the non-commercial research preview ahead of the early 2027 full open release.\n\nPresented jointly at NeurIPS 2026, this work builds on our Olmo 3 7B reproduction in MaxText and our TPU Model Design Considerations and Optimization Guide.\n\n...\n\nOpen models already run well on Cloud TPUs, and co-designing upfront unlocks extra headroom for training and serving. Starting from our open TPU Model Co-Design Guide and guided by Ai2's research team, we ran systematic ablation studies across expert granularity, head dimensions, and hybrid attention ratios to improve throughput and memory efficiency further without trading off model quality. We kept the core foundation intact: LatentMoE (projecting the 1,536-wide residual stream into a 768-wide latent space for 2x smaller dispatch), Kimi Delta Attention (KDA, building on Olmo Hybrid), and emergent modularity (EMO). Guided by those ablations, we made four targeted changes:\n\n| Architecture choice | Baseline candidate | Co-designed for TPU | Why it helped |\n| --- | --- | --- | --- |\n| Routed experts | 512 total, 16 active (FFN width 1,536) | 256 total, 8 active (FFN width 3,072) | 2x wider experts, half the fan-out, same routed FLOPs |\n| Shared expert | FFN width 1,536 | FFN width 3,072 | 2x wider local FFN; +8.5 pp MFU paired with 256/8 routing |\n| Attention heads | 16Q/8KV full (dim 128); 16 KDA (128k/256v) | 8Q/4KV full (dim 256); 8 KDA (256k/512v) | Aligns with Ironwood 256x256 matrix units; same full-attention KV width |\n| Hybrid attention ratio | 4:1 (KDA to full attention) | 7:1 (35 KDA + 5 full attention) | 34.7% less 32K KV and state memory (BF16), with no quality loss |\n\nWe paired those changes with custom Pallas kernels, tuned expert and optimizer sharding, and XLA optimizations. Together, they lifted measured Model FLOPs Utilization (MFU) 3.0x, from 10.6% initially to 31.8% on 3,072 chips (Figure 2).\n\n...\n\nThe production run then trained on a single slice of 3,072 Cloud TPU v4 chips with Cloud Pathways (single-controller across 768 hosts), finishing 14 trillion pretraining tokens in 17.8 days (422 active hours through Nov. 18, 2026), plus a 200B-token decay branch.\n\nCloud Pathways kept 96.3% of active hours on productive training steps, including 7+ straight days without a restart (Figure 3). When optical interconnect links degraded during the run, resilient mode kept training running without interruption at a 28.6% median MFU, and the slice sustained 30.7% to 30.8% on healthy links.\n\n...\n\nHere are the headline results from pretraining on TPU v4 and early serving on Ironwood (Cloud TPU v7x): \n\n| Dimension | Result | Context |\n| --- | --- | --- |\n| Training scale | 14T tokens in 17.8 days | 14T pretraining trunk on 3,072 TPU v4 chips through Nov. 18, 2026 (422 active hrs + 6.1-hr pause), followed by a 200B-token decay branch |\n| Cluster reliability | 96.3% goodput | 406.5 of 422 active hrs on training steps via Cloud Pathways (7.0 hrs checkpoints/evals, 8.4 hrs unplanned restarts) |\n| Training utilization | 31.8% MFU (3.0x lift) | Pre-launch tuned benchmark, up from 10.6% initial port (vs. 275 BF16 TFLOP/s peak); 14T hero run sustained 30.7% to 30.8% on healthy links and 28.6% median in resilient mode |\n| Quality vs. compute | +7.7 pts on OlmoBaseEval | 69.1 vs. 61.4 for Olmo 3 32B before mid-training (~70% less compute) across 35 tasks in 5 groups (math, code, STEM, non-STEM, and general language/QA) |\n| Modular serving | 87.5% fewer routed experts | Keeping 32 of 256 experts hosts 10.8B params and cuts BF16 weights 85% (145 to 22 GB); 97% cloze MMLU retained |\n| Ironwood inference | 26.6K output tok/s (4 chips, W8A16 + FP8 KV) | vLLM-TorchTPU (1K in / 1K out, synthetic): 26.6K output tok/s on a 4-chip deployment and 9,241 on a standalone 1-chip replica at concurrency 512; 3.8 ms median time per output token (256 tok/s) on 4 chips at concurrency 1 |",
       "signal_score": 14.0,
       "community_metrics": {
         "query": "latest technical AI model infrastructure release benchmark developer",
@@ -74,7 +113,7 @@
       "title": "I Said \"Going Public Soon.\" Sixteen Months Later, RAGFuse Is on PyPI - DEV Community",
       "url": "https://dev.to/amansinghrajput/i-said-going-public-soon-sixteen-months-later-ragfuse-is-on-pypi-461i",
       "published_at": "2026-12-18T00:12:01.000Z",
-      "excerpt": "Aman Singh Rajput\nPosted on Dec 18 • Originally published at Medium • AI-assisted\n# I Said \"Going Public Soon.\" Sixteen Months Later, RAGFuse Is on PyPI\n*A small open-source RAG toolkit, finally shipped. What it does, what finishing it took, and where it goes next.*\n*This post first appeared on Medium.*\n\n...\n\n(Steve Jobs)\nIn August 2025, I ended my last RAGFuse update with five words: \"RAGFuse is going public soon.\"\nSixteen months later, it's out.\n```\npip install ragfuse-ai\n```\n*ragfuse-ai 1.0.0, live on PyPI.*\n## A small win, in proportion\nWe live in the age of AI agents that build whole apps. A RAG library won't change the world, and frameworks like LangChain, LlamaIndex and Haystack do far more. RAGFuse is small on purpose. But it's finished, tested and public, and after sixteen months of \"soon\", I'll take that win.\n## What it does\n*Photo by Irfan Syahmi on Unsplash*\nYou give it your documents. You ask questions. You get answers, with the sources they came from.\nThe twist: every part is swappable. Your vector database and your LLM are settings, not code.\n*Switch from Chroma to Pinecone, or from OpenAI to a local model, by changing one setting.*\n## The promise I kept: offline mode\n*Photo by Roberto Nickson on Unsplash*\nLast time I said offline mode was next. It's in. You can run everything locally:\n* Chroma on disk\n* Hugging Face embeddings\n* a local model through Ollama, LM Studio or Hugging Face Transformers, on CPU, an NVIDIA GPU or Apple Silicon\nAfter a one-time model download, your documents never leave your machine, and you don't need an API key.\n## What \"finished\" actually took\n\n...\n\nNot features. The unglamorous work that lets a stranger trust it:\n* **35 vulnerable dependencies upgraded.** Two advisories remain with no upstream fix yet; SECURITY.md explains why they don't affect RAGFuse users.\n* **A hardened REST API:** local-only by default, a rate limit that can't be dodged, and no way for callers to reach folders on the server.\n* **Bugs fixed**, found by testing it like a brand-new user would.\n* **50 tests** on Python 3.11 to 3.14 on every push, plus a weekly vulnerability scan.\n* **Signed releases**, published from GitHub to PyPI with no stored passwords or tokens.\n\n...\n\nAdd a `.env` file to your project:\n```\nOPENAI_API_KEY=sk-...\nRAGFUSE_VECTOR_STORE_PERSIST_DIRECTORY=./chroma_db\n```\nThen ingest and ask:\n```\nragfuse ingest handbook.pdf notes.docx --collection docs\nragfuse ask \"What is our refund policy?\" --collection docs\n```\nOr from Python:\n```\nfrom ragfuse.pipeline import RAGPipeline\n\nrag = RAGPipeline()\nrag.add_documents([\"handbook.pdf\", \"notes.docx\"])\n\nresponse = rag.ask(\"What is our refund policy?\")\nprint(response.answer)\nfor source in response.sources:\n    print(source.metadata[\"source\"])\n```\n*A real run. \"Can I get my money back after six weeks?\" shares no keywords with the answer, and RAGFuse still finds it by meaning.*\nGoing fully local takes two lines:\n```\nRAGFUSE_LLM_PROVIDER=ollama\nRAGFUSE_LLM_MODEL=qwen2.5:7b-instruct\n```\n\n...\n\n* **1.1.0, in progress:** Weaviate on its new v4 client, a dial for keyword versus meaning in hybrid search, and filters that work the same on every database.\n* **OCR**, so scanned PDFs and photos of documents become searchable too.\n* **Reranking** for sharper answers, and responses that **stream** as they're written.\n* **More LLMs** (Anthropic, Gemini, Mistral, Groq, Cohere) and more file types.\n\n...\n\nRAGFuse is MIT-licensed and built to be extended. Each provider is a small adapter with its own tests, so adding one makes a good first contribution.\n\n...\n\n* GitHub: https://github.com/github-AmanSinghRajput/RAGFuse",
+      "excerpt": "Aman Singh Rajput\nPosted on Dec 18 • Originally published at Medium • AI-assisted\n# I Said \"Going Public Soon.\" Sixteen Months Later, RAGFuse Is on PyPI\n*A small open-source RAG toolkit, finally shipped. What it does, what finishing it took, and where it goes next.*\n*This post first appeared on Medium.*\n> \"Real artists ship.\" (Steve Jobs)\nIn August 2025, I ended my last RAGFuse update with five words: \"RAGFuse is going public soon.\"\nSixteen months later, it's out.\n```\npip install ragfuse-ai\n```\n*ragfuse-ai 1.0.0, live on PyPI.*\n## A small win, in proportion\nWe live in the age of AI agents that build whole apps. A RAG library won't change the world, and frameworks like LangChain, LlamaIndex and Haystack do far more. RAGFuse is small on purpose. But it's finished, tested and public, and after sixteen months of \"soon\", I'll take that win.\n## What it does\n*Photo by Irfan Syahmi on Unsplash*\nYou give it your documents. You ask questions. You get answers, with the sources they came from.\nThe twist: every part is swappable. Your vector database and your LLM are settings, not code.\n*Switch from Chroma to Pinecone, or from OpenAI to a local model, by changing one setting.*\n## The promise I kept: offline mode\n*Photo by Roberto Nickson on Unsplash*\nLast time I said offline mode was next. It's in. You can run everything locally:\n* Chroma on disk\n* Hugging Face embeddings\n* a local model through Ollama, LM Studio or Hugging Face Transformers, on CPU, an NVIDIA GPU or Apple Silicon\nAfter a one-time model download, your documents never leave your machine, and you don't need an API key.\n## What \"finished\" actually took\n\n...\n\nNot features. The unglamorous work that lets a stranger trust it:\n* **35 vulnerable dependencies upgraded.** Two advisories remain with no upstream fix yet; SECURITY.md explains why they don't affect RAGFuse users.\n* **A hardened REST API:** local-only by default, a rate limit that can't be dodged, and no way for callers to reach folders on the server.\n* **Bugs fixed**, found by testing it like a brand-new user would.\n* **50 tests** on Python 3.11 to 3.14 on every push, plus a weekly vulnerability scan.\n* **Signed releases**, published from GitHub to PyPI with no stored passwords or tokens.\n\n...\n\nAdd a `.env` file to your project:\n```\nOPENAI_API_KEY=sk-...\nRAGFUSE_VECTOR_STORE_PERSIST_DIRECTORY=./chroma_db\n```\nThen ingest and ask:\n```\nragfuse ingest handbook.pdf notes.docx --collection docs\nragfuse ask \"What is our refund policy?\" --collection docs\n```\nOr from Python:\n```\nfrom ragfuse.pipeline import RAGPipeline\n\nrag = RAGPipeline()\nrag.add_documents([\"handbook.pdf\", \"notes.docx\"])\n\nresponse = rag.ask(\"What is our refund policy?\")\nprint(response.answer)\nfor source in response.sources:\n    print(source.metadata[\"source\"])\n```\n*A real run. \"Can I get my money back after six weeks?\" shares no keywords with the answer, and RAGFuse still finds it by meaning.*\nGoing fully local takes two lines:\n```\nRAGFUSE_LLM_PROVIDER=ollama\nRAGFUSE_LLM_MODEL=qwen2.5:7b-instruct\n```\n\n...\n\nRAGFuse is MIT-licensed and built to be extended. Each provider is a small adapter with its own tests, so adding one makes a good first contribution.",
       "signal_score": 14.0,
       "community_metrics": {
         "query": "latest LLM agents RAG inference open source developer tool",
@@ -82,12 +121,12 @@
       }
     },
     {
-      "id": "b7ae054345bd",
+      "id": "d24f0a8a72ac",
       "source": "exa_news",
-      "title": "PRO-KV Fixes a Hidden Bug in KV Cache Quantization, Restoring Accuracy Without Retraining",
-      "url": "https://www.ai.jp.net/article/pro-kv-fixes-a-hidden-bug-in-kv-cache-quantization-restoring-accuracy-without-re-b6e366",
-      "published_at": "2026-12-16T02:57:18.000Z",
-      "excerpt": "Published: Dec 15, 2026 00:00\n\n• ArXiv ML\n\n...\n\n- • Full-layer quantization with TurboQuant, int4, or\n\n...\n\n- • PRO-KV requires no training, calibration, or change to the KV cache format, and works across six model families at contexts up to 256K tokens",
+      "title": "HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference | Machine Brief",
+      "url": "https://www.machinebrief.com/news/hack-homomorphic-acceleration-via-compression-of-the-key-val-eigj",
+      "published_at": "2026-12-18T05:00:00.000Z",
+      "excerpt": "By Zeyu Zhang, Haiying Shen, Shay Vargaftik, Ran Ben Basat, Michael Mitzenmacher, Minlan Yu December 18, 2026 Source: arXiv cs.LG\n\narXiv:2502.03589v2 Announce Type: replace-cross Abstract: Disaggregated Large Language Model (LLM) inference has gained popularity by decoupling the compute-intensive prefill stage from the memory-intensive decode stage, enabling the use of low-end, compute-focused GPUs for prefill and high-end, memory-rich GPUs for decode. This separation reduces cost while maintaining high throughput. However, transmitting Key-Value (KV) data between the two stages can induce high overhead, especially for long prompts. Additionally, the computation time overhead for prefill and decode is key for optimizing Job Completion Time (JCT), and KV data size can become prohibitive for long prompts and sequences. Existing KV quantization methods alleviate transmission and memory overhead by storing KV in low-bit formats, but attention still runs on dequantized BF16 KV in every iteration, incurring substantial recurring dequantization overhead and offering no reduction in attention compute. We propose Homomorphic Acceleration via Compression of the Key-Value cache (HACK) for disaggregated LLM inference. HACK keeps KV in a highly compressed INT2 form for transmission and caching, and it computes attention directly on the quantized KV. A lightweight approximation in the epilogue replaces per-iteration dequantization. HACK thereby reduces KV transmission, decode-time memory access, and attention computation together. Extensive trace-driven experiments show that HACK reduces average JCT by up to 70.9% compared to the disaggregated LLM inference baseline and by up to 53.5% compared to state-of-the-art KV quantization methods.",
       "signal_score": 14.0,
       "community_metrics": {
         "query": "AI systems GPU serving quantization research release",
@@ -95,28 +134,28 @@
       }
     },
     {
-      "id": "hn-50947972",
-      "source": "hacker_news",
-      "title": "Pgvector in Production: What Nobody Tells You",
-      "url": "https://xahidex.com/blog/pgvector-in-production",
-      "published_at": "2026-12-18T07:13:02+00:00",
-      "excerpt": "Hacker News: 10 points and 2 comments.",
-      "signal_score": 13.0,
-      "community_metrics": {
-        "points": 10,
-        "comments": 2
-      }
-    },
-    {
-      "id": "84a9b36a3429",
+      "id": "3c9ecab67766",
       "source": "exa_news",
-      "title": "GLM-5.3 Flash FP4 on GB300 NVL72 Dynamo SGLang: up to 1.26x faster per user | InferenceX",
-      "url": "https://inferencex.semianalysis.com/news/2026-12-18-glm-53-flash-gb300-dynamo-sglang-megakernel",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "excerpt": "Open full dashboard With the NVIDIA megakernel on low-latency decodes and new SM103 kernels on DEP8 decodes, GB300 NVL72 Dynamo SGLang serves AgentX GLM-5.3 Flash up to 1.26x faster per user at the same concurrency, while total throughput per GPU holds or improves. The curves compare GLM 5.3 Flash results from December 3, 2026 and December 14, 2026.",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5",
+      "published_at": "2026-12-17T12:00:06.000Z",
+      "excerpt": "December 17, 2026\n\nBy Mistral\n\n...\n\nSummary\n\nMistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license.\n\n## Introducing the NemoChonks\n\nWorth the weight.\n\nWe are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition. \n\nMistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API. Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir.\n\nMistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier. With a score of 40.4 on the AA Intelligence Index, it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads, clearly outperforming every US-built open-weight model while being significantly smaller.\n\nThese are preview releases; more improvement coming soon.\n\nMistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.\n\n...\n\n## Start building with NemoChonk\n\nDownload the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform. \n\nStarting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.\n\nMistral 5 Flash and Nano previews are available to try, deploy, and customize today and to all paid users in Mistral Vibe.\n\nBoth models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted.",
       "signal_score": 13.0,
       "community_metrics": {
         "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 2
+      }
+    },
+    {
+      "id": "10eedf4bfd6a",
+      "source": "exa_news",
+      "title": "SGLang Now Supports Mistral 5 | SGLang Blog",
+      "url": "https://www.sglang.io/blog/mistral-5-support",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "excerpt": "SGLang now supports Mistral 5 Nano (95B parameters, 7B active per token) and Flash (422B parameters, 24B active). Both accept text and images and support a million tokens of context.\n\nWith NextN speculative decoding, both models exceeded 650 tokens/s on a single request. Flash generated code at 655.6 tokens/s on eight NVIDIA GB300 GPUs across two nodes. Nano reached 655.9 tokens/s on a GSM8K math problem using four GB300 GPUs.\n\nAt 64 concurrent requests, turning NextN off gave us higher throughput. On a single node with four GB300 GPUs, Nano served 12,484 output tokens/s and Flash served 6,440. Each request had 1K input tokens and 256 output tokens.\n\n...\n\nWith tensor parallelism, the GPUs combine partial results from sharded layers. Updating three residual streams after that reduction meant reading and writing the same activations several times. We fused the NVLink AllReduce, three-stream Wide Residual update and normalization into one kernel. On Nano, the kernel also quantizes activations to MXFP8. Together with specialized matrix multiplication kernels for narrow projections, this saved 400.6 µs per decode step on four B300 GPUs at 64 concurrent requests.\n\n...\n\n### Increasing KV capacity with FP8\n\nWith NextN off, storing the main KV cache in FP8 gave Flash room for 11.64 million cached tokens across requests on four B300 GPUs, up from 6.64 million with BF16. SGLang uses a power-of-two scale for each block of 128 values and keeps the NextN draft cache in BF16.\n\nOur first FP8 implementation added 0.10 to 0.16 ms per output token. We traced that cost to two operations. Sparse attention merged partial results serially, and the fallback kernel dequantized cached rows one at a time.\n\nOn GB300, merging in parallel reduced Flash’s single-request sparse attention kernel time from 18.22 to 5.22 µs. Dequantizing eight rows at once cut the time for a 131K-row gather from 132.3 to 31.4 µs. In an end-to-end test on four GB300 GPUs at 128K context, Flash took 3.16 ms per output token with FP8 and 3.17 ms with BF16.\n\nFP8 KV capacity and decode latency B300 / GB300\n\nKV capacity Sparse attention kernel Flash decode latency\n\nFP8 increased KV capacity by 1.75 to 1.97 times across the tested configurations. Flash decode latency at 128K was within 0.01 ms per token of BF16.",
+      "signal_score": 13.0,
+      "community_metrics": {
+        "query": "AI systems GPU serving quantization research release",
         "rank": 2
       }
     },
@@ -126,7 +165,7 @@
       "title": "I rebuilt my 670 stars Python RAG framework with a zero-dependency core - DEV Community",
       "url": "https://dev.to/bessouat40/i-rebuilt-my-670-stars-python-rag-framework-with-a-zero-dependency-core-3n00",
       "published_at": "2026-12-17T16:26:18.000Z",
-      "excerpt": "Bessouat40\n\n Posted on Dec 17 \n\n# I rebuilt my 670 stars Python RAG framework with a zero-dependency core \n\nTwo years ago, I started building RAGLight, an open-source Python library for Retrieval-Augmented Generation (RAG). Since then, the project has grown to over 670 GitHub stars, and I've had the opportunity to explore different approaches to retrieval, document ingestion, and agentic workflows.\n\nAs the project evolved, I wanted to take a step back and rethink its architecture. How could I make a RAG framework easier to extend, test, and integrate into existing Python applications?\n\nThat's the idea behind RAGLight 4.0, a major rewrite rather than an incremental update.\n\n## 1. Building a dependency-free core \n\nOne of the main goals of v4 was to separate orchestration from implementation details. The pipeline shouldn't need to know whether an LLM is running locally, whether embeddings come from an API, or whether documents are stored in Chroma or Qdrant.\n\nRAGLight now has a core with zero third-party runtime dependencies. Concrete integrations bring their own dependencies and are installed as optional extras. \n\n```\n          Application\n               |\n       Inject components\n               |\n    RAGPipeline / AgenticPipeline\n               |\n         Python protocols\n        /      |       \\\n      LLM   Embeddings  VectorStore\n\n```\n\nClassic and agentic RAG are separate orchestration layers. Both rely on the same core contracts, without importing concrete provider integrations. This makes it possible to test a complete pipeline with lightweight Python substitutes instead of running an LLM or a vector database for every test.\n\n## 2. Build your first local RAG pipeline \n\nLet's build a small document question-answering system using Ollama and Chroma. You'll need Python 3.11+ and a running Ollama instance.\n\nInstall the v4 source and only the integrations needed for this example: \n\n```\npip install \"raglight[ollama,chroma]\"\n\nollama pull qwen3:0.6b\nollama pull nomic-embed-text\n\n```\n\nCreate a Python script that indexes one document and queries it: \n\n```\nfrom raglight import PipelineConfig, RAGPipeline\nfrom raglight.integrations.chroma import ChromaVectorStore\nfrom raglight.integrations.ollama import OllamaEmbeddings, OllamaLLM\nfrom raglight.models import Document\n\nembeddings = OllamaEmbeddings(model_name=\"nomic-embed-text\")\nllm = OllamaLLM(model_name=\"qwen3:0.6b\", preload_model=False)\n\nstore = ChromaVectorStore(\n    collection_name=\"knowledge\",\n    embeddings_model=embeddings,\n    persist_directory=\"./raglight-db\",\n)\n\nstore.add_documents([\n    Document(\n        page_content=\"Project Aurora launches in March 2027.\",\n        metadata={\"source\": \"project-notes\"},\n    )\n])\n\npipeline = RAGPipeline(\n    llm=llm,\n    embeddings=embeddings,\n    vector_store=store,\n    config=PipelineConfig(top_k=3),\n)\n\nresponse = pipeline.generate(\"When does Project Aurora launch?\")\n\nprint(response.answer)\nprint(response.sources)\nprint(response.timings)\n\n```\n\nThe result isn't just a string. The response exposes retrieved documents, execution events, timings, metadata, and a trace ID. That makes it easier to inspect the retrieval and generation stages, build an API on top of them, or diagnose an unexpected answer.\n\nFor larger knowledge bases, the directory ingestion example shows how to index a folder of documents recursively. The built-in Chroma and Qdrant integrations also support semantic, BM25, and hybrid retrieval.\n\n...\n\n## 4. From classic RAG to an agent with MCP \n\nClassic RAG follows a fixed retrieval and generation flow. An agent, on the other hand, can decide when to retrieve information or call an external tool.\n\nThe v4 `AgenticPipeline` provides a separate, bounded agent loop, with a built-in retrieval tool and support for custom functions and MCP tools. The application owns the MCP connection; RAGLight handles tool orchestration.\n\nFor example, with a trusted streamable-HTTP MCP server exposing a tool named `search`, you can run the included example : \n\n```\npip install \"raglight[ollama,chroma,agentic-mcp]\"\n\npython examples/agentic/mcp_tool.py \\\n  --server-url http://localhost:8000/mcp \\\n  --tool search \\\n  --question \"Find the relevant information using the available tools.\"\n\n```\n\nThe complete MCP example shows how to discover and wrap a tool while keeping the connection open. For more complex planning, use a stronger instruction-following model via `--chat-model`.\n\nAgents have a configurable step limit, and applications can also inject their own decision-making implementation using a structural agent contract.\n\n## 5. Deploy a RAG pipeline as an HTTP API \n\nThe new optional HTTP server is a thin delivery layer over the same public Python APIs. It provides authenticated classic and agentic generation, streaming, document upload with background ingestion, and isolated sessions.\n\nThe repository includes a Docker Compose stack with RAGLight, Ollama, Qdrant, and Redis.\n\n...\n\nVisit `http://localhost:8000/docs` to explore the API, upload documents, and query them. The example configuration includes an administrator key and a tenant-scoped key for ingestion and retrieval. See the server documentation for deployment settings and security considerations before exposing the service publicly.\n\n...\n\nThe project is MIT-licensed, and v4 intentionally breaks compatibility with v3 to simplify the public API. The migration guide explains the changes for existing users.\n\n...\n\n- GitHub: Bessouat40/RAGLight\n- Documentation: raglight.mintlify.app\n- Runnable examples: examples on GitHub",
+      "excerpt": "Bessouat40\n\n Posted on Dec 17 \n\n# I rebuilt my 670 stars Python RAG framework with a zero-dependency core \n\nTwo years ago, I started building RAGLight, an open-source Python library for Retrieval-Augmented Generation (RAG). Since then, the project has grown to over 670 GitHub stars, and I've had the opportunity to explore different approaches to retrieval, document ingestion, and agentic workflows.\n\nAs the project evolved, I wanted to take a step back and rethink its architecture. How could I make a RAG framework easier to extend, test, and integrate into existing Python applications?\n\nThat's the idea behind RAGLight 4.0, a major rewrite rather than an incremental update.\n\n## 1. Building a dependency-free core \n\nOne of the main goals of v4 was to separate orchestration from implementation details. The pipeline shouldn't need to know whether an LLM is running locally, whether embeddings come from an API, or whether documents are stored in Chroma or Qdrant.\n\nRAGLight now has a core with zero third-party runtime dependencies. Concrete integrations bring their own dependencies and are installed as optional extras. \n\n```\n          Application\n               |\n       Inject components\n               |\n    RAGPipeline / AgenticPipeline\n               |\n         Python protocols\n        /      |       \\\n      LLM   Embeddings  VectorStore\n\n```\n\nClassic and agentic RAG are separate orchestration layers. Both rely on the same core contracts, without importing concrete provider integrations. This makes it possible to test a complete pipeline with lightweight Python substitutes instead of running an LLM or a vector database for every test.\n\n## 2. Build your first local RAG pipeline \n\nLet's build a small document question-answering system using Ollama and Chroma. You'll need Python 3.11+ and a running Ollama instance.\n\nInstall the v4 source and only the integrations needed for this example: \n\n```\npip install \"raglight[ollama,chroma]\"\n\nollama pull qwen3:0.6b\nollama pull nomic-embed-text\n\n```\n\nCreate a Python script that indexes one document and queries it: \n\n```\nfrom raglight import PipelineConfig, RAGPipeline\nfrom raglight.integrations.chroma import ChromaVectorStore\nfrom raglight.integrations.ollama import OllamaEmbeddings, OllamaLLM\nfrom raglight.models import Document\n\nembeddings = OllamaEmbeddings(model_name=\"nomic-embed-text\")\nllm = OllamaLLM(model_name=\"qwen3:0.6b\", preload_model=False)\n\nstore = ChromaVectorStore(\n    collection_name=\"knowledge\",\n    embeddings_model=embeddings,\n    persist_directory=\"./raglight-db\",\n)\n\nstore.add_documents([\n    Document(\n        page_content=\"Project Aurora launches in March 2027.\",\n        metadata={\"source\": \"project-notes\"},\n    )\n])\n\npipeline = RAGPipeline(\n    llm=llm,\n    embeddings=embeddings,\n    vector_store=store,\n    config=PipelineConfig(top_k=3),\n)\n\nresponse = pipeline.generate(\"When does Project Aurora launch?\")\n\nprint(response.answer)\nprint(response.sources)\nprint(response.timings)\n\n```\n\nThe result isn't just a string. The response exposes retrieved documents, execution events, timings, metadata, and a trace ID. That makes it easier to inspect the retrieval and generation stages, build an API on top of them, or diagnose an unexpected answer.\n\nFor larger knowledge bases, the directory ingestion example shows how to index a folder of documents recursively. The built-in Chroma and Qdrant integrations also support semantic, BM25, and hybrid retrieval.\n\n...\n\n## 4. From classic RAG to an agent with MCP \n\nClassic RAG follows a fixed retrieval and generation flow. An agent, on the other hand, can decide when to retrieve information or call an external tool.\n\nThe v4 `AgenticPipeline` provides a separate, bounded agent loop, with a built-in retrieval tool and support for custom functions and MCP tools. The application owns the MCP connection; RAGLight handles tool orchestration.\n\nFor example, with a trusted streamable-HTTP MCP server exposing a tool named `search`, you can run the included example : \n\n```\npip install \"raglight[ollama,chroma,agentic-mcp]\"\n\npython examples/agentic/mcp_tool.py \\\n  --server-url http://localhost:8000/mcp \\\n  --tool search \\\n  --question \"Find the relevant information using the available tools.\"\n\n```\n\nThe complete MCP example shows how to discover and wrap a tool while keeping the connection open. For more complex planning, use a stronger instruction-following model via `--chat-model`.\n\nAgents have a configurable step limit, and applications can also inject their own decision-making implementation using a structural agent contract.\n\n## 5. Deploy a RAG pipeline as an HTTP API \n\nThe new optional HTTP server is a thin delivery layer over the same public Python APIs. It provides authenticated classic and agentic generation, streaming, document upload with background ingestion, and isolated sessions.\n\n...\n\nThe project is MIT-licensed, and v4 intentionally breaks compatibility with v3 to simplify the public API. The migration guide explains the changes for existing users.\n\n...\n\n- GitHub: Bessouat40/RAGLight\n- Documentation: raglight.mintlify.app\n- Runnable examples: examples on GitHub",
       "signal_score": 13.0,
       "community_metrics": {
         "query": "latest LLM agents RAG inference open source developer tool",
@@ -134,81 +173,16 @@
       }
     },
     {
-      "id": "07d3965e0f7b",
+      "id": "f55bb0acdb93",
       "source": "exa_news",
-      "title": "Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving | The Semiconductor Hub",
-      "url": "https://www.thesemiconhub.com/news/article/lossless-compression-of-nvfp4-expert-scales-for-long-context-moe-serving",
-      "published_at": "2026-12-15T10:01:44.000Z",
-      "excerpt": "By The Semiconductor Hub news desk · 2026-12-15\n\nIn NVIDIA's NVFP4 format, every sixteen four-bit weights share an eight-bit scale. These scales can occupy several gigabytes on one inference GPU. We study how much of this memory a serving runtime can recover for its key-value (KV) cache. On a Flash-Next mixture-of-experts (MoE) checkpoint, a four-bit range code with exact literal escapes reduced 7.03 GiB of routed-expert scales to 3.87 GiB. The loader verifies the reconstructed FP8 bytes before releasing the prepared scale allocations. Two ga…\n\nRead at arXiv cs.AR (Hardware Architecture) \n\nSource: arXiv cs.AR (Hardware Architecture), published 2026-12-15. The summary is the Hub's own; the full story is at the source.",
-      "signal_score": 13.0,
-      "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
-        "rank": 2
-      }
-    },
-    {
-      "id": "6477321f57a1",
-      "source": "exa_news",
-      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China | Artificial Analysis",
-      "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "published_at": "2026-12-17T00:00:00.000Z",
-      "excerpt": "December 17, 2026\n\n...\n\nMistral 5 Flash and Mistral 5 Nano are now available in preview, and both rank in the top 5 open weights models on the Artificial Analysis Intelligence Index\n\nMistral has released previews of two new open weights models: Mistral 5 Flash (422B total, 24B active parameters) and Mistral 5 Nano (95B total, 7B active).\n\nMistral 5 Flash (max) scores 40 on the Artificial Analysis Intelligence Index, the highest of any open weights model developed outside of China, up 14 points from Mistral Large 4 (high, 26) and leading Amazon Ergo (38), with Mistral 5 Nano (max, 36) close behind.\n\n...\n\n➤ Mistral models are 2 out of the 5 most intelligent open weights models: Mistral 5 Flash (max) and Mistral 5 Nano (max) rank third and fifth respectively among open weights models in the Intelligence Index, with Kimi K3.1 Pro (47), DeepSeek V4.1 Flash 1214 (max, 41), and Amazon Ergo (38) rounding out the rest of the leaders\n\n➤ Cost per Task: Mistral 5 Nano (max) costs $0.48 per Intelligence Index task, ~4x less than Claude Haiku 5.5 (max, $1.87) at a similar Index score, though Muse Ember 1.1 (max) scores higher (41) at $0.08, about a sixth of Nano's Cost per Task. Mistral 5\n\n...\n\n$1.34).",
-      "signal_score": 12.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 3
-      }
-    },
-    {
-      "id": "cc8ed12f1ebf",
-      "source": "exa_news",
-      "title": "Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput - LMSYS Org",
-      "url": "https://www.lmsys.org/blog/2026-12-16-glm53-mxfp4-h200",
-      "published_at": "2026-12-16T16:45:35.000Z",
-      "excerpt": "Zhongze Jiang, Zhenkun Yang, Yongxu Ai, Kaixin Shen, Jingtong Wu, Jiangming Yang, and Chunmao Zhu — Ant International AI Infra December 16, 2026\n\n...\n\nMXFP4 compresses MoE expert weights, freeing GPU memory for long-context inference. In matched deployments with four GPUs each for prefill (P) and decode (D), GLM-5.3-Flash-MXFP4 reduces target-model GPU memory usage by roughly 40% compared with the FP8 model released by Z.ai. This leaves more room for KV caches and alternative deployment topologies. H200 has no native FP4 matrix multiplication support, so our W4A8 implementation expands compressed weights to FP8 for computation. Execution and serving optimizations are needed to make full use of the storage advantage.\nBuilding on our previous work on H200 prefill/decode disaggregation, this post describes MXFP4 execution support and serving optimizations in SGLang. W4A8 MegaMoE fuses expert communication and computation. We also optimize prefill dataflow and improve effective decode concurrency through cache management and attention data parallelism.\nWith the same eight-H200 budget, the final deployment uses two prefill instances with two GPUs each and one four-GPU decode instance. On separate workloads, it achieves **55,874 input tok/s** and **14,675 output tok/s**. Input throughput essentially matches the FP8 deployment with four GPUs per stage, while output throughput is **9.56%** higher. Performance comparisons simulate an expected acceptance length of 4.5 throughout. In separate quality evaluations, MXFP4 scores are broadly comparable to FP8 and BF16 on the tested benchmarks.\n## 1. Mixed-Precision Quantization: From Expert Compression to Cache Capacity\nStarting from the official GLM-5.3-Flash-BF16, we use LLM Compressor for round-to-nearest (RTN) quantization without calibration data and save the result in compressed-tensors format.\n|Component|Quantization|\n|All routed experts, including those in the MTP layer|MXFP4 E2M1, with one E8M0 scale per 32 elements along the input dimension K|\n|Dense MLPs in the first three layers, shared experts, and selected DSA projections: 186 matrices in total|FP8 E4M3, 128×128 blocks, FP32 scales|\n|Remaining parameters|Original precision|\nIncluding group scales, MXFP4 expert weights require an average of `4 + 8/32 = 4.25 bits/element`. The weight files total approximately **169.66 GiB**.\nMXFP4 provides compressed storage. On H200, weights are expanded to FP8 and multiplied with FP8 activations, forming the W4A8 execution path.\n### GPU Memory Usage and KV Capacity\nWe compare FP8 and MXFP4 in matching optimized deployments with four GPUs per stage, using the same software environment, static memory fraction, KV and SSM state precision, and expert layouts.\nMXFP4 reduces target-model GPU memory usage by **43.14%** on P and **38.51%** on D. Target KV capacity reaches **1.93×** and **6.41×** the FP8 capacity, respectively. The KV pool uses memory left after weights and other runtime allocations, so its proportional growth can be much larger than the reduction in weight memory.\nThis headroom also changes deployment choices. MXFP4 fits a prefill instance on two H200 GPUs, allowing two instances within the same four-GPU prefill budget. With two-GPU decode, higher weight memory per GPU leaves a much smaller KV pool, limiting long-context concurrency. We therefore retain four GPUs for decode, with room for the target KV, draft KV, and SSM state needed at high concurrency.\n### Performance Comparison Setup\nOptimization comparisons use the same MXFP4 model, with four H200 GPUs per stage and a static memory fraction of 85%. The baseline uses FlashInfer’s SM90 Humming W4A8 path with EP1. Decode uses attention TP4 and a maximum of 128 running requests, with FP8 draft KV and the window pool enabled.\nInput and output throughput are measured separately. The input workload uses short outputs to emphasize prefill performance; the output workload uses a highly shared prefix to reduce prefill bottlenecks.\n|Purpose|Input / output (tokens)|Shared prefix|Client concurrency|\n|Prefill input throughput|65536 / 10|0%|2|\n|Decode output throughput|65536 / 1024|99.9%|136 / 200|\nDecode client concurrency of 136 / 200 corresponds to a global maximum of 128 / 192 running requests.\nAll performance tests use DFlash2 with block size 8 and simulate an expected acceptance length of 4.5, matching the average on our real-world workload. This controls for the unusually high acceptance lengths of synthetic text; quality evaluations disable the simulation. The measured cache hit rate for the output workload is approximately 99.75%.\n\n...\n\nOur SGLang integration uses AIExplorer7’s fused SM90 W4A8 MegaMoE implementation from DeepGEMM PR #473, ported to the SGLang DeepGEMM fork in PR #176. It supports compressed-tensors MXFP4 weights and group scales for both prefill and decode.\nUnder EP4, each rank holds the complete weights of a different subset of experts. ... The GPU holding a selected expert pulls the routed\n\n...\n\nSwitching both P and D to MegaMoE tiled + EP4, while retaining decode attention TP4 and a maximum of 128 running requests, gives:\n|Metric|FlashInfer W4A8 baseline|MegaMoE tiled + EP4|Relative change|\n|Input throughput (tok/s)|41,937.97|47,456.32|+13.16%|\n|Output throughput (tok/s)|8,821.41|9,930.28|+12.57%|\n\n...\n\n### KDA Projections: FP8 Compute and Quantization Before Communication\nThe main KDA input and output projections use FP8 GEMM to reduce compute cost and weight-memory traffic. At load time, BF16 projection weights are quantized once to FP8 per output channel and stored with their scales. Activations are quantized dynamically per token during inference. Convolution, normalization, and recurrent state computation retain their existing implementations.\nBefore the input projection, the existing FP8 path gathers BF16 activations with AllGather, restores token order, and quantizes the gathered input on every rank. CP partitions tokens while retaining each local token’s complete hidden vector. Each rank can therefore quantize locally before sharing the result.\nFP8 activations and per-token FP32 scales are collected through two AllGathers. One kernel then reorders both to restore token order and keep each activation row aligned with its scale. This avoids repeated quantization of the full input, reduces the communication payload, and eliminates the reordered BF16 intermediate tensor.\nOn top of MegaMoE tiled + EP4, FP8 projections and quantization before communication raise input throughput from **47,456.32 to 50,848.35 tok/s (+7.15%)**. Mean TTFT falls from 2,742.03 to 2,558.18 ms.\n\n...\n\n### Comparable Scores Across Knowledge, Math, and Coding Benchmarks\n|Benchmark|BF16|FP8|MXFP4|\n|GSM8K|96.08%|95.55%|95.55%|\n|tinyMMLU|89.00%|89.00%|88.00%|\n|MATH-500|93.80%|92.60%|93.80%|\n|HumanEval|95.12%|93.90%|96.34%|\n|HumanEval+|90.85%|90.85%|90.24%|\nAll scores come from new evaluations for this comparison, using a common harness with acceptance-length simulation disabled, DFlash2 block size 8, temperature=0, and top\\_p=1. MATH-500 uses high reasoning effort and an 8192-token output limit; the other benchmarks use low reasoning effort and 4096 tokens. GSM8K uses five of the 1319 test examples as few-shot demonstrations and reports the mean of two runs on the remaining 1314 questions. tinyMMLU uses a fixed 100-question subset, and HumanEval and HumanEval+ share the same generated samples.\nThe BF16 reference uses eight H200 GPUs, BF16 KV, and FP32 SSM state. FP8 and MXFP4 use colocated four-GPU TP4/EP4 serving, FP8 KV, and BF16 SSM state, without the additional KDA projection FP8 conversion used in optimized prefill. Their attention backends also differ from the BF16 reference. Scores are broadly comparable across these configurations and benchmarks.\nThe optimized PD deployments score **95.78%** on GSM8K with FP8 (1P×TP4 + DPA4) and **95.59%** with MXFP4 (2P×TP2 + DPA4). Both results are two-run means, with KDA FP8 projections enabled and acceptance-length simulation disabled.\n### Deployment Choices: One TP4 or Two TP2 Prefill Instances\nWith matching TP4 prefill and DPA4 decode configurations, MXFP4 has 5.69% lower input throughput and 8.86% higher output throughput than FP8. The FP8 control also supports DPA4 with 192 running requests and has sufficient KV capacity for this shared-prefix workload. MXFP4’s memory headroom allows two TP2 prefill instances within the same four-GPU prefill budget, so the two concurrent long-input requests can run on separate instances with smaller TP, CP, and EP communication groups.\nInput metrics use client concurrency 2; output metrics use concurrency 200.\n|Metric|FP8: 1P×TP4|MXFP4: 1P×TP4|MXFP4: 2P×TP2|\n|Input throughput (tok/s)|56,039.14|52,852.13|55,874.19|\n|Mean TTFT, input test (ms)|2,313.18|2,454.04|2,297.97|\n|Output throughput (tok/s)|13,394.34|14,580.41|14,675.46|\n|Mean TTFT, output test (ms)|1,669.26|1,631.94|1,453.11|\n|Mean TPOT, output test (ms)|12.84|11.73|11.82|\nTwo TP2 prefill instances raise aggregate input throughput by **5.72%** over TP4 MXFP4, essentially matching TP4 FP8 (−0.29%). Output throughput is similar to that of the single-prefill MXFP4 deployment and **9.56%** above FP8. The gains reflect the combined changes to prefill topology, chunking, and weight reuse; decode is unchanged.\nEach prefill instance has its own model replica and approximately 2.51M tokens of target KV capacity. Prefix caches are not shared, so gains depend on request lengths, prefix reuse, and routing.",
-      "signal_score": 12.0,
-      "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
-        "rank": 3
-      }
-    },
-    {
-      "id": "4f0738edaa36",
-      "source": "exa_news",
-      "title": "Hugging Face adds GPU retrieval to Funes, its Rust agent memory — rust.dev",
-      "url": "https://rust.dev/news/hugging-face-funes-rust-cuda-embedding-reranking",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "excerpt": "The December 16 main-branch change opts into NVIDIA GPU inference for both embedding and reranking on Linux.\n\n By @rustninja · 2026-12-16 \n\nrecall-eval artwork · Hugging Face\n\n Funes uses prior coding-agent transcripts as searchable evidence. Its Rust binary stores normalized text and embeddings in a local Lance dataset, combines text and vector results, and reranks candidates before pointing the agent back to the original turn. Hugging Face merged a Linux CUDA path for embedding and reranking on December 16 and added CI coverage. The opt-in GPU integration is on main after the current 1.15.0 tag. The December recall-eval article offers a useful baseline for the retrieval task. Its 676 questions were also used to tune the benchmarked settings, so the reported scores are about that evaluation set.",
+      "excerpt": "Published December 17, 2026 \n\nThe Granite Switch project enables a modular approach to model development. In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1, showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model. Our Granite Switch 4.1.2 release focuses on our improved Decision adapter's performance and how a small Switch model and closed frontier models can work together. This update features:\n\n- Improved performance of our Granite Switch Decision adapter, with a look at how AskIBM used Granite Switch to make routing decisions faster than a frontier model\n- A suite of helpful agent adapter functions (query clarification, answerability check, hallucination detection, and citation generation), expressed as an MCP server, for use by any model or agent with tool-calling capabilities\n\n...\n\n### Granite Switch as a Tool for Closed Frontier Models \n\nRegardless of domain, there are many standard functions that agents should be able to perform, including checking their sources, asking for clarifications, double-checking their work for hallucinations, and citing sources. Granite Switch 4.1.2 now comes pre-loaded with adapters specifically designed to execute these agentic functions. When exposed as an MCP server, any model (not just Granite) can use its own native tool-calling capabilities to ask Granite Switch to run these functions on its behalf during an agentic loop - similar in concept to \"phoning a friend\" to ask for help.\n\nFor example, in this demonstration, an agent built on Claude Opus makes tool calls to Granite Switch during its agentic loop to get its help on query clarification, answerability checks, hallucination detection, and citation generation.\n\nWe tested this pattern on MT-RAG-UN, a benchmark of 507 multi-turn conversations built around the hard cases: ambiguous questions or questions that the documents can't answer.\n\nWith Granite Switch, the agent improved on all three measures, with the largest gain on ambiguous questions: it asked a clarifying question in 67 of the 78 ambiguous conversations, compared with 31 on its own.",
       "signal_score": 12.0,
       "community_metrics": {
         "query": "latest LLM agents RAG inference open source developer tool",
         "rank": 3
-      }
-    },
-    {
-      "id": "d22797a0f4f2",
-      "source": "exa_news",
-      "title": "Introducing Gemini Titanium for frontier cyber defense",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "published_at": "2026-12-16T16:00:00.000Z",
-      "excerpt": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners.",
-      "signal_score": 11.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 4
-      }
-    },
-    {
-      "id": "169fd8357d32",
-      "source": "exa_news",
-      "title": "How Production Agentic RAG Actually Wires Together: OpenSearch, Airflow, Langfuse, and a Redis Cache Layer - DEV Community",
-      "url": "https://dev.to/mech_app_ai/how-production-agentic-rag-actually-wires-together-opensearch-airflow-langfuse-and-a-redis-245h",
-      "published_at": "2026-12-17T20:09:05.000Z",
-      "excerpt": "## The Stack at a Glance\nThe full service graph runs on Docker Compose across seven build phases:\n|Service|Role|\n|FastAPI|Query API and streaming response endpoint|\n|PostgreSQL|Document metadata, fetch state, deduplication|\n|OpenSearch 2.19|BM25 keyword index, then hybrid (BM25 + kNN)|\n|Apache Airflow|Scheduled fetch DAGs, reindex triggers|\n|Redis|Query result cache, embedding cache|\n|Langfuse|LLM call tracing, retrieval span logging|\n|Local LLM + Gradio|Inference layer and chat interface|\nEverything is containerized. The agent layer (Week 7, LangGraph-based) sits on top of this foundation and depends on all of it being stable first.\n\n...\n\n## The Agent Layer Depends on All of This\nWeek 7 introduces agentic RAG using LangGraph. The agent has access to tools: keyword search, hybrid search, fetch full paper text, and summarize. The agent decides which tools to call based on the query type.\nThis only works reliably because the prior six weeks established:\n1. A search layer that returns consistent, scored results (not random vector distances)\n2. An ingestion pipeline that keeps the index fresh on a known schedule\n3. A cache layer that prevents the agent from hammering OpenSearch on repeated sub-queries\n4. A trace layer that makes the agent's tool-call sequence inspectable\nWithout the observability layer, debugging why an agent chose keyword search over hybrid search for a given query is guesswork. Without the cache layer, an agent that calls search three times per query will blow through OpenSearch's query budget quickly.",
-      "signal_score": 11.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 4
       }
     },
     {
@@ -217,76 +191,24 @@
       "title": "Lossless model weight compression, identical outputs",
       "url": "https://lambda.com/blog/lossless-model-weight-compression-ecf8",
       "published_at": "2026-12-17T19:46:03.000Z",
-      "excerpt": "December 17, 2026 • 3 min read \n\nMost ways to shrink a model come with a trade-off. Quantize to fewer bits, and you save memory, but outputs drift, sometimes in ways that only show up later. For teams that need a model to behave exactly as tested, that drift is a problem.\n\nECF8 shrinks model weights without changing a single output. Introduced in a collaborative paper accepted to ICLR 2026, ECF8 was developed by Lambda research scientists in collaboration with researchers from Rice University and Stevens Institute of Technology.\n\n## The wasted bits in every weight\n\nA floating-point number has three parts: a sign, an exponent that sets its scale, and a mantissa that sets its precision. The authors found that in trained models, exponents cluster tightly. Across LLMs and diffusion models, they carry only about 2 to 3 bits of information, far less than the space formats set aside for them. The authors call this exponent concentration and trace it to the heavy-tailed noise of stochastic gradient descent. Their math puts the theoretical floor near 4.67 bits per weight.\n\n## How ECF8 works\n\nECF8, short for Exponent-Concentrated FP8, starts from FP8 weights and re-encodes the exponents so common values get shorter codes. It packs those codes into a bitstream with lookup tables and metadata, so a GPU can decode them in parallel.\n\nDuring inference, each layer's weights are decoded just before that layer runs, into one reusable buffer. Extra memory stays roughly constant no matter how deep the model is, and the decoded weights are bit-for-bit identical to the originals.\n\n## What the results show\n\nThe team tested ECF8 on nine generative AI models, including large language models (LLMs) and diffusion transformers, ranging from 8B to 671B parameters.\n\n- LLM weights shrank 9.8% to 14.8%; DeepSeek-R1 (671B) went from 623 GB to 530 GB\n- Video diffusion models saved more, up to 26.9% on Wan2.2\n- Inference throughput rose 11.3% to 177.1%, depending on the model; DeepSeek-R1 ran 150.3% faster, and the biggest gain came on FLUX.1-dev\n- Outputs didn't change at all\n\nThe largest throughput gains occur when GPU memory limits inference batch sizes. By compressing model weights, ECF8 frees memory for larger batches, letting GPUs process more requests within the same memory budget. For example, DeepSeek-R1 supports batch sizes of up to 16 instead of 2, achieving 150.3% higher throughput without changing model outputs.\n\n## Why it matters\n\nMemory often decides how big a model you can serve and how many requests you can batch. ECF8 frees some of it with no accuracy trade-off, which matters most where exact, reproducible outputs matter.\n\nFor Lambda, this research demonstrates how algorithmic and systems innovations can unlock more performance from existing GPU infrastructure, making large-scale AI inference more efficient and cost-effective.\n\nPaper: arxiv.org/abs/2510.02676 Code: github.com/zeyuyang8/ecf8 Authors: Zeyu Yang, Tianyi Zhang, Jianwen Xie, Chuan Li, Zhaozhuo Xu, Anshumali Shrivastava Credits: Rice University, Lambda, and Stevens Institute of Technology",
+      "excerpt": "Most ways to shrink a model come with a trade-off. Quantize to fewer bits, and you save memory, but outputs drift, sometimes in ways that only show up later. For teams that need a model to behave exactly as tested, that drift is a problem.\n\nECF8 shrinks model weights without changing a single output. Introduced in a collaborative paper accepted to ICLR 2026, ECF8 was developed by Lambda research scientists in collaboration with researchers from Rice University and Stevens Institute of Technology.\n\n## The wasted bits in every weight\n\nA floating-point number has three parts: a sign, an exponent that sets its scale, and a mantissa that sets its precision. The authors found that in trained models, exponents cluster tightly. Across LLMs and diffusion models, they carry only about 2 to 3 bits of information, far less than the space formats set aside for them. The authors call this exponent concentration and trace it to the heavy-tailed noise of stochastic gradient descent. Their math puts the theoretical floor near 4.67 bits per weight.\n\n## How ECF8 works\n\nECF8, short for Exponent-Concentrated FP8, starts from FP8 weights and re-encodes the exponents so common values get shorter codes. It packs those codes into a bitstream with lookup tables and metadata, so a GPU can decode them in parallel.\n\nDuring inference, each layer's weights are decoded just before that layer runs, into one reusable buffer. Extra memory stays roughly constant no matter how deep the model is, and the decoded weights are bit-for-bit identical to the originals.\n\n## What the results show\n\nThe team tested ECF8 on nine generative AI models, including large language models (LLMs) and diffusion transformers, ranging from 8B to 671B parameters.\n\n- LLM weights shrank 9.8% to 14.8%; DeepSeek-R1 (671B) went from 623 GB to 530 GB\n- Video diffusion models saved more, up to 26.9% on Wan2.2\n- Inference throughput rose 11.3% to 177.1%, depending on the model; DeepSeek-R1 ran 150.3% faster, and the biggest gain came on FLUX.1-dev\n- Outputs didn't change at all\n\nThe largest throughput gains occur when GPU memory limits inference batch sizes. By compressing model weights, ECF8 frees memory for larger batches, letting GPUs process more requests within the same memory budget. For example, DeepSeek-R1 supports batch sizes of up to 16 instead of 2, achieving 150.3% higher throughput without changing model outputs.\n\n## Why it matters\n\nMemory often decides how big a model you can serve and how many requests you can batch. ECF8 frees some of it with no accuracy trade-off, which matters most where exact, reproducible outputs matter.\n\n...\n\nPaper: arxiv.org/abs/2510.02676 Code: github.com/zeyuyang8/ecf8 Authors: Zeyu Yang, Tianyi Zhang, Jianwen Xie, Chuan Li, Zhaozhuo Xu, Anshumali Shrivastava Credits: Rice University, Lambda, and Stevens Institute of Technology",
+      "signal_score": 12.0,
+      "community_metrics": {
+        "query": "AI systems GPU serving quantization research release",
+        "rank": 3
+      }
+    },
+    {
+      "id": "abd2d66a6db4",
+      "source": "exa_news",
+      "title": "Qwen3.8 Flash Next on Vera Rubin NVL72 is out of preview | InferenceX",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-18-agentx-vera-rubin-qwen38-flash-next",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "excerpt": "Open full dashboard The official AgentX submission replaces the FP4 preview results for Dynamo SGLang. GitHub Actions now runs CI jobs on VR200 runners. The highlighted curve shows Vera Rubin NVL72 running Qwen3.8 Flash Next 176B on December 18, 2026.",
       "signal_score": 11.0,
       "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
+        "query": "latest technical AI model infrastructure release benchmark developer",
         "rank": 4
-      }
-    },
-    {
-      "id": "b976b460c3cc",
-      "source": "exa_news",
-      "title": "Modular: MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types",
-      "url": "https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "excerpt": "December 17, 2026\n\n...\n\nMAX 26.8 and Mojo 1.3 make it easier to build AI software at every layer, from a PyTorch-style model API down to the systems code that runs it.\n\nMAX 26.8 includes:\n\n- 20+ new models across 13 architectures\n- Stabilized PyTorch-like model API\n- Hugging Face-style `AutoModel` for running models without a server\n- `max export` to compile models into binaries\n- Beta features: a model-agnostic serving engine and quantization workflow\n\n...\n\n## MAX 26.8\n\nMAX 26.8 shortens the path from a model's first line of code to production. To write or port a model, you can build on the stabilized PyTorch-like model API. To get started even faster, `AutoModel`, a Hugging Face-style interface, lets you name a model and run it, no server required. More than 20 new models across 13 architectures work out of the box and can be adapted to specific use cases. Once you’re ready for production, the new `max export` command compiles a model once into an artifact.\n\nMAX 26.8 also includes two beta features: a new model-agnostic serving engine and a quantization workflow, which lets you convert existing model checkpoints to formats such as NVFP4, MXFP4, and MXFP8.\n\n### New model architectures\n\nIn MAX 26.8, we focused on adding popular models, introducing more than 20 across a range of families:\n\n- Moonshot AI: Kimi K3 and Kimi-K3.1-Pro, with text and image input.\n- DeepSeek: DeepSeek-V4.1-Flash in MXFP4 and NVFP4, with data- and expert-parallel serving, DSpark speculative decoding, image input, and constrained tool calling.\n- Mistral: Mistral-Large-4-1T-A52B in NVFP4, with text and image input and DSpark speculative decoding. Runs on the new engine.\n- Muse Spark: Muse-Spark-Open-816B-A42B in NVFP4, with its DSpark draft model.\n- Thinking Machines: Inkling-2-Small and Inkling-2-Mini, both with text and image input.\n- Tencent: Hy4, Hy4-preview, and Hy4-flash, with MTP and DFly speculative decoding. \n- Reflection: Beam-1.0-501B-A23B in NVFP4, with a DFlash2 draft model for speculative decoding.\n- LiquidAI LFM3 family:\n\n- LFM3-1.7B and LFM3-1.7B-Base for text\n- LFM3-VL-2B for image and video input\n- LFM3-Omni-2B for text, image, and video together\n- LFM3-Audio-2B for audio\n- LiquidAI d1 and LFM2: d1-2B and d1-Omni-2B with text, image, and video input, plus LFM2-VL checkpoints.\n- poolside: Laguna-S-2.1 in NVFP4.\n- Ricursive: Ripple-65B Base and NVFP4 previews.\n- Recursive: Flint.\n\n### Model APIs are stable\n\nWith MAX 26.8, the `max.nn`, `max.tensor`, and `max.functional` packages are out of experimental and are now the default way to write models. Using these new APIs, one can write a model eagerly, the way you would in PyTorch, and MAX will run it as efficiently as you would if you were to run it in production. Reintroducing MAX's Module covers the design and technical details in depth.\n\nIf you're upgrading from the previous version, change your `max.experimental.*` imports to `max.*`. The previous graph-based APIs are deprecated, remain available in `max.nn.legacy`, and are planned for removal in MAX 27.1. We also provide a skill to help you migrate from the legacy APIs.\n\nMAX 26.8 also introduces the `AutoModel` and `AutoPipeline` APIs. Modeled after Hugging Face’s high-level API, they make it easy to run MAX pipelines in Python without starting a server. In 26.8, they accept chat messages and images and support multiple modalities, including image-generation models such as FLUX. Set `eager=True` to run a model operation by operation, step through it in `pdb`, and print real tensor values for debugging.\n\n...\n\n### Compile once with `max export`\n\nOnce you've authored a model, it's ready to deploy. MAX 26.8 introduces `max export`, which compiles a model into a single `.m` artifact containing its compiled graphs, tokenizer, and serving settings. You can then serve the artifact with `max serve --model` without recompiling. `max export` also supports cross-compilation via the `--target` flag, so you can build artifacts for your production hardware from a different machine.\n\n...\n\n### Beta: New MAX serving engine\n\nMAX 26.7 introduces a new engine for MAX serving, which is available as a beta. The new engine is source available and powers Modular Cloud. From an end user’s perspective, usage is unchanged: you still run it via `max serve`, which serves OpenAI-compatible API endpoints.\n\nWhy a new engine: every feature now works for every model, because the engine has no model-specific code. It reads what each model needs from the artifact `max export` produces, so speculative decoding with algorithms such as EAGLE, DFlash, and DSpark, multimodal input, structured output, and every other serving feature work across all the models listed above. GPU nodes also skip compilation at startup. We've moved all Modular Cloud workloads to the new engine and are actively investing in it. We plan to remove the older engine in early 2027, and new features will land only in the new engine.",
-      "signal_score": 10.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 5
-      }
-    },
-    {
-      "id": "893570d4ca09",
-      "source": "exa_news",
-      "title": "Google's Genkit for Go introduces AI app development to the Go language - ub.edu.pl",
-      "url": "https://ub.edu.pl/googles-genkit-for-go-introduces-ai-app-development-to-the-go-language.html",
-      "published_at": "2026-12-17T10:02:47.000Z",
-      "excerpt": "Date:\n\nDecember 17, 2026\n\n# Google Unveils Genkit for Go: An Open-Source Framework for AI-Powered Applications\n\nAre you a developer looking to build AI-powered applications and cloud services using Go? Google has just unveiled Genkit for Go, an open-source framework that combines the performance and concurrency advantages of Go with Genkit’s libraries and tools. This collaboration between Google’s Firebase and Go language teams aims to simplify the development of generative AI applications.\n\nWith Genkit for Go, developers can create intelligent assistants, customer support agents using retrieval-augmented generation (RAG), and data transformation tools that convert unstructured data into structured formats for deeper analysis. The framework offers a unified generation API, AI workflows, native vector database support, and Dotprompt for prompt engineering.\n\nIf you’re interested in getting started with Genkit for Go, check out the guide on Firebase’s website. This lightweight and provider-agnostic framework also provides plugins to integrate with specific models, vector databases, and cloud services. The Genkit CLI and browser-based developer UI make it easy to streamline generative AI development.\n\nDevelopers using Visual Studio Code or Google’s Project IDX cloud IDE can open the Genkit developer UI in their integrated browser for seamless use alongside their code.",
-      "signal_score": 10.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 5
-      }
-    },
-    {
-      "id": "f499f0ef8c6a",
-      "source": "exa_news",
-      "title": "vLLM's memory compression can break models; removing one average restores them",
-      "url": "https://scienceunderway.com/articles/vllm-s-memory-compression-can-break-models-removing-one-average-restores-them",
-      "published_at": "2026-12-17T13:05:09.000Z",
-      "excerpt": "It does not show the fix in use at any company, or adopted by vLLM or llama.cpp. It also does not fully close the gap on the longest documents.\n\n...\n\n## What the study shows\n\nLarge language models keep a running memory while they write. For every earlier word piece, they store two short lists of numbers, called keys and values. This store is the KV cache. It grows with document length and the number of users, and it is a main limit on serving cost.\n\nServing engines such as vLLM and llama.cpp can shrink this cache by storing it in fewer bits, a process called quantisation. The formats they ship handle each new entry on its own, as soon as it is written. The authors studied three of them: TurboQuant as built into vLLM, vLLM's int4, and llama.cpp's q4_0.\n\nThe authors report that all three can break a model outright. With every layer compressed, each format dropped Qwen2.5-7B from about 80% to 0% on GSM8K, a set of school maths word problems. Under TurboQuant with 3-bit keys, Qwen3-4B solved 1 of 60 AIME competition maths problems, against 41 at full precision.\n\nTheir diagnosis is that every key carries a large component shared by all entries, which they call the key offset. It holds more than half of each key's size in every standard model they measured. The compression sets its step size from the whole key, so most of its precision goes on a part that tells entries apart not at all.\n\nTheir fix, PRO-KV, takes one average key from the start of each request. It subtracts that average before compression and adds it back exactly afterwards. The cache layout does not change. The subtraction happens before the model applies its position encoding, called RoPE, which rotates each key according to where it sits in the text. Taking the average after that rotation left about twice the error and failed on the hardest cases.\n\nWith PRO-KV, Qwen2.5-7B returned to about 80% on GSM8K under all three formats. Qwen3-4B returned to 38 of 60 AIME problems. vLLM's own workaround, which keeps four layers uncompressed, reached 33 while using more memory. On a long-document test of finding several hidden keys, PRO-KV matched or beat that workaround on every model tested.\n\nThis is a preprint and has not been peer reviewed. Most results come from the authors' own copies of the three formats, which they checked against the real engines. A prototype inside vLLM was used for the AIME results.\n\n...\n\n## The study\n\nRiyas Mohamed Wazir Mohamed, Yutong Gou, Jifan Shi et al. Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV. arXiv, 12 December 2026. arXiv:2612.19709\n\nPreprint, not peer reviewed · Licence arXiv (no reuse) · Nanyang Technological University, Singapore",
-      "signal_score": 10.0,
-      "community_metrics": {
-        "query": "AI systems GPU serving quantization research release",
-        "rank": 5
-      }
-    },
-    {
-      "id": "4b7b1774169e",
-      "source": "exa_news",
-      "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU | VentureBeat",
-      "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
-      "published_at": "2026-12-18T03:50:50.000Z",
-      "excerpt": "Instead, teams that want to download the MXFP4 weights and run the models locally need enterprise-grade GPU hardware: at minimum a single NVIDIA H100 (80 GB) or H200 GPU to serve Nano's 63.3 GB checkpoint (or a 96 GB–128 GB workstation using early",
-      "signal_score": 9.0,
-      "community_metrics": {
-        "query": "latest technical AI model infrastructure release benchmark developer",
-        "rank": 6
-      }
-    },
-    {
-      "id": "e4ecb85a5a45",
-      "source": "exa_news",
-      "title": "Why we open-sourced Mirabase: A shared context layer for agentic…",
-      "url": "https://infowebpr.com/press-releases/why-we-open-sourced-mirabase-a-shared-context-layer-for-agentic-networks",
-      "published_at": "2026-12-15T17:35:00.000Z",
-      "excerpt": "Dec 15, 2026, 12:35 PM EST\n\nDistributed by InfoWeb PR · Originally issued via PRUnderground\n\nShanghai, China (PRUnderground) December 15th, 2026\n\nWe recently open-sourced Mirabase (github.com/mirabase/mirabase), a shared context layer for agentic networks that brings together a versioned file system, a knowledge base, long-term memory, and a Context Compiler. Its aim is to give multiple AI agents working on the same project coherent, up-to-date context at a fraction of the token cost.\n\nAs AI agents gain mainstream adoption, the industry has invested heavily in model capabilities, achieving rapid advances in reasoning and tool use. Yet even the most capable agents remain constrained by fragmented context--split across cloud drives, vector indexes, and isolated memory stores. When a source file changes, the memories derived from it stay stale, causing agents in the same network to act on conflicting facts. Meanwhile, reloading growing history across multi-step and multi-agent runs imposes a heavy \"Context Tax\" in both tokens and latency.\n\nMirabase addresses this challenge. It provides a single open-source engine where most memories are derived from files and, together with file-derived knowledge, remain strictly tied to immutable file versions, replacing brittle, hand-rolled sync pipelines with one coherent layer. The result is a simpler, more reliable way to give every agent in a network the exact context a task needs.\n\n## Mirabase\n\nMirabase is an Apache-2.0 engine that enables developers to build governed, two-way context workspaces (Spaces) shared by humans and heterogeneous agents. The architecture is straightforward: files serve as the single source of truth; search indexes and distilled memories link directly to the file version and sentence they came from; and when a file changes, the memories drawn from it are marked replaced_by and updated in the background.\n\nMirabase includes three major components for developers:\n\n- The Mirabase engine and SDKs: A unified engine for versioned files, hybrid search, and long-term memory (v0.11.4), available on npm, PyPI, Docker Hub, and Homebrew, complete with a CLI, 150+ REST API endpoints, and official SDKs for TypeScript, Python, and Go.\n- The Context Compiler and native MCP server: A single endpoint (POST /v2/retrieval/context) or the mira.context MCP tool jointly ranks files, passages, and memories to fit a specified token budget. The native MCP server provides a full set of ~40 tools (including mira.files.read and mira.memory.remember), plus a 6-tool lean endpoint (/mcp/lean, with mira_search, mira_read, mira_save, etc.) for context-constrained agents.\n- Mirabase Cloud and network governance: Live at mirabase.io, featuring project Spaces, per-agent API Keys, granular Scopes, and a 365-day audit log. Bad writes can be rolled back so a faulty agent does not pollute shared state.\n\nOn the LoCoMo benchmark with Claude Haiku answering, the Mirabase Context Compiler reduced input tokens by 82% on average compared to full-conversation context. To evaluate context beyond static recall, we are also previewing our work for the coming months: building and open-sourcing C5-Bench, a benchmark designed to measure five production properties of context: Complete, Current, Cited, Compact, and Consistent.\n\n...\n\n## Getting started\n\nDevelopers can self-host Mirabase with no limits under Apache-2.0 or start building on Mirabase Cloud. Once billing launches, new cloud accounts will include $15 in free credit (150M tokens), with prepaid credit packs starting at $19.\n\nTo start building:\n\n- Connect Mirabase to any agent via MCP, REST API, or official SDKs\n- Read the documentation and quickstart guide at mirabase.io\n- Explore the source code and contribute at github.com/mirabase/mirabase",
-      "signal_score": 9.0,
-      "community_metrics": {
-        "query": "latest LLM agents RAG inference open source developer tool",
-        "rank": 6
       }
     },
     {
@@ -295,7 +217,111 @@
       "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL | Google Cloud Blog",
       "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql",
       "published_at": "2026-12-17T19:07:44.000Z",
-      "excerpt": "December 17, 2026\n\n##### Bobby Power\n\nSenior Technical Writer, Google Cloud\n\nYou can eliminate knowledge latency during critical incident response by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing, and the Agent Development Kit (ADK) for Python. Try out the step-by-step guide and explore the GitHub sample.\n\n...\n\nTo eliminate this bottleneck, migrate from monolithic batch chatbots to an event-driven reference architecture that's powered by ADK, agent runtime, and Cloud SQL for PostgreSQL with `pgvector`. By decoupling ingestion into deterministic microservices and offloading vector embeddings directly to the database, this architecture compresses end-to-end knowledge update latency from 24 hours down to under 6 seconds.\n\n...\n\n### Subtask 4: ADK agent orchestration and deterministic tool execution\n\nBuilt with ADK for Python, the agent coordinates multi-turn reasoning and tool invocation that's deployed on agent runtime on Gemini platform by using Gemini 3.8 Flash (routed to the global endpoint through the ADK `client_kwargs` parameter). Because you configure the model by using a single parameter, you can update foundation models without refactoring business logic.\n\nInbound queries pass through Model Armor by using a `before_model_callback` function for prompt injection screening. Rather than relying on generative models to invent operational commands, the agent executes deterministic ADK function tools with Pydantic-typed input schemas (enforcing a 0.65 similarity threshold in code). To prevent privilege escalation or identifier spoofing, tool implementations read the `user_audience`, `user_id`, and session ID values directly from the ADK `ToolContext` object's session state rather than accepting LLM-supplied arguments.\n\n...\n\n- GitHub reference repository: GoogleCloudPlatform/devrel-demos enterprise support ADK and `pgvector` sample — Clone the complete, sanitized repository containing full Terraform configs, FastAPI microservices, AST chunkers, and ADK for Python agent implementations for the 5-subtask pipeline.",
+      "excerpt": "December 17, 2026\n\n##### Bobby Power\n\nSenior Technical Writer, Google Cloud\n\nYou can eliminate knowledge latency during critical incident response by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing, and the Agent Development Kit (ADK) for Python. Try out the step-by-step guide and explore the GitHub sample.\n\nDuring major service disruptions or critical product launches, information velocity is everything. Yet, traditional enterprise retrieval-augmented generation (RAG) architectures suffer from a fundamental limitation: knowledge latency. Traditional enterprise support bots often crawl rich-text wikis full of nested pages and rendering macros, then re-chunk and rebuild search indexes on an hourly or nightly batch schedule. This approach introduces considerable delay—frequently up to 24 hours before newly published incident runbooks become queryable. Even worse, a single broken link or unsupported macro can cause a crawler to silently skip an entire updated page.\n\n...\n\nTo eliminate this bottleneck, migrate from monolithic batch chatbots to an event-driven reference architecture that's powered by ADK, agent runtime, and Cloud SQL for PostgreSQL with `pgvector`. By decoupling ingestion into deterministic microservices and offloading vector embeddings directly to the database, this architecture compresses end-to-end knowledge update latency from 24 hours down to under 6 seconds.\n\n...\n\n| Subtask | Engine / Service | Responsibilities | Target Latency |\n\n...\n\n| 4. ADK agent orchestration & typed tools | Agent runtime on Gemini platform and Model Armor | Enforces prompt sanitization, session-scoped caller context (`ToolContext`), and deterministic tool execution. | ~1.5–3.0 s |\n\n...\n\n### Subtask 4: ADK agent orchestration and deterministic tool execution\n\nBuilt with ADK for Python, the agent coordinates multi-turn reasoning and tool invocation that's deployed on agent runtime on Gemini platform by using Gemini 3.8 Flash (routed to the global endpoint through the ADK `client_kwargs` parameter). Because you configure the model by using a single parameter, you can update foundation models without refactoring business logic.\n\nInbound queries pass through Model Armor by using a `before_model_callback` function for prompt injection screening. Rather than relying on generative models to invent operational commands, the agent executes deterministic ADK function tools with Pydantic-typed input schemas (enforcing a 0.65 similarity threshold in code). To prevent privilege escalation or identifier spoofing, tool implementations read the `user_audience`, `user_id`, and session ID values directly from the ADK `ToolContext` object's session state rather than accepting LLM-supplied arguments.",
+      "signal_score": 11.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 4
+      }
+    },
+    {
+      "id": "cc8ed12f1ebf",
+      "source": "exa_news",
+      "title": "Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput - LMSYS Org",
+      "url": "https://www.lmsys.org/blog/2026-12-16-glm53-mxfp4-h200",
+      "published_at": "2026-12-16T16:45:35.000Z",
+      "excerpt": "Zhongze Jiang, Zhenkun Yang, Yongxu Ai, Kaixin Shen, Jingtong Wu, Jiangming Yang, and Chunmao Zhu — Ant International AI Infra December 16, 2026\n\n...\n\nMXFP4 compresses MoE expert weights, freeing GPU memory for long-context inference. In matched deployments with four GPUs each for prefill (P) and decode (D), GLM-5.3-Flash-MXFP4 reduces target-model GPU memory usage by roughly 40% compared with the FP8 model released by Z.ai. This leaves more room for KV caches and alternative deployment topologies. H200 has no native FP4 matrix multiplication support, so our W4A8 implementation expands compressed weights to FP8 for computation. Execution and serving optimizations are needed to make full use of the storage advantage.\nBuilding on our previous work on H200 prefill/decode disaggregation, this post describes MXFP4 execution support and serving optimizations in SGLang. W4A8 MegaMoE fuses expert communication and computation. We also optimize prefill dataflow and improve effective decode concurrency through cache management and attention data parallelism.\nWith the same eight-H200 budget, the final deployment uses two prefill instances with two GPUs each and one four-GPU decode instance. On separate workloads, it achieves **55,874 input tok/s** and **14,675 output tok/s**. Input throughput essentially matches the FP8 deployment with four GPUs per stage, while output throughput is **9.56%** higher. Performance comparisons simulate an expected acceptance length of 4.5 throughout. In separate quality evaluations, MXFP4 scores are broadly comparable to FP8 and BF16 on the tested benchmarks.\n## 1. Mixed-Precision Quantization: From Expert Compression to Cache Capacity\nStarting from the official GLM-5.3-Flash-BF16, we use LLM Compressor for round-to-nearest (RTN) quantization without calibration data and save the result in compressed-tensors format.\n|Component|Quantization|\n|All routed experts, including those in the MTP layer|MXFP4 E2M1, with one E8M0 scale per 32 elements along the input dimension K|\n|Dense MLPs in the first three layers, shared experts, and selected DSA projections: 186 matrices in total|FP8 E4M3, 128×128 blocks, FP32 scales|\n|Remaining parameters|Original precision|\nIncluding group scales, MXFP4 expert weights require an average of `4 + 8/32 = 4.25 bits/element`. The weight files total approximately **169.66 GiB**.\nMXFP4 provides compressed storage. On H200, weights are expanded to FP8 and multiplied with FP8 activations, forming the W4A8 execution path.\n### GPU Memory Usage and KV Capacity\nWe compare FP8 and MXFP4 in matching optimized deployments with four GPUs per stage, using the same software environment, static memory fraction, KV and SSM state precision, and expert layouts.\nMXFP4 reduces target-model GPU memory usage by **43.14%** on P and **38.51%** on D. Target KV capacity reaches **1.93×** and **6.41×** the FP8 capacity, respectively. The KV pool uses memory left after weights and other runtime allocations, so its proportional growth can be much larger than the reduction in weight memory.\nThis headroom also changes deployment choices. MXFP4 fits a prefill instance on two H200 GPUs, allowing two instances within the same four-GPU prefill budget. With two-GPU decode, higher weight memory per GPU leaves a much smaller KV pool, limiting long-context concurrency. We therefore retain four GPUs for decode, with room for the target KV, draft KV, and SSM state needed at high concurrency.\n### Performance Comparison Setup\nOptimization comparisons use the same MXFP4 model, with four H200 GPUs per stage and a static memory fraction of 85%. The baseline uses FlashInfer’s SM90 Humming W4A8 path with EP1. Decode uses attention TP4 and a maximum of 128 running requests, with FP8 draft KV and the window pool enabled.\nInput and output throughput are measured separately. The input workload uses short outputs to emphasize prefill performance; the output workload uses a highly shared prefix to reduce prefill bottlenecks.\n|Purpose|Input / output (tokens)|Shared prefix|Client concurrency|\n|Prefill input throughput|65536 / 10|0%|2|\n|Decode output throughput|65536 / 1024|99.9%|136 / 200|\nDecode client concurrency of 136 / 200 corresponds to a global maximum of 128 / 192 running requests.\nAll performance tests use DFlash2 with block size 8 and simulate an expected acceptance length of 4.5, matching the average on our real-world workload. This controls for the unusually high acceptance lengths of synthetic text; quality evaluations disable the simulation. The measured cache hit rate for the output workload is approximately 99.75%.\n\n...\n\nThe main KDA input and output projections use FP8 GEMM to reduce compute cost and weight-memory traffic. At load time, BF16 projection weights are quantized once to FP8 per output channel and stored with their scales. Activations are quantized dynamically per token during inference. Convolution, normalization, and recurrent state computation retain their existing implementations.\nBefore the input projection, the existing FP8 path gathers BF16 activations with AllGather, restores token order, and quantizes the gathered input on every rank. CP partitions tokens while retaining each local token’s complete hidden vector. Each rank can therefore quantize locally before sharing the result.\nFP8 activations and per-token FP32 scales are collected through two AllGathers. One kernel then reorders both to restore token order and keep each activation row aligned with its scale. This avoids repeated quantization of the full input, reduces the communication payload, and eliminates the reordered BF16 intermediate tensor.\nOn top of MegaMoE tiled + EP4, FP8 projections and quantization before communication raise input throughput from **47,456.32 to 50,848.35 tok/s (+7.15%)**. Mean TTFT falls from 2,742.03 to 2,558.18 ms.\n\n...\n\nWith matching TP4 prefill and DPA4 decode configurations, MXFP4 has 5.69% lower input throughput and 8.86% higher output throughput than FP8. The FP8 control also supports DPA4 with 192 running requests and has sufficient KV capacity for this shared-prefix workload. MXFP4’s memory headroom allows two TP2 prefill instances within the same four-GPU prefill budget, so the two concurrent long-input requests can run on separate instances with smaller TP, CP, and EP communication groups.\nInput metrics use client concurrency 2; output metrics use concurrency 200.\n|Metric|FP8: 1P×TP4|MXFP4: 1P×TP4|MXFP4: 2P×TP2|\n|Input throughput (tok/s)|56,039.14|52,852.13|55,874.19|\n|Mean TTFT, input test (ms)|2,313.18|2,454.04|2,297.97|\n|Output throughput (tok/s)|13,394.34|14,580.41|14,675.46|\n|Mean TTFT, output test (ms)|1,669.26|1,631.94|1,453.11|\n|Mean TPOT, output test (ms)|12.84|11.73|11.82|\nTwo TP2 prefill instances raise aggregate input throughput by **5.72%** over TP4 MXFP4, essentially matching TP4 FP8 (−0.29%). Output throughput is similar to that of the single-prefill MXFP4 deployment and **9.56%** above FP8.",
+      "signal_score": 11.0,
+      "community_metrics": {
+        "query": "AI systems GPU serving quantization research release",
+        "rank": 4
+      }
+    },
+    {
+      "id": "c3e4833e9636",
+      "source": "exa_news",
+      "title": "INTELLECT-4",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "excerpt": "DEC 18TH, 2026\n\nPrime Intellect Team\n\n# INTELLECT-4\n\nToday we're releasing INTELLECT-4, a 284B-parameter Mixture-of-Experts model with 13B active parameters and a 1M-token context window, trained natively as a recursive language model (RLM), to handle long-running agentic work.\n\nWe took the DeepSeek-V4-Flash base model and did the full post-training ourselves: data generation, supervised fine-tuning, asynchronous reinforcement learning and evaluation, all on one stack, Model Factory.\n\nWe co-designed and trained it for Prime Agent, our harness for multi-agent and long-horizon work. It writes Python in a persistent kernel, calls tools from code, hands subtasks to sub-agents, and compacts its own context to keep working past the end of the context window.\n\nThe weights are on Hugging Face, together with the open-source stack that produced them: prime-rl, verifiers and Prime Agent.\n\nRead the INTELLECT-4 technical report (PDF) for the full training recipe and evaluation results.\n\n## Benchmarks\n\nWe evaluate INTELLECT-4 on a range of software engineering, long-horizon tasks, such as DeepSWE, SWE-sweep and ProgramBench. We also test its capabilities in knowledge work tasks, such as AutomationBench, APEX-Agents and PI-OfficeQA v2. We further compare it in open-ended, out-of-distribution benchmarks such as RuneScapeBench and FutureSim.\n\nWe compare the model against open-weight models of similar or bigger size: GLM-5.3 Flash, Inkling 2 Small and Mini, Beam 1.0 and DeepSeek-V4-Flash-0731. We run those models in production harnesses, such as Claude Code, Pi and DeepSeek Harness, to push the capabilities of the models. As the model was co-designed with the RLM harness in mind, we evaluate INTELLECT-4 using it. For each benchmark, we report the higher of the score published by the model or benchmark authors and the score obtained in our own evaluation.\n\nBest Second best Scroll to compare →\n\n| Benchmark | INTELLECT-4 | GLM-5.3 Flash | DS-V4-Flash-0731 | Inkling 2 Small | Inkling 2 Mini | Beam 1.0 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Active / total parameters | 13B/284B | 18B/320B | 13B/284B | 17B/594B | 3.4B/26.4B | 23.4B/501B |\n| DeepSWE 1.1 | 58.0 | 63.7 | 54.4 | 72.1 | 48.2 | 44.4 |\n| SWE-sweep | 2.35 | 0.76 | 0.47 | 2.24 | 0.54 | 0.47 |\n| ProgramBench (alm. res.) | 16.5 | 16.0 | 6.5 | 14.5 | 1.0 | 2.0 |\n| Terminal-Bench 2.1 | 81.0 | 84.3 | 82.7 | 81.3 | 71.6 | 80.2 |\n| AutomationBench v1.0.6 | 74.5 | 70.0 | 65.3 | 64.1 | 60.0 | 64.9 |\n| PI-AutomationBench | 89.5 | 87.6 | 86.9 | 85.8 | 83.9 | 82.8 |\n| EnterpriseOps-Gym | 45.0 | 39.9 | 42.7 | 46.8 | 42.0 | 43.3 |\n| APEX-Agents 1.1 (pass@1) | 64.3 | 52.8 | 55.3 | 56.2 | 51.9 | 48.8 |\n| GDP.pdf 1.0 | 16.3 | 15.4 | 11.0 | 25.2 | 10.5 | 11.6 |\n| PI-OfficeQA v2 | 76.3 | 73.1 | 70.8 | 76.3 | 49.0 | 58.7 |\n| HLE-Diamond (text only) | 68.3 | 42.9 | 63.9 | 64.3 | 42.9 | 40.3 |\n| RuneScapeBench (30m log-skill) | 5.19 | 3.83 | 4.20 | 5.01 | 3.93 | 5.26 |\n| FutureSim (Brier Skill) | 0.117 | 0.111 | 0.074 | 0.126 | 0.024 | 0.111 |\n| GameDevBench | 58.1 | 60.4 | 44.7 | 58.9 | 33.9 | 45.9 |\n\nINTELLECT-4 achieves scores that match or exceed models above its size class, especially in long-horizon tasks and knowledge work. It does so while being more cost-efficient.\n\n...\n\n### Model Factory\n\nWe trained INTELLECT-4 end to end on Model Factory, our post-training platform: SFT, asynchronous RL and evaluation all ran there. Its core, prime-rl, decouples inference, training and orchestration, because a single agentic rollout can run for up to 48 hours. Each rollout runs in its own Prime Sandboxes microVM, with more than 60,000 running at peak.\n\nModel Factory · Reinforcement learning GPU CPU\n\nRL ran for 1,130 steps over 9.5 days on 456 B200 GPUs, with more than 5M rollouts and over 20,000 in flight. One run trained three reasoning efforts. On DeepSWE, max effort rose from 38.0% to 56.6%, and low effort ended above the starting max score while using 33% fewer tokens.",
+      "signal_score": 10.0,
+      "community_metrics": {
+        "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 5
+      }
+    },
+    {
+      "id": "4229628680ac",
+      "source": "exa_news",
+      "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
+      "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+      "published_at": "2026-12-18T12:37:35.000Z",
+      "excerpt": "Published 18 Dec 2026\n\n...\n\n## Hermes\n\nNous Research turned Hermes Agent into one of the dominant open-source agent runtimes of 2026 by pairing persistent memory and searchable conversation histories with a skills system that converts completed workflows into reusable procedures. \n\nOut of the box, the stack includes over 40 tools for browser automation, web search, terminal execution, file editing, and code execution. These are paired with Model Context Protocol (MCP) support for external services, a built-in cron scheduler for recurring jobs, and isolated subagents that split larger assignments into parallel workstreams.\n\n...\n\n## DeepSeek Harness\n\nDeepSeek’s August release of Harness marked a shift from open-sourcing AI models to opening up the infrastructure used to run them. \n\nBuilt on its Cordis plugin framework, the MIT-licensed project took an unusually modular approach to agent development: everything, from model adapters and tool registries to session management, sandboxes and the agent loop itself, could be replaced independently. \n\nThis allowed developers to assemble customised coding agents without being tied to a fixed architecture or a single model provider. The response was immediate.\n\n...\n\nDeepSeek had effectively turned the underlying architecture of an AI coding agent into an extensible, community-driven framework.\n\n## OpenCode\n\nOpenCode brought model flexibility and extensibility to AI-assisted software development as an open-source coding agent accessible through a terminal interface, desktop app, or SDK. \n\nConnections to over 200 model providers let engineers switch between established APIs, local weights, and fresh releases, turning the platform into a distribution channel for new models.\n\n...\n\n## DeepInfer\n\nDeepSeek’s open-source contributions in 2026 extended beyond releasing its models. The company also began opening up parts of the infrastructure powering them, including DeepInfer, its Apache 2.0-licensed inference framework designed to run large AI models more efficiently at scale.\n\nIt brings together specialised GPU optimisations to speed up model execution and distribute workloads across multiple accelerators. This is particularly useful for mixture-of-experts (MoE) models, where different parts of a model handle different tasks. The framework also includes asynchronous scheduling to manage incoming requests, speculative decoding to speed up text generation, and mechanisms to maintain consistent outputs as the number of concurrent users changes.\n\n...\n\nDeveloped by the team behind Gatsby, it brings together autonomous agents,\n\n...\n\nIts 1.0 release expanded support to more than 600 models across 40 providers, introduced guardrails for prompt-injection detection and personally identifiable information (PII) redaction, and added evaluation scorers to measure agent performance. Its network architecture also lets agents delegate subtasks to specialised agents, coordinate their execution, and combine their outputs.",
+      "signal_score": 10.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 5
+      }
+    },
+    {
+      "id": "cc6decb9ced6",
+      "source": "exa_news",
+      "title": "What if sharing memory could make AI smarter?  - IBM Research",
+      "url": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter",
+      "published_at": "2026-12-16T15:45:00.000Z",
+      "excerpt": "As researchers tried to overcome this issue, they explored the idea of reducing context memory by sharing the KV cache. They designed and trained a looped transformer in which a KV cache is created only for the first recursion and is then used as the context memory for all following iterations. In addition, each later recursion was allowed its own short window of the 64 most recent tokens. The first iteration therefore acted as a memory-building stage, with later recursions building on that knowledge to increasingly refine their predictions. Researchers named this new architecture the looped prediction transformer (LPT).\n\nThe results were surprising. In experiments outlined in the new paper, LPTs used two to nearly five times less context memory than standard looped transformers. At the same time, measures such as perplexity (how well a model predicts the next token) and task performance improved substantially. Memory sharing improved quality, and the advantages grew with the number of recursions: Whereas looped transformer perplexity stopped improving after three iterations, LPT perplexity continued to decrease through at least five recursions.\n\nTo test whether the effect holds more broadly, the researchers applied the same idea to hybrid architectures. These combine a few standard transformer layers with cheaper linear-attention layers, whose memory doesn't grow with context length. Even in this already efficient setting, the hybrid LPT matched or outperformed a hybrid looped transformer at every number of recursions while using two to four times less context memory. At five recursions, it also outperformed a standard transformer of the same size while reducing context memory requirements by over 75%.",
+      "signal_score": 10.0,
+      "community_metrics": {
+        "query": "AI systems GPU serving quantization research release",
+        "rank": 5
+      }
+    },
+    {
+      "id": "d22797a0f4f2",
+      "source": "exa_news",
+      "title": "Introducing Gemini Titanium for frontier cyber defense",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "excerpt": "Dec 16, 2026\n\n...\n\nToday, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners.",
+      "signal_score": 9.0,
+      "community_metrics": {
+        "query": "latest technical AI model infrastructure release benchmark developer",
+        "rank": 6
+      }
+    },
+    {
+      "id": "84a9b36a3429",
+      "source": "exa_news",
+      "title": "GLM-5.3 Flash FP4 on GB300 NVL72 Dynamo SGLang: up to 1.26x faster per user | InferenceX",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-18-glm-53-flash-gb300-dynamo-sglang-megakernel",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "excerpt": "kernels on DEP8 decodes, GB300 NVL72 Dynamo SGLang serves AgentX GLM-5.3 Flash up to 1.26x faster per user at the same concurrency, while total throughput per GPU holds or improves. The curves compare GLM 5.3 Flash results from December 3, 2026 and",
+      "signal_score": 9.0,
+      "community_metrics": {
+        "query": "AI systems GPU serving quantization research release",
+        "rank": 6
+      }
+    },
+    {
+      "id": "15bd6b4e322b",
+      "source": "exa_news",
+      "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA | Databricks Blog",
+      "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+      "published_at": "2026-12-17T20:00:00.000Z",
+      "excerpt": "2. ... A\n\n...\n\nIn NVIDIA’s reference agent, context summarization reduced estimated input token usage by ~20% in attempts where it was used. Making similar Python tool improvements in Genie accounted for 3 percentage points of accuracy in ablation studies.",
+      "signal_score": 9.0,
+      "community_metrics": {
+        "query": "latest LLM agents RAG inference open source developer tool",
+        "rank": 6
+      }
+    },
+    {
+      "id": "b20d1e170375",
+      "source": "exa_news",
+      "title": "Google Cloud Agents CLI supports LangGraph and Claude agents | AI.info",
+      "url": "https://ai.info/news/google-cloud-agents-cli-langgraph-claude-support",
+      "published_at": "2026-12-16T09:44:09.000Z",
+      "excerpt": "Developers can now use Google Cloud's Agents CLI with experimental templates for LangGraph and the Claude Agent SDK, extending the tool beyond its built-in Agent Development Kit templates. In a Dec. 16 post, Google Cloud described how the templates let teams scaffold and evaluate agents while using shared deployment and other lifecycle commands.\n\nThe standalone extensions catalog has been part of Agents CLI for the Gemini platform since version 1.15.0. It packages framework templates and lifecycle hooks separately from the core command-line tool, allowing teams to pin extensions without maintaining a fork.\n\n...\n\nThe CLI also has built-in Agent Development Kit, or ADK, templates for Python and Go, as well as experimental templates for Java, Kotlin and TypeScript. In version 1.17.0, the bundled coding-agent skills installed through the tool's setup command were rewritten to be framework-neutral. Google says the rewritten skills are 54% shorter.\n\nThe approach uses the Agent2Agent protocol, known as A2A, an HTTP and JSON-RPC contract for communication between agents. Once an agent implements that protocol, the CLI can use shared commands to generate Terraform, grade and compare traces, run deployment checks and bind managed per-agent identity principals.\n\n...\n\n## Templates and their limits\n\nBoth new templates use a minimal Python base without an ADK dependency. They connect OpenTelemetry traces to Cloud Trace and include skills for coding agents.\n\nThe LangChain template supports LangChain agents, LangGraph graphs and Deep Agents, and deploys to Cloud Run and Google Kubernetes Engine. A Cloud SQL for PostgreSQL session option stores conversation checkpoints and cross-thread items so they persist through restarts and replica scale-out.\n\nThe Claude template serves Python agents built with the Claude Agent SDK, with models running through Claude on the Gemini platform via Model Garden. Each conversation runs in an isolated working directory; the service can deploy over A2A to Agent Runtime or Cloud Run.\n\nThe templates do not provide identical functions. The LangChain playground starts the local LangGraph development server, while the Claude template refuses that command because the SDK has no local user interface. Both templates refuse the evaluation dataset and optimization commands that require ADK.",
       "signal_score": 8.0,
       "community_metrics": {
         "query": "latest LLM agents RAG inference open source developer tool",
@@ -303,12 +329,12 @@
       }
     },
     {
-      "id": "b1b61636a496",
+      "id": "f499f0ef8c6a",
       "source": "exa_news",
-      "title": "Equal-Time Prefill for DEP Serving | Impala AI Blog",
-      "url": "https://www.getimpala.ai/blog/how-eight-gpus-share-a-prefill-step",
-      "published_at": "2026-12-16T13:02:19.000Z",
-      "excerpt": "We served GLM-5.2 on eight Blackwell B300s with vLLM, NVIDIA Dynamo and NIXL. By combining Equal-Time Prefill and prefill deferral with TensorRT-LLM MoE kernels, chunked KV offload and smaller MoE workspaces, we raised AgentX throughput from 143 to 555 generated tokens/s/GPU (3.87×).\n\nBoaz Touitou\n\nDecember 16, 2026\n\nIn colocated Data-Parallel + Expert-Parallel (DEP) serving, every GPU runs attention against its own local KV cache, then synchronizes with the rest of the group at each mixture-of-experts (MoE) all-to-all. Stock chunked prefill caps each rank by token count, which assumes that 8,192 new tokens take roughly the same time everywhere. Once cached prefixes diverge across ranks, that assumption breaks: a rank prefilling against a 250K cached prefix can stall seven peers that are just decoding a single token.\n\nWe replaced token-budgeted chunking with two scheduler changes. Equal-Time Prefill (EQT) sizes each rank’s chunk to fit a shared millisecond budget, and prefill deferral with chunk parking holds partial prefill waves so the group keeps running fast decode-only steps until enough prefill accumulates across ranks.\n\nWe benchmarked GLM-5.2-NVFP4 on eight B300s. Our baseline was stock vLLM 0.34.0 with DP8 + EP8. Replaying AgentX coding-agent sessions with AIPerf, we raised throughput from 143.27 to 554.76 generated tokens/s/GPU (3.87×) across five vLLM builds. Alongside the scheduler changes, we switched to TensorRT-LLM kernels for MoE, changed how we captured CUDA Graphs for decode, used symmetric-memory collectives and moved KV data to CPU memory in chunks. EQT’s scheduling rule transfers directly to GLM-5.3 and GLM-5.4.\n\nWithin that series, adding prefill deferral and chunk parking to the build that already used EQT raised generated throughput by 47.5%.\n\nGenerated tokens per second per GPU on AgentX\n\n Stock vLLM 0.34.0 143.27 EQT baseline 284.71 + Prefill deferral and chunk parking 419.81 + Chunked KV offload 548.47 + MoE workspace chunking and KV cache sizing 554.76 \n\nThe first two bars span more than a scheduler change. Stock vLLM used CUTLASS for MoE. By the EQT baseline, we had switched to TensorRT-LLM MoE kernels and changed decode graph capture and request routing. For the final bar, we processed BF16 and NVFP4 expert work in chunks of at most 8,192 tokens and reduced the memory reserved for workspace growth. Together those changes left room for 55,011 KV cache blocks, up from 42,325.",
+      "title": "vLLM's memory compression can break models; removing one average restores them",
+      "url": "https://scienceunderway.com/articles/vllm-s-memory-compression-can-break-models-removing-one-average-restores-them",
+      "published_at": "2026-12-17T13:05:09.000Z",
+      "excerpt": "## What the study shows\n\nLarge language models keep a running memory while they write. For every earlier word piece, they store two short lists of numbers, called keys and values. This store is the KV cache. It grows with document length and the number of users, and it is a main limit on serving cost.\n\nServing engines such as vLLM and llama.cpp can shrink this cache by storing it in fewer bits, a process called quantisation. The formats they ship handle each new entry on its own, as soon as it is written. The authors studied three of them: TurboQuant as built into vLLM, vLLM's int4, and llama.cpp's q4_0.\n\nThe authors report that all three can break a model outright. With every layer compressed, each format dropped Qwen2.5-7B from about 80% to 0% on GSM8K, a set of school maths word problems. Under TurboQuant with 3-bit keys, Qwen3-4B solved 1 of 60 AIME competition maths problems, against 41 at full precision.\n\nTheir diagnosis is that every key carries a large component shared by all entries, which they call the key offset. It holds more than half of each key's size in every standard model they measured. The compression sets its step size from the whole key, so most of its precision goes on a part that tells entries apart not at all.\n\nTheir fix, PRO-KV, takes one average key from the start of each request. It subtracts that average before compression and adds it back exactly afterwards. The cache layout does not change. The subtraction happens before the model applies its position encoding, called RoPE, which rotates each key according to where it sits in the text. Taking the average after that rotation left about twice the error and failed on the hardest cases.\n\nWith PRO-KV, Qwen2.5-7B returned to about 80% on GSM8K under all three formats. Qwen3-4B returned to 38 of 60 AIME problems. vLLM's own workaround, which keeps four layers uncompressed, reached 33 while using more memory. On a long-document test of finding several hidden keys, PRO-KV matched or beat that workaround on every model tested.\n\nThis is a preprint and has not been peer reviewed. Most results come from the authors' own copies of the three formats, which they checked against the real engines. A prototype inside vLLM was used for the AIME results.",
       "signal_score": 8.0,
       "community_metrics": {
         "query": "AI systems GPU serving quantization research release",
@@ -316,12 +342,12 @@
       }
     },
     {
-      "id": "fc5c31094c3f",
+      "id": "f5d9a847d279",
       "source": "exa_news",
-      "title": "vLLM reports multi-node Kimi K3.1 Pro results on AMD GPUs | AI.info",
-      "url": "https://ai.info/news/vllm-kimi-k31-pro-multi-node-amd-mi355x",
-      "published_at": "2026-12-16T00:33:37.000Z",
-      "excerpt": "A multi-node vLLM setup serving Kimi K3.1 Pro on AMD GPUs produced up to 63.1 million total tokens per dollar in an AgentX benchmark, according to a vLLM blog post. The Dec. 16 post, written by AMD and vLLM community member Yichao Zhu, describes a configuration that separates prompt processing from token generation across GPU nodes.\n\nThe figure uses SemiAnalysis InferenceX reference pricing of $1.50 per GPU-hour, and total throughput includes cached input tokens. The benchmark sweeps used calibrated synthetic acceptance curves; separate tests assessed accuracy with real model weights.\n\n## Cost and speed results\n\nAt its highest reported throughput point, the setup used two prefill nodes and three decode nodes, with 40 AMD Instinct MI355X GPUs in total. At client concurrency of 264, it reached 63.08 million total tokens per dollar and 55.2 tokens per second per user, the post reports. That result was 40.4% above the earlier Day-0 single-node peak of 44.92 million tokens per dollar.\n\nAcross the four interactivity points shared with the single-node results, the multi-node configurations improved per-GPU throughput and tokens per dollar by 21.9% to 48.4%, according to the post.<sup>1</sup> The single-node comparisons were linearly interpolated between adjacent interactivity points.\n\nA three-node configuration with 24 GPUs reached 38.01 million total tokens per dollar at 104.5 tokens per second per user and client concurrency of 64. At the lower-concurrency end, a two-node, 16-GPU setup reached 335.3 tokens per second per user at concurrency of eight, with 5.74 million total tokens per dollar.\n\nThe low-concurrency result came with a trade-off in time to first token: its p90 was 27.6 seconds, compared with 1.81 seconds for the single-node configuration at concurrency of one. The post measures per-user interactivity after the first token using the inverse of p90 inter-token latency.\n\n## Splitting the workload\n\nKimi K3.1 Pro is a hybrid mixture-of-experts model with 2.8 trillion parameters, about 104 billion active parameters and a 1 million-token context. The configurations separate prefill, which processes prompts, from decode, which generates output. Each node in the reported recipes has eight GPUs.\n\nThe configurations keep prefill sequence-sharded and use different decode arrangements depending on the workload. For lower inter-token latency, decode uses a replicated layout; for higher concurrency, the recipes use sequence-sharded decode. MoRI-IO transfers the relevant state between prefill and decode instances.\n\nThe higher-concurrency configurations also pool approximately 1.8 TB of host DRAM per node using MoRI-UMBP, rather than relying solely on GPU recomputation for evicted history. At concurrency 264, that pool supplied 62.2% of queried prefill tokens, according to the post.\n\n## Testing and limits\n\nA separate multi-turn evaluation with one prefill node and two decode nodes tested skipping transfers of cached prefixes already present on the decode node. It achieved a 71.2% decode-local hit rate and reduced p50 RDMA write volume by 41%, from 1,126 to 668 MiB across eight ranks, the post says.\n\nThe throughput sweeps used InferenceX’s calibrated synthetic acceptance curves and had no error-dropped requests. Separate accuracy runs using real weights and real block rejection sampling scored 97.88% to 98.33% strict match across the five recipes on 1,319 GSM8K prompts.\n\nThe post also describes an opt-in method for deferring decode memory-block reservation, which was disabled by default in the published recipes. In a stress test at concurrency 192, it reduced empty-block decode requests from a mean of 27 to 0.1 and cut the share of time decode KV capacity was at least 95% full from 53% to 7%.",
+      "title": "Tether releases QVAC Grid, a free C++ inference engine that claims to beat vLLM and SGLang on H100 and B300 | GPUJournal",
+      "url": "https://gpujournal.ai/story/tether-qvac-grid-inference-engine-dec-18",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "excerpt": "Tether AI Research released QVAC Grid on Dec 18, 2026 — an open-source inference engine for dedicated GPUs, free under Apache 2.0, written in pure C++ with no Python in the serving path. It is tuned for NVIDIA H100 and B300 servers, from one GPU to eight, and Tether’s own December benchmarks say it outruns vLLM and SGLang at every load it tested, on both chips, while using less GPU memory. The picture is Tether’s own announcement art, from tether.io.\n\n...\n\nWhat shipped, from Tether’s own announcement (tether.io, Dec 18, 2026) and the QVAC product pages (qvac.tether.io), all read first-hand today: QVAC Grid is the dedicated-GPU sibling of QVAC Fabric, Tether’s engine for phones, laptops and desktops, aimed at organisations running models on hardware they own or rent with full access — Tether names SMEs, schools, hospitals, law firms and family offices. The whole serving process runs as native C++, which Tether says removes the Python coordination overhead that can leave GPUs waiting as concurrent traffic scales. It serves an OpenAI-compatible API, supports text and image input, and launches with four models: DeepSeek-V4.1-Flash-1214, GLM-5.3, GLM-5.3-Flash and Qwen3.8-Flash-Next, each with per-GPU settings measured by Tether (DeepSeek-V4.1 Flash on 8× H100 or 4/8× B300; GLM-5.3 on 8× B300; GLM-5.3-Flash on 4/8× H100 or B300; Qwen3.8-Flash-Next on 2× H100). The code is available today on GitHub (tetherto/qvac-grid) under Apache 2.0. Support for more GPUs and models is stated as underway, and confidential computing — the feature that would keep prompts and answers out of a hosting operator’s reach — is NOT in this first release; Tether says compatibility work is in progress.\n\nThe numbers, all Tether’s own December 2026 benchmarks, maker-reported with no independent runs at publish time: on DeepSeek-V4.1-Flash-1214 with 16K-token prompts and 1,024-token answers, against vLLM 0.35.0 and SGLang, Grid wrote faster at every concurrency from one to 64 users on both test servers. At 64 simultaneous users on eight H100s it reached 7,568 output tokens per second — 24% ahead of vLLM and 39% ahead of SGLang; on eight B300s, 14,672 tokens per second — 7% ahead of vLLM and 68% ahead of SGLang. For a single user on eight B300s it wrote 509 tokens per second, 2.6 times SGLang’s rate in the same test. Memory is the second claim: on the eight-H100 server holding the same 39-million-token KV pool, Grid’s busiest GPU peaked at 66.4 GiB against vLLM’s 75.4 GiB and SGLang’s up to 78.2 GiB — headroom Tether says could hold a pool of roughly 90 million tokens, enough for 90 simultaneous users at a model’s full 1-million-token context. Treat the headline ‘fastest’ as a claim to test on your own workload, not a settled result: the comparison is one model, one prompt shape, and the maker’s own harness.",
       "signal_score": 7.0,
       "community_metrics": {
         "query": "latest technical AI model infrastructure release benchmark developer",
@@ -329,12 +355,12 @@
       }
     },
     {
-      "id": "5654cd3b3104",
+      "id": "893570d4ca09",
       "source": "exa_news",
-      "title": "kirk tech launches flatclaw secure ai coworkers in customers priv",
-      "url": "https://forpressrelease.com/forpressrelease/671607/21/kirk-tech-launches-flatclaw-secure-ai-coworkers-in-customers-private-clouds",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "excerpt": "FlatClaw is a fully open-source AI substrate where all inference, chat, agent fleets, scheduled automation, and document search are gated by role-based access and designed to be economical at scale. Every piece of the stack runs inside each customer’s own cloud project, with no data crossing the customer perimeter, ensuring complete privacy and compliance with the regulatory requirements of the company’s industry. Unlike generic SaaS AI tools which live in another company’s cloud, FlatClaw deploys as a single-tenant appliance on H100 GPUs within a VPC. Customers sign their own infrastructure contracts, while Kirk Tech delivers integration, custom connectors, and ongoing operations. Data locality is mechanically verifiable through packet capture rather than trusted as a marketing claim. Every layer of the stack — including Gemma 4 31B (Google open-weight), SGLang inference, the OpenClaw agent runtime, RAGFlow retrieval, and the FlatClaw RBAC Control Center — is released under Apache 2.0 or equivalent permissive licenses and deployed as code. A 256K-token context window, role-based access enforced within the data layer, and a flat per-tenant operating cost allow customers to run workloads, schedule multi-page",
+      "title": "Google's Genkit for Go introduces AI app development to the Go language - ub.edu.pl",
+      "url": "https://ub.edu.pl/googles-genkit-for-go-introduces-ai-app-development-to-the-go-language.html",
+      "published_at": "2026-12-18T21:47:42.000Z",
+      "excerpt": "December 18, 2026\n\n# Google Unveils Genkit for Go: An Open-Source Framework for AI-Powered Applications\n\nAre you a developer looking to build AI-powered applications and cloud services using Go? Google has just unveiled Genkit for Go, an open-source framework that combines the performance and concurrency advantages of Go with Genkit’s libraries and tools. This collaboration between Google’s Firebase and Go language teams aims to simplify the development of generative AI applications.\n\nWith Genkit for Go, developers can create intelligent assistants, customer support agents using retrieval-augmented generation (RAG), and data transformation tools that convert unstructured data into structured formats for deeper analysis. The framework offers a unified generation API, AI workflows, native vector database support, and Dotprompt for prompt engineering.\n\nIf you’re interested in getting started with Genkit for Go, check out the guide on Firebase’s website. This lightweight and provider-agnostic framework also provides plugins to integrate with specific models, vector databases, and cloud services. The Genkit CLI and browser-based developer UI make it easy to streamline generative AI development.",
       "signal_score": 7.0,
       "community_metrics": {
         "query": "latest LLM agents RAG inference open source developer tool",
@@ -342,12 +368,12 @@
       }
     },
     {
-      "id": "d2078e2c3172",
+      "id": "39432862a36e",
       "source": "exa_news",
-      "title": "CoKV Boosts Coding-Agent Serving Throughput by 37% — Data Mining Wire",
-      "url": "https://dataminingwire.com/articles/cokv-lifts-coding-agent-serving-throughput-37-on-eight-b200-gpus",
-      "published_at": "2026-12-16T16:05:47.000Z",
-      "excerpt": "## What does CoKV change?\n\nCoKV, short for cooperative KVCache, lets all data-parallel ranks of one serving instance manage the KVCache jointly. The design splits the job in two.\n\n- Every rank maintains a consistent prefix directory, so any rank can find any shared prefix.\n- Each KV page gets a single owner rank, which stores it across memory tiers and loads it into the GPU scale-up domain, such as NVLink, for fast redistribution.\n\nThe payoff is mechanical rather than clever. Pooling the PCIe bandwidth of all GPUs replaces the single-link bottleneck. Each shared prefix is stored once instead of being duplicated per rank. And because any rank can reach any page, the scheduler can balance requests without cache-affinity constraints.\n\n...\n\n## The measurement setup\n\nThe results come from eight NVIDIA B200 GPUs serving GLM-5.3 with traces captured from real coding-agent workloads. The baselines were SGLang HiCache in one arm and an emulated LMCache in the other. The work appears as arXiv paper 2612.23532v1.",
+      "title": "UC Berkeley Develops FreeToken, An Open-Source MoE System Capable Of Fitting A 753B Frontier Model Onto A Single Workstation GPU; “No Quantization Tricks” Made",
+      "url": "https://wccftech.com/uc-berkeley-freetoken-753b-single-gpu",
+      "published_at": "2026-12-18T11:27:04.000Z",
+      "excerpt": "Researchers hailing from UC Berkeley have introduced an AI serving system that promises to not just ... That system is called FreeToken, and it utilizes an open-source Mixture-of-Experts (MoE) designed to fit a massive 753B-parameter frontier model onto a single workstation GPU without relying on any destructive techniques.\n\n...\n\nIn a paper titled “FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution,” the project re-imagines local AI inference by treating a user’s GPU, CPU, system RAM, and PCIe bus as a single coordinated platform rather than a constrained GPU with slow overflow. The researchers state in their paper, “Frontier open-weight models are increasingly available, but serving them still largely assumes datacenter infrastructure. We present FreeToken, an edge-native MoE serving system that treats a personal machine not as a small GPU, but as a unified, elastic inference platform.”\n\nRather than relying on static layer offloading that stalls over the PCIe bus when an AI model exceeds the VRAM threshold, the authors explain, “Rather than committing to a fixed offloading strategy, FreeToken continuously maps computation and model state onto the resources actually available.” The benefit here is that bit-exact expert execution preserves accuracy while delivering interactive token generation across consumer and workstation hardware.\n\n...\n\nFreeToken is claimed to outperform llama.cpp’s 7.3 tokens per second, making it more than double the token-generation speed. The same bandwidth-adaptive scheduling scales down to gaming desktops and laptops. On an RTX 5090 gaming PC, FreeToken runs the 284B DeepSeek-V4-Flash model at 22 to 25 tokens per second and Qwen3.6-35B-A3B at 77 to 83 tokens per second. On a 4060 laptop GPU with 8GB RAM, a 35B MoE model can operate at 39.3 tokens per second, beating production Codex’s 33 tokens per second median decode speed.",
       "signal_score": 7.0,
       "community_metrics": {
         "query": "AI systems GPU serving quantization research release",
@@ -357,151 +383,82 @@
   ],
   "candidates": [
     {
-      "id": "candidate-2026-12-18-1",
-      "topic": "KV Cache Quantization Fix",
-      "angle": "Explain how PRO-KV fixes KV cache quantization accuracy without retraining by addressing hidden variance bugs.",
-      "audience_pain": "Quantizing KV caches to save memory causes silent accuracy drift in long-context models.",
-      "why_now": "Recent ArXiv ML findings show PRO-KV restores model accuracy across six model families up to 256K tokens without training or calibration.",
-      "hook_seed": "KV cache quantization bug silently drifts accuracy.",
+      "id": "candidate-2026-12-19-5",
+      "topic": "Disaggregated Inference KV Compression",
+      "angle": "Explain how homomorphic compression of key-value caches minimizes overhead between prefill and decode disaggregated nodes.",
+      "audience_pain": "Transmitting massive KV data between compute-focused prefill and memory-rich decode GPUs creates severe bandwidth bottlenecks.",
+      "why_now": "Recent Machine Brief and arXiv publications (HACK) analyze homomorphic acceleration for disaggregated LLM inference.",
+      "hook_seed": "KV cache transfer overhead is quietly choking your disaggregated inference",
       "format": "mechanism_explainer",
       "objective": "share",
       "image_template": "handwritten_poster",
       "source_ids": [
-        "b7ae054345bd",
-        "f499f0ef8c6a"
+        "d24f0a8a72ac"
       ],
       "scores": {
-        "trend_strength": 9.0,
-        "audience_relevance": 8.5,
-        "practical_value": 9.0,
-        "originality": 8.5,
-        "conversation_potential": 8.0,
-        "evidence_strength": 9.0
+        "trend_strength": 9,
+        "audience_relevance": 8,
+        "practical_value": 9,
+        "originality": 9,
+        "conversation_potential": 8,
+        "evidence_strength": 9
       },
       "score": 8.67
     },
     {
-      "id": "candidate-2026-12-18-5",
-      "topic": "Lossless Weight Compression",
+      "id": "candidate-2026-12-19-10",
+      "topic": "Verified Parser Reliability",
+      "angle": "Discuss the importance of formal verification in developer-facing LLM tool languages and parsers.",
+      "audience_pain": "Undetected parsing bugs in domain-specific languages designed for agentic tool use can cause silent failures in production.",
+      "why_now": "Community security audits recently analyzed parsers in Anthropic's Rattle language ecosystem, identifying verification edge cases.",
+      "hook_seed": "Even verified parsers can hide critical bugs in agent tool",
+      "format": "hot_take",
+      "objective": "reply",
+      "image_template": "handwritten_poster",
+      "source_ids": [
+        "hn-50953345",
+        "hn-50958822"
+      ],
+      "scores": {
+        "trend_strength": 9,
+        "audience_relevance": 8,
+        "practical_value": 8,
+        "originality": 9,
+        "conversation_potential": 9,
+        "evidence_strength": 9
+      },
+      "score": 8.67
+    },
+    {
+      "id": "candidate-2026-12-19-1",
+      "topic": "Lossless Model Weight Compression",
       "angle": "Explore how ECF8 achieves lossless model weight compression with identical outputs, validated at ICLR 2026.",
-      "audience_pain": "Standard model quantization introduces output drift that breaks deterministic test suites.",
-      "why_now": "Lambda research and university collaborators published accepted ICLR 2026 findings showing exponents can be compressed without precision loss.",
-      "hook_seed": "Shrink model weights without changing a single output.",
-      "format": "practical_tips",
+      "audience_pain": "Wasted bits in model exponents force unnecessary memory overhead or risky quantization.",
+      "why_now": "Lambda, Rice, and Stevens researchers published ICLR 2026 findings on ECF8 weight compression.",
+      "hook_seed": "Lossless weight compression without output drift is finally here.",
+      "format": "mechanism_explainer",
       "objective": "click",
       "image_template": "handwritten_poster",
       "source_ids": [
         "5155c9e58b5b"
       ],
       "scores": {
-        "trend_strength": 8.5,
-        "audience_relevance": 8.5,
-        "practical_value": 9.0,
-        "originality": 8.5,
-        "conversation_potential": 8.0,
-        "evidence_strength": 9.0
-      },
-      "score": 8.58
-    },
-    {
-      "id": "candidate-2026-12-18-3",
-      "topic": "Agent Decision Models",
-      "angle": "Discuss the architectural role of small, fast decision models handling security checks before calling large agents.",
-      "audience_pain": "Routing routine calls and security checks to massive frontier models creates latency and unnecessary cost.",
-      "why_now": "NVIDIA Nemotron 3.5 Decision release brings a specialized 8B model optimized for fast, accurate choices on agent execution paths.",
-      "hook_seed": "Stop using frontier models for simple security checks.",
-      "format": "hot_take",
-      "objective": "reply",
-      "image_template": "handwritten_poster",
-      "source_ids": [
-        "caab61b182b7"
-      ],
-      "scores": {
-        "trend_strength": 8.5,
-        "audience_relevance": 8.5,
-        "practical_value": 8.5,
-        "originality": 8.0,
-        "conversation_potential": 8.5,
-        "evidence_strength": 9.0
+        "trend_strength": 9,
+        "audience_relevance": 8,
+        "practical_value": 9,
+        "originality": 8,
+        "conversation_potential": 8,
+        "evidence_strength": 9
       },
       "score": 8.5
     },
     {
-      "id": "candidate-2026-12-18-6",
-      "topic": "Production Agentic RAG Stack",
-      "angle": "Break down the containerized service graph required for robust production agentic RAG using OpenSearch, Airflow, and Redis.",
-      "audience_pain": "Naive prototype RAG stacks fail under production concurrent load and event-driven data updates.",
-      "why_now": "Detailed architecture logs from production deployments outline complete multi-container orchestration patterns for hybrid search.",
-      "hook_seed": "Why your prototype RAG stack fails in production.",
-      "format": "practical_tips",
-      "objective": "share",
-      "image_template": "handwritten_poster",
-      "source_ids": [
-        "169fd8357d32"
-      ],
-      "scores": {
-        "trend_strength": 8.0,
-        "audience_relevance": 9.0,
-        "practical_value": 9.0,
-        "originality": 8.0,
-        "conversation_potential": 8.5,
-        "evidence_strength": 8.5
-      },
-      "score": 8.5
-    },
-    {
-      "id": "candidate-2026-12-18-8",
-      "topic": "Equal-Time Prefill in DEP Serving",
-      "angle": "Explain how combining equal-time prefill and chunked KV offload resolves rank stalls in colocated Data-Parallel + Expert-Parallel setups.",
-      "audience_pain": "Varying prefix lengths across ranks cause severe stalls during mixture-of-experts all-to-all synchronization.",
-      "why_now": "Impala AI benchmarks show that equalizing prefill token workloads across Blackwell B300 nodes nearly quadruples generated tokens/sec/GPU.",
-      "hook_seed": "Fix rank stalls in distributed model prefill.",
-      "format": "mechanism_explainer",
-      "objective": "click",
-      "image_template": "handwritten_poster",
-      "source_ids": [
-        "b1b61636a496"
-      ],
-      "scores": {
-        "trend_strength": 8.5,
-        "audience_relevance": 8.0,
-        "practical_value": 9.0,
-        "originality": 8.5,
-        "conversation_potential": 8.0,
-        "evidence_strength": 9.0
-      },
-      "score": 8.5
-    },
-    {
-      "id": "candidate-2026-12-18-2",
-      "topic": "MoE Expert Scale Compression",
-      "angle": "Break down how range coding compresses NVFP4 expert scales to reclaim memory for long-context KV caches.",
-      "audience_pain": "Expert scale allocations consume gigabytes of valuable GPU memory on inference nodes.",
-      "why_now": "New hardware architecture research demonstrates 4-bit range coding reducing routed-expert scales from 7.03 GiB to 3.87 GiB.",
-      "hook_seed": "Wasted gigabytes in your MoE expert scales.",
-      "format": "mechanism_explainer",
-      "objective": "reply",
-      "image_template": "handwritten_poster",
-      "source_ids": [
-        "07d3965e0f7b"
-      ],
-      "scores": {
-        "trend_strength": 8.5,
-        "audience_relevance": 8.0,
-        "practical_value": 9.0,
-        "originality": 8.5,
-        "conversation_potential": 8.0,
-        "evidence_strength": 8.5
-      },
-      "score": 8.42
-    },
-    {
-      "id": "candidate-2026-12-18-4",
-      "topic": "MXFP4 MoE Serving Optimization",
+      "id": "candidate-2026-12-19-2",
+      "topic": "MXFP4 MoE Weight Compression",
       "angle": "Explain how compressing MoE expert weights to MXFP4 frees memory for KV caches without sacrificing H200 throughput.",
-      "audience_pain": "Running massive MoE models hits hard memory limits on hardware lacking native FP4 matrix multiplication support.",
-      "why_now": "LMSYS and Ant International AI Infra published benchmarked serving configurations showing a 40% memory reduction on H200.",
-      "hook_seed": "Free 40% GPU memory on H200 without drops.",
+      "audience_pain": "H200 memory limits restrict long-context inference and multi-user concurrency during MoE deployments.",
+      "why_now": "Ant International AI Infra published benchmark results on GLM-5.3-Flash-MXFP4 serving optimizations on H200.",
+      "hook_seed": "Reclaim 40% memory on H200 without killing inference throughput.",
       "format": "mechanism_explainer",
       "objective": "share",
       "image_template": "handwritten_poster",
@@ -509,22 +466,22 @@
         "cc8ed12f1ebf"
       ],
       "scores": {
-        "trend_strength": 8.5,
-        "audience_relevance": 8.0,
-        "practical_value": 8.5,
-        "originality": 8.5,
-        "conversation_potential": 8.0,
-        "evidence_strength": 9.0
+        "trend_strength": 9,
+        "audience_relevance": 8,
+        "practical_value": 9,
+        "originality": 8,
+        "conversation_potential": 8,
+        "evidence_strength": 9
       },
-      "score": 8.42
+      "score": 8.5
     },
     {
-      "id": "candidate-2026-12-18-10",
+      "id": "candidate-2026-12-19-3",
       "topic": "PostgreSQL Vector Latency Reduction",
       "angle": "Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds.",
-      "audience_pain": "Batch-processed vector pipelines introduce massive knowledge latency during critical operational incidents.",
-      "why_now": "Google Cloud architectural guides highlight event-driven reference designs using PostgreSQL and pgvector for near-instant updates.",
-      "hook_seed": "Cut vector knowledge latency down to seconds.",
+      "audience_pain": "RAG architectures suffer from stale knowledge bases due to slow nightly batch chunking cycles.",
+      "why_now": "Google Cloud and developers recently published guides on eliminating enterprise RAG knowledge latency using Cloud SQL.",
+      "hook_seed": "Cut your RAG knowledge update latency from 24 hours to",
       "format": "practical_tips",
       "objective": "share",
       "image_template": "handwritten_poster",
@@ -532,60 +489,129 @@
         "d432106ff99f"
       ],
       "scores": {
-        "trend_strength": 8.0,
-        "audience_relevance": 8.5,
-        "practical_value": 9.0,
-        "originality": 8.0,
-        "conversation_potential": 8.0,
-        "evidence_strength": 9.0
+        "trend_strength": 8,
+        "audience_relevance": 9,
+        "practical_value": 9,
+        "originality": 8,
+        "conversation_potential": 8,
+        "evidence_strength": 9
       },
-      "score": 8.42
+      "score": 8.5
     },
     {
-      "id": "candidate-2026-12-18-7",
-      "topic": "Zero-Dependency RAG Frameworks",
-      "angle": "Examine the benefits of separating orchestration from implementation by rebuilding Python RAG libraries with zero dependencies.",
-      "audience_pain": "Monolithic RAG frameworks bring heavy transitive dependencies that make testing and maintenance painful.",
-      "why_now": "Open-source maintainers are actively rewriting mature Python RAG projects to decouple core logic from heavy third-party packages.",
-      "hook_seed": "Ditch heavy dependencies in your Python RAG core.",
+      "id": "candidate-2026-12-19-4",
+      "topic": "Agentic Switch Adapters",
+      "angle": "Discuss the architectural role of small, fast decision models handling security checks before calling large agents.",
+      "audience_pain": "Calling massive frontier models for basic routing, hallucination checks, and safety filtering creates unnecessary latency and cost.",
+      "why_now": "IBM Granite Switch 4.1.2 release highlights modular decision and guardian adapters working alongside closed frontier models.",
+      "hook_seed": "Stop wasting frontier tokens on basic routing and safety checks.",
       "format": "hot_take",
+      "objective": "reply",
+      "image_template": "handwritten_poster",
+      "source_ids": [
+        "f55bb0acdb93"
+      ],
+      "scores": {
+        "trend_strength": 8,
+        "audience_relevance": 9,
+        "practical_value": 8,
+        "originality": 8,
+        "conversation_potential": 9,
+        "evidence_strength": 9
+      },
+      "score": 8.5
+    },
+    {
+      "id": "candidate-2026-12-19-6",
+      "topic": "Looped Prediction Transformers",
+      "angle": "Examine how sharing memory across transformer loops reduces context memory consumption by 2x to 5x.",
+      "audience_pain": "Long-context agent workloads and recursive prompts blow out GPU memory through redundant KV generation.",
+      "why_now": "IBM Research recently published findings on Looped Prediction Transformers (LPT) reducing context memory footprints.",
+      "hook_seed": "Sharing memory across transformer loops cuts context RAM usage up",
+      "format": "mechanism_explainer",
+      "objective": "share",
+      "image_template": "handwritten_poster",
+      "source_ids": [
+        "cc6decb9ced6"
+      ],
+      "scores": {
+        "trend_strength": 8,
+        "audience_relevance": 8,
+        "practical_value": 9,
+        "originality": 9,
+        "conversation_potential": 8,
+        "evidence_strength": 9
+      },
+      "score": 8.5
+    },
+    {
+      "id": "candidate-2026-12-19-9",
+      "topic": "Zero-Dependency RAG Frameworks",
+      "angle": "Examine the architectural benefits of decoupling orchestration from implementation in open-source RAG libraries.",
+      "audience_pain": "Bloated dependencies in retrieval frameworks make testing, extending, and integrating custom applications fragile.",
+      "why_now": "Open-source maintainers recently shipped major rewrites focusing on zero-dependency Python RAG cores.",
+      "hook_seed": "Why I stripped all dependencies out of my open-source RAG",
+      "format": "practical_tips",
       "objective": "reply",
       "image_template": "handwritten_poster",
       "source_ids": [
         "1cde50202193"
       ],
       "scores": {
-        "trend_strength": 7.5,
-        "audience_relevance": 8.5,
-        "practical_value": 8.5,
-        "originality": 8.0,
-        "conversation_potential": 8.0,
-        "evidence_strength": 8.5
+        "trend_strength": 7,
+        "audience_relevance": 9,
+        "practical_value": 9,
+        "originality": 8,
+        "conversation_potential": 8,
+        "evidence_strength": 9
+      },
+      "score": 8.33
+    },
+    {
+      "id": "candidate-2026-12-19-7",
+      "topic": "Next-Token Prediction Optimization",
+      "angle": "Break down how single-core CPU optimizations achieve sub-millisecond next-token inference.",
+      "audience_pain": "Edge and low-resource environments struggle with high latency when running small language models locally.",
+      "why_now": "Recent arXiv preprints demonstrated next-token prediction in 0.76ms on a single CPU core.",
+      "hook_seed": "Next-token prediction in under one millisecond on a single CPU",
+      "format": "mechanism_explainer",
+      "objective": "click",
+      "image_template": "handwritten_poster",
+      "source_ids": [
+        "hn-50958326"
+      ],
+      "scores": {
+        "trend_strength": 8,
+        "audience_relevance": 8,
+        "practical_value": 9,
+        "originality": 8,
+        "conversation_potential": 7,
+        "evidence_strength": 9
       },
       "score": 8.17
     },
     {
-      "id": "candidate-2026-12-18-9",
-      "topic": "GPU-Accelerated Agent Memory",
-      "angle": "Discuss the impact of adding native Linux CUDA paths for embedding and reranking directly into Rust agent memory stores.",
-      "audience_pain": "Agent memory retrieval loops suffer from CPU bottlenecks when performing vector search and reranking on transcripts.",
-      "why_now": "Hugging Face's Funes agent memory framework recently merged direct NVIDIA GPU inference paths into its main branch.",
-      "hook_seed": "Accelerate agent memory search with direct GPU paths.",
-      "format": "practical_tips",
-      "objective": "reply",
+      "id": "candidate-2026-12-19-8",
+      "topic": "Model Co-Design on Cloud TPUs",
+      "angle": "Explore how open-weight model architectures are co-designed directly with cloud infrastructure stacks like JAX and MaxText.",
+      "audience_pain": "Training models without hardware co-design leads to inefficient cluster utilization and scaling bottlenecks.",
+      "why_now": "Google Cloud and Ai2 published details on co-designing the next Olmo model on Cloud TPUs using custom Pallas kernels.",
+      "hook_seed": "Hardware-software co-design is now the secret to training multi-billion parameter",
+      "format": "hot_take",
+      "objective": "share",
       "image_template": "handwritten_poster",
       "source_ids": [
-        "4f0738edaa36"
+        "f0448d18d3fd"
       ],
       "scores": {
-        "trend_strength": 8.0,
-        "audience_relevance": 8.0,
-        "practical_value": 8.5,
-        "originality": 8.0,
-        "conversation_potential": 7.5,
-        "evidence_strength": 8.5
+        "trend_strength": 8,
+        "audience_relevance": 7,
+        "practical_value": 8,
+        "originality": 8,
+        "conversation_potential": 8,
+        "evidence_strength": 9
       },
-      "score": 8.08
+      "score": 8.0
     }
   ]
 }
