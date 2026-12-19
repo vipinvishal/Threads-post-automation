@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-19 IST
+Last refreshed: 2026-12-20 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
+- Edge-Native MoE Serving | angle: Break down how memory-bandwidth adaptive execution allows running massive MoE models on local workstation GPUs without quantization tricks. | objective: share | score: 8.83 | sources: 39432862a36e
 - Disaggregated Inference KV Compression | angle: Explain how homomorphic compression of key-value caches minimizes overhead between prefill and decode disaggregated nodes. | objective: share | score: 8.67 | sources: d24f0a8a72ac
-- Verified Parser Reliability | angle: Discuss the importance of formal verification in developer-facing LLM tool languages and parsers. | objective: reply | score: 8.67 | sources: hn-50953345, hn-50958822
-- Lossless Model Weight Compression | angle: Explore how ECF8 achieves lossless model weight compression with identical outputs, validated at ICLR 2026. | objective: click | score: 8.5 | sources: 5155c9e58b5b
-- MXFP4 MoE Weight Compression | angle: Explain how compressing MoE expert weights to MXFP4 frees memory for KV caches without sacrificing H200 throughput. | objective: share | score: 8.5 | sources: cc8ed12f1ebf
-- PostgreSQL Vector Latency Reduction | angle: Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds. | objective: share | score: 8.5 | sources: d432106ff99f
-- Agentic Switch Adapters | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.5 | sources: f55bb0acdb93
-- Looped Prediction Transformers | angle: Examine how sharing memory across transformer loops reduces context memory consumption by 2x to 5x. | objective: share | score: 8.5 | sources: cc6decb9ced6
-- Zero-Dependency RAG Frameworks | angle: Examine the architectural benefits of decoupling orchestration from implementation in open-source RAG libraries. | objective: reply | score: 8.33 | sources: 1cde50202193
+- Lossless Model Weight Compression | angle: Explore how ECF8 achieves lossless model weight compression with identical outputs, validated at ICLR 2026. | objective: click | score: 8.67 | sources: 5155c9e58b5b
+- Coding Agent Token Reduction | angle: Explore how utilizing code graphs over raw text ingestion cuts token consumption and infrastructure costs for AI coding assistants. | objective: share | score: 8.5 | sources: hn-50967147
+- PostgreSQL Vector Latency Reduction | angle: Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds. | objective: share | score: 8.33 | sources: d432106ff99f
+- Agentic Switch Adapters | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.33 | sources: f55bb0acdb93
+- Document Context Preservation in RAG | angle: Analyze how indexing structured document elements with specialized embeddings improves document reasoning over standard chunking. | objective: click | score: 8.33 | sources: 15bd6b4e322b
+- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work and self-compacting context windows. | objective: reply | score: 8.33 | sources: c3e4833e9636
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
