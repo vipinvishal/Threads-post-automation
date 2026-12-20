@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Edge-Native MoE Serving | angle: Break down how memory-bandwidth adaptive execution allows running massive MoE models on local workstation GPUs without quantization tricks. | objective: share | score: 8.83 | sources: 39432862a36e
-- Disaggregated Inference KV Compression | angle: Explain how homomorphic compression of key-value caches minimizes overhead between prefill and decode disaggregated nodes. | objective: share | score: 8.67 | sources: d24f0a8a72ac
+- Edge-Native MoE Serving | angle: Break down how bandwidth-adaptive execution allows running massive MoE models on local workstation GPUs without quantization tricks. | objective: share | score: 8.83 | sources: 39432862a36e
+- Disaggregated Inference KV Compression | angle: Explain how homomorphic compression of key-value caches minimizes data transfer overhead between prefill and decode disaggregated nodes. | objective: share | score: 8.67 | sources: d24f0a8a72ac
 - Lossless Model Weight Compression | angle: Explore how ECF8 achieves lossless model weight compression with identical outputs, validated at ICLR 2026. | objective: click | score: 8.67 | sources: 5155c9e58b5b
-- Coding Agent Token Reduction | angle: Explore how utilizing code graphs over raw text ingestion cuts token consumption and infrastructure costs for AI coding assistants. | objective: share | score: 8.5 | sources: hn-50967147
-- PostgreSQL Vector Latency Reduction | angle: Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds. | objective: share | score: 8.33 | sources: d432106ff99f
-- Agentic Switch Adapters | angle: Discuss the architectural role of small, fast decision models handling security checks before calling large agents. | objective: reply | score: 8.33 | sources: f55bb0acdb93
-- Document Context Preservation in RAG | angle: Analyze how indexing structured document elements with specialized embeddings improves document reasoning over standard chunking. | objective: click | score: 8.33 | sources: 15bd6b4e322b
-- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work and self-compacting context windows. | objective: reply | score: 8.33 | sources: c3e4833e9636
+- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work and self-compacting context windows. | objective: reply | score: 8.67 | sources: c3e4833e9636
+- PostgreSQL Vector Latency Reduction | angle: Break down how event-driven Markdown ingestion and transactional vector indexing drop knowledge update latency from hours to seconds. | objective: share | score: 8.5 | sources: d432106ff99f
+- Token Graph Inference Acceleration | angle: Analyze how finding communities in token graphs speeds up long-context LLM inference without losing attention accuracy. | objective: share | score: 8.5 | sources: ee2cfd9252e4
+- Vector Search Replication vs Sharding | angle: Examine production scaling anomalies where adding replicas halves p99 latency while partitioning shards fails to do so. | objective: reply | score: 8.5 | sources: hn-50955262
+- Open-Source Agent Context Layers | angle: Discuss how open governance platforms using semantic layers and OntoRank allow any agent to connect to organizational memory via MCP. | objective: click | score: 8.33 | sources: 847431ebb449
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
