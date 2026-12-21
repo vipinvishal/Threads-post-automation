@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-21 IST
+Last refreshed: 2026-12-22 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Edge-Native MoE Serving | angle: Break down how bandwidth-adaptive execution allows running massive MoE models on local workstation GPUs without quantization tricks. | objective: share | score: 8.83 | sources: 39432862a36e, 671049645021
-- Dynamic Low-Bit MoE Quantization | angle: Explore how DynaQ-MoE assigns dynamic low-bit quantization per expert based on runtime sensitivity. | objective: share | score: 8.67 | sources: c11041bd5255
-- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work and self-compacting context windows. | objective: reply | score: 8.67 | sources: ffaa11bd3a96
-- Small Active Parameter MoE Models | angle: Explore how 3B-active Mixture-of-Experts models deliver high-performance agentic coding on minimal hardware. | objective: reply | score: 8.67 | sources: 6e8a9be941ad
-- Routing Adapters for Agent Tool Calling | angle: Explain how retrained decision adapters allow smaller open models to reliably route tasks and invoke tool APIs. | objective: click | score: 8.5 | sources: 97295ab39bca
-- Agentic Memory Frameworks | angle: Break down how dedicated working and code memory layers reduce token consumption in agentic workflows. | objective: share | score: 8.5 | sources: aefc99766028
-- Token Graph Inference Acceleration | angle: Analyze how finding communities in token graphs speeds up long-context LLM inference without losing attention accuracy. | objective: share | score: 8.33 | sources: ee2cfd9252e4
-- Pure C++ Inference Engines | angle: Compare pure C++ inference engines like QVAC Grid against vLLM and SGLang for on-premise hardware deployments. | objective: reply | score: 8.33 | sources: 047d68ce33f6
+- Dynamic Low-Bit MoE Quantization | angle: Explore how DynaQ-MoE assigns dynamic low-bit quantization per expert based on runtime sensitivity for high-throughput inference. | objective: share | score: 8.67 | sources: c11041bd5255
+- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work by writing Python dynamically. | objective: reply | score: 8.67 | sources: ffaa11bd3a96
+- Agentic Tool Gateway and Security | angle: Break down how managed tool gateways separate model proposals from OS-level execution to prevent credential compromise. | objective: share | score: 8.67 | sources: 71271250ed0a, c4848e38d376
+- Sub-3-Bit Storage with 8-Bit Compute | angle: Analyze how llama.cpp achieves on-load re-quantization from q2_k to q8_0 for CUDA Tensor Core execution. | objective: share | score: 8.67 | sources: 83523380b624
+- KV Cache Quantization and Token Norm Imbalance | angle: Explain how OScaR channelized rotation solves token norm imbalance in extreme INT2 KV cache compression. | objective: share | score: 8.67 | sources: 9670a72aaa24
+- Evaluating Coding Agents on Cloud Workloads | angle: Discuss how benchmark suites measure coding agent performance on real cloud operations like GPU model serving. | objective: reply | score: 8.5 | sources: e8ae58fa3f27
+- Semantic Router for Agent Workflows | angle: Show how ready-to-run semantic routing layers direct every agent turn to the optimal model and hardware. | objective: click | score: 8.33 | sources: d1097d2a934d
+- Production Pipeline-Parallel Prefill | angle: Review how separating prefill and decode stages on GPU nodes more than doubles input token throughput. | objective: click | score: 8.33 | sources: c2d656b3226e, d307b5edcb5a
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
