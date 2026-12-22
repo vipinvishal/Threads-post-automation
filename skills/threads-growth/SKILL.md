@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-22 IST
+Last refreshed: 2026-12-23 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work by writing Python dynamically. | objective: reply | score: 8.83 | sources: ffaa11bd3a96
-- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity. | objective: share | score: 8.67 | sources: a1185e55d54b
-- NVFP4 Checkpoints for LLM Serving | angle: Analyze how 4-bit floating point formats shrink model checkpoints to fit more requests into constrained GPU memory. | objective: share | score: 8.67 | sources: 495da4240ea7
-- Evaluating Coding Agents on Cloud Workloads | angle: Discuss how benchmark suites measure coding agent performance on real cloud operations like GPU model serving. | objective: reply | score: 8.5 | sources: e8ae58fa3f27
-- Semantic Router for Agent Workflows | angle: Show how ready-to-run semantic routing layers direct every agent turn to the optimal model and hardware. | objective: click | score: 8.5 | sources: d1097d2a934d
-- Production Pipeline-Parallel Prefill | angle: Review how optimizing prefill stages on GPU nodes dramatically accelerates input token throughput for coding agents. | objective: click | score: 8.33 | sources: c2d656b3226e
-- Agent Log Sharing for Open-Source LLMs | angle: Discuss the value of uploading raw agent execution logs to accelerate public research and fine-tuning data pipelines. | objective: share | score: 8.33 | sources: hn-50996047
-- RAG Integration with Enterprise Databases | angle: Break down how direct database extensions allow executing LLM completions inside SQL-like search queries. | objective: click | score: 8.17 | sources: f69d68f72177, 4be220c1861b
+- Recursive Language Model Architectures | angle: Explain how native looped language models share a single layer block iteratively to improve reasoning compute without inflating parameter footprint. | objective: reply | score: 8.83 | sources: 43b3c9af8971
+- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context coding sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd, 7de1ec2ca994
+- Semantic Router for Multi-Agent Workflows | angle: Demonstrate how a semantic router inspects each agent turn and directs requests to the correct model and hardware stack with ready-to-run recipes. | objective: click | score: 8.67 | sources: d1097d2a934d
+- Rust Agent Harnesses with Low Cold Starts | angle: Compare the cold start latency and memory overhead of building agent harnesses in Rust versus Python and TypeScript for serverless deployments. | objective: click | score: 8.67 | sources: ab17e02d7e11
+- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity instead of a static global floor. | objective: share | score: 8.5 | sources: a1185e55d54b
+- Universal Model Compilers for Multi-Chip Inference | angle: Review how universal model compilers map any Hugging Face model onto diverse hardware accelerators like HBM GPUs, SRAM chips, and spatial mesh processors from day zero. | objective: click | score: 8.5 | sources: 37e5b3228187
+- Rack-Scale Memory Pooling for Inference | angle: Analyze how pooling GPU memory across rack-scale domains lets replicas fetch missing model layers and cached states to scale long-context throughput. | objective: share | score: 8.5 | sources: ef86dd5ab48d
+- Pipeline-Parallel Prefill Optimization | angle: Examine how pipeline-parallel prefill and tuned kernel shapes accelerate prompt processing for coding agents that re-send large shared contexts. | objective: reply | score: 8.5 | sources: c2d656b3226e
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
