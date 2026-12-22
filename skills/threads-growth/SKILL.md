@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Dynamic Low-Bit MoE Quantization | angle: Explore how DynaQ-MoE assigns dynamic low-bit quantization per expert based on runtime sensitivity for high-throughput inference. | objective: share | score: 8.67 | sources: c11041bd5255
-- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work by writing Python dynamically. | objective: reply | score: 8.67 | sources: ffaa11bd3a96
-- Agentic Tool Gateway and Security | angle: Break down how managed tool gateways separate model proposals from OS-level execution to prevent credential compromise. | objective: share | score: 8.67 | sources: 71271250ed0a, c4848e38d376
-- Sub-3-Bit Storage with 8-Bit Compute | angle: Analyze how llama.cpp achieves on-load re-quantization from q2_k to q8_0 for CUDA Tensor Core execution. | objective: share | score: 8.67 | sources: 83523380b624
-- KV Cache Quantization and Token Norm Imbalance | angle: Explain how OScaR channelized rotation solves token norm imbalance in extreme INT2 KV cache compression. | objective: share | score: 8.67 | sources: 9670a72aaa24
+- Recursive Language Model Architectures | angle: Explain how native recursive language models handle long-running agentic work by writing Python dynamically. | objective: reply | score: 8.83 | sources: ffaa11bd3a96
+- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity. | objective: share | score: 8.67 | sources: a1185e55d54b
+- NVFP4 Checkpoints for LLM Serving | angle: Analyze how 4-bit floating point formats shrink model checkpoints to fit more requests into constrained GPU memory. | objective: share | score: 8.67 | sources: 495da4240ea7
 - Evaluating Coding Agents on Cloud Workloads | angle: Discuss how benchmark suites measure coding agent performance on real cloud operations like GPU model serving. | objective: reply | score: 8.5 | sources: e8ae58fa3f27
-- Semantic Router for Agent Workflows | angle: Show how ready-to-run semantic routing layers direct every agent turn to the optimal model and hardware. | objective: click | score: 8.33 | sources: d1097d2a934d
-- Production Pipeline-Parallel Prefill | angle: Review how separating prefill and decode stages on GPU nodes more than doubles input token throughput. | objective: click | score: 8.33 | sources: c2d656b3226e, d307b5edcb5a
+- Semantic Router for Agent Workflows | angle: Show how ready-to-run semantic routing layers direct every agent turn to the optimal model and hardware. | objective: click | score: 8.5 | sources: d1097d2a934d
+- Production Pipeline-Parallel Prefill | angle: Review how optimizing prefill stages on GPU nodes dramatically accelerates input token throughput for coding agents. | objective: click | score: 8.33 | sources: c2d656b3226e
+- Agent Log Sharing for Open-Source LLMs | angle: Discuss the value of uploading raw agent execution logs to accelerate public research and fine-tuning data pipelines. | objective: share | score: 8.33 | sources: hn-50996047
+- RAG Integration with Enterprise Databases | angle: Break down how direct database extensions allow executing LLM completions inside SQL-like search queries. | objective: click | score: 8.17 | sources: f69d68f72177, 4be220c1861b
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
