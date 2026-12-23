@@ -49,13 +49,13 @@ Metric-backed learning:
 
 Current ranked opportunities:
 - Recursive Language Model Architectures | angle: Explain how native looped language models share a single layer block iteratively to improve reasoning compute without inflating parameter footprint. | objective: reply | score: 8.83 | sources: 43b3c9af8971
-- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context coding sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd, 7de1ec2ca994
+- Rust Agent Harnesses with Low Cold Starts | angle: Compare the cold start latency and memory overhead of building agent harnesses in Rust versus Python and TypeScript for serverless deployments. | objective: click | score: 8.83 | sources: ab17e02d7e11
+- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context coding sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd
 - Semantic Router for Multi-Agent Workflows | angle: Demonstrate how a semantic router inspects each agent turn and directs requests to the correct model and hardware stack with ready-to-run recipes. | objective: click | score: 8.67 | sources: d1097d2a934d
-- Rust Agent Harnesses with Low Cold Starts | angle: Compare the cold start latency and memory overhead of building agent harnesses in Rust versus Python and TypeScript for serverless deployments. | objective: click | score: 8.67 | sources: ab17e02d7e11
-- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity instead of a static global floor. | objective: share | score: 8.5 | sources: a1185e55d54b
-- Universal Model Compilers for Multi-Chip Inference | angle: Review how universal model compilers map any Hugging Face model onto diverse hardware accelerators like HBM GPUs, SRAM chips, and spatial mesh processors from day zero. | objective: click | score: 8.5 | sources: 37e5b3228187
-- Rack-Scale Memory Pooling for Inference | angle: Analyze how pooling GPU memory across rack-scale domains lets replicas fetch missing model layers and cached states to scale long-context throughput. | objective: share | score: 8.5 | sources: ef86dd5ab48d
+- Activation Sparsity in Routed Experts | angle: Analyze how exploiting ReLU squared activation sparsity in routed experts speeds up decode steps without requiring retraining or pruning. | objective: share | score: 8.67 | sources: 9585339ec33a
 - Pipeline-Parallel Prefill Optimization | angle: Examine how pipeline-parallel prefill and tuned kernel shapes accelerate prompt processing for coding agents that re-send large shared contexts. | objective: reply | score: 8.5 | sources: c2d656b3226e
+- Equal-Time Prefill Scheduling for DEP Serving | angle: Explain how replacing token-budget chunking with equal-time prefill prevents fast ranks from stalling during MoE all-to-all synchronization steps. | objective: reply | score: 8.5 | sources: b1b61636a496
+- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity instead of a static global floor. | objective: share | score: 8.33 | sources: a1185e55d54b
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
