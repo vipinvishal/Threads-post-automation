@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-24 IST
+Last refreshed: 2026-12-25 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
 - Recursive Language Model Architectures | angle: Explain how native looped language models share a single layer block iteratively to improve reasoning compute without inflating parameter footprint. | objective: reply | score: 9.0 | sources: 43b3c9af8971, 2557385cb9d2
-- Rust Agent Harnesses with Low Cold Starts | angle: Compare the cold start latency and memory overhead of building agent harnesses in Rust versus Python and TypeScript for serverless deployments. | objective: click | score: 8.67 | sources: ab17e02d7e11
-- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context coding sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd, 43e691dc7df0
-- Exploiting Activation Sparsity in MoE Inference | angle: Analyze how leveraging ReLU squared activation sparsity speeds up decode steps without requiring retraining or pruning. | objective: share | score: 8.67 | sources: 9585339ec33a
-- Agentic RAG Knowledge Graphs and Wikis | angle: Demonstrate how automated Wiki generation and ontology knowledge graphs improve evidence retrieval for enterprise agents. | objective: click | score: 8.5 | sources: c03b6c1b7c75
-- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity instead of a static global floor. | objective: share | score: 8.33 | sources: a1185e55d54b
-- Tokenizer and Vision Encoder Disaggregation | angle: Analyze how moving tokenization and vision encoding to dedicated lightweight microservices eliminates redundant preprocessing in multimodal serving. | objective: share | score: 8.33 | sources: 43e691dc7df0
-- CUDA vs. Optimized Rust for GPU Kernels | angle: Examine how ordinary Rust code can rival or beat hand-optimized CUDA kernels in specific vector workloads through modern compiler passes. | objective: reply | score: 8.33 | sources: hn-51025260
+- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd, 0b84944da9e8
+- Agentic RAG with Live Web Search Workbenches | angle: Walk through the architecture of a self-correcting RAG workbench that combines local document parsing with live web search fallback. | objective: click | score: 8.67 | sources: 213d7d1c28f6, 3daa188ec21d
+- Model Context Protocol (MCP) in Agent Frameworks | angle: Examine how standardized context protocols simplify connecting external developer tools and databases to language models. | objective: click | score: 8.67 | sources: 94e67fc7e17e
+- Recursive Language Models Trained via Agent Loops | angle: Discuss how open models trained as recursive language models via persistent Python kernels and asynchronous RL alter post-training design. | objective: reply | score: 8.67 | sources: 8c43ee4bbde4
+- Rust Agent Harnesses with Low Cold Starts | angle: Compare the cold start latency and memory overhead of building agent harnesses in Rust versus Python and TypeScript for serverless deployments. | objective: click | score: 8.5 | sources: ab17e02d7e11
+- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity instead of a static global floor. | objective: share | score: 8.5 | sources: a1185e55d54b
+- Native NVFP4 Quantization on Hopper GPUs | angle: Explain how software-defined layers run native NVFP4 checkpoints on Hopper FP8 Tensor Cores without expanding or converting weights. | objective: share | score: 8.5 | sources: d231ec3cbd40
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
