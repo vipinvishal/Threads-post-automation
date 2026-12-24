@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Recursive Language Model Architectures | angle: Explain how native looped language models share a single layer block iteratively to improve reasoning compute without inflating parameter footprint. | objective: reply | score: 8.83 | sources: 43b3c9af8971
+- Recursive Language Model Architectures | angle: Explain how native looped language models share a single layer block iteratively to improve reasoning compute without inflating parameter footprint. | objective: reply | score: 9.0 | sources: 43b3c9af8971, 2557385cb9d2
 - Rust Agent Harnesses with Low Cold Starts | angle: Compare the cold start latency and memory overhead of building agent harnesses in Rust versus Python and TypeScript for serverless deployments. | objective: click | score: 8.67 | sources: ab17e02d7e11
-- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context coding sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd
+- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context coding sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd, 43e691dc7df0
+- Exploiting Activation Sparsity in MoE Inference | angle: Analyze how leveraging ReLU squared activation sparsity speeds up decode steps without requiring retraining or pruning. | objective: share | score: 8.67 | sources: 9585339ec33a
+- Agentic RAG Knowledge Graphs and Wikis | angle: Demonstrate how automated Wiki generation and ontology knowledge graphs improve evidence retrieval for enterprise agents. | objective: click | score: 8.5 | sources: c03b6c1b7c75
 - Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity instead of a static global floor. | objective: share | score: 8.33 | sources: a1185e55d54b
-- Pipeline-Parallel Prefill Optimization | angle: Examine how pipeline-parallel prefill and tuned kernel shapes accelerate prompt processing for coding agents that re-send large shared contexts. | objective: reply | score: 8.33 | sources: c2d656b3226e
-- 4-Bit Quantization and Sparse Activations | angle: Break down how sparse activation sets reduce rounding errors during 4-bit LLM quantization without sacrificing model output quality. | objective: share | score: 8.33 | sources: 645545d18695
-- Agentic RAG Knowledge Graphs and Wikis | angle: Demonstrate how automated Wiki generation and本体 (ontology) knowledge graphs improve evidence retrieval for enterprise agents. | objective: click | score: 8.33 | sources: c03b6c1b7c75
 - Tokenizer and Vision Encoder Disaggregation | angle: Analyze how moving tokenization and vision encoding to dedicated lightweight microservices eliminates redundant preprocessing in multimodal serving. | objective: share | score: 8.33 | sources: 43e691dc7df0
+- CUDA vs. Optimized Rust for GPU Kernels | angle: Examine how ordinary Rust code can rival or beat hand-optimized CUDA kernels in specific vector workloads through modern compiler passes. | objective: reply | score: 8.33 | sources: hn-51025260
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
