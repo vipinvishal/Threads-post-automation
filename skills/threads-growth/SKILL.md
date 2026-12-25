@@ -42,20 +42,14 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-25 IST
+Last refreshed: 2026-12-26 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Looped Model Architectures | angle: Explain how native looped language models like GLM-5.4 and Nvidia Dory run the middle decoder block multiple times to multiply effective depth without inflating checkpoint size. | objective: reply | score: 8.83 | sources: dafd3e436b0c, 2557385cb9d2, 0f6f5e424bb7
-- Native NVFP4 Quantization on Hopper GPUs | angle: Break down how TensorBridge and SGLang run native NVFP4 checkpoints on Hopper and Blackwell hardware using FP8 Tensor Cores without expanding weights. | objective: share | score: 8.67 | sources: d231ec3cbd40, ac2b079b6e06, 645545d18695
-- Tokenizer and Vision Encoding Disaggregation | angle: Examine Cloudflare's TEPD architecture, which disaggregates CPU tokenization and GPU vision encoding ahead of prefill to slash time-to-first-token. | objective: share | score: 8.67 | sources: 43e691dc7df0, a4d8a746b6e4
-- Recursive Language Model Training | angle: Discuss how INTELLECT-4 and similar systems are natively trained as recursive language models writing Python in persistent kernels via asynchronous RL. | objective: reply | score: 8.67 | sources: 8c43ee4bbde4
-- KV Cache Quantization Protection | angle: Explain why protecting only the first-layer keys in quantized KV caches restores math accuracy while keeping memory savings intact. | objective: share | score: 8.5 | sources: 8379ec5def55
-- Disaggregated KV Cache Memory Management | angle: Break down Atrium's disaggregated serving approach, which unifies GPU and host memory to eliminate duplication and hit near-oracle hit rates. | objective: share | score: 8.33 | sources: 0b84944da9e8
-- Local RAG Workbench Customization | angle: Walk through the architecture of local RAG workbenches that let developers swap chunking, parsing, and rerankers without framework lock-in. | objective: click | score: 8.33 | sources: 514f59ee993b, 3daa188ec21d
-- Agent Framework Abstractions | angle: Examine how modern SDKs like Vercel AI SDK 6 integrate tool loops, agent primitives, and debugging into single libraries to reduce custom scaffolding. | objective: click | score: 8.33 | sources: 94e67fc7e17e
+- Why RAG quality often fails before retrieval starts | angle: Show how document cleaning and chunk boundaries corrupt otherwise good retrieval. | objective: share | score: 6.0 | sources: evergreen fallback
+- KV-cache pressure versus GPU utilization | angle: Explain why a busy GPU can still deliver poor inference throughput. | objective: reply | score: 5.5 | sources: evergreen fallback
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
