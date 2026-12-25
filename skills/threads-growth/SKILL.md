@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Recursive Language Model Architectures | angle: Explain how native looped language models share a single layer block iteratively to improve reasoning compute without inflating parameter footprint. | objective: reply | score: 9.0 | sources: 43b3c9af8971, 2557385cb9d2
-- Disaggregated Prefill/Decode Serving | angle: Break down how disaggregating prefill and decode phases on TPU and GPU setups prevents inter-token stalls during long-context sessions. | objective: share | score: 8.67 | sources: 7fb6b2be7afd, 0b84944da9e8
-- Agentic RAG with Live Web Search Workbenches | angle: Walk through the architecture of a self-correcting RAG workbench that combines local document parsing with live web search fallback. | objective: click | score: 8.67 | sources: 213d7d1c28f6, 3daa188ec21d
-- Model Context Protocol (MCP) in Agent Frameworks | angle: Examine how standardized context protocols simplify connecting external developer tools and databases to language models. | objective: click | score: 8.67 | sources: 94e67fc7e17e
-- Recursive Language Models Trained via Agent Loops | angle: Discuss how open models trained as recursive language models via persistent Python kernels and asynchronous RL alter post-training design. | objective: reply | score: 8.67 | sources: 8c43ee4bbde4
-- Rust Agent Harnesses with Low Cold Starts | angle: Compare the cold start latency and memory overhead of building agent harnesses in Rust versus Python and TypeScript for serverless deployments. | objective: click | score: 8.5 | sources: ab17e02d7e11
-- Dynamic Low-Bit MoE Quantization | angle: Explore how dynamic quantization assigns ultra-low-bit weights per activated expert based on runtime input sensitivity instead of a static global floor. | objective: share | score: 8.5 | sources: a1185e55d54b
-- Native NVFP4 Quantization on Hopper GPUs | angle: Explain how software-defined layers run native NVFP4 checkpoints on Hopper FP8 Tensor Cores without expanding or converting weights. | objective: share | score: 8.5 | sources: d231ec3cbd40
+- Looped Model Architectures | angle: Explain how native looped language models like GLM-5.4 and Nvidia Dory run the middle decoder block multiple times to multiply effective depth without inflating checkpoint size. | objective: reply | score: 8.83 | sources: dafd3e436b0c, 2557385cb9d2, 0f6f5e424bb7
+- Native NVFP4 Quantization on Hopper GPUs | angle: Break down how TensorBridge and SGLang run native NVFP4 checkpoints on Hopper and Blackwell hardware using FP8 Tensor Cores without expanding weights. | objective: share | score: 8.67 | sources: d231ec3cbd40, ac2b079b6e06, 645545d18695
+- Tokenizer and Vision Encoding Disaggregation | angle: Examine Cloudflare's TEPD architecture, which disaggregates CPU tokenization and GPU vision encoding ahead of prefill to slash time-to-first-token. | objective: share | score: 8.67 | sources: 43e691dc7df0, a4d8a746b6e4
+- Recursive Language Model Training | angle: Discuss how INTELLECT-4 and similar systems are natively trained as recursive language models writing Python in persistent kernels via asynchronous RL. | objective: reply | score: 8.67 | sources: 8c43ee4bbde4
+- KV Cache Quantization Protection | angle: Explain why protecting only the first-layer keys in quantized KV caches restores math accuracy while keeping memory savings intact. | objective: share | score: 8.5 | sources: 8379ec5def55
+- Disaggregated KV Cache Memory Management | angle: Break down Atrium's disaggregated serving approach, which unifies GPU and host memory to eliminate duplication and hit near-oracle hit rates. | objective: share | score: 8.33 | sources: 0b84944da9e8
+- Local RAG Workbench Customization | angle: Walk through the architecture of local RAG workbenches that let developers swap chunking, parsing, and rerankers without framework lock-in. | objective: click | score: 8.33 | sources: 514f59ee993b, 3daa188ec21d
+- Agent Framework Abstractions | angle: Examine how modern SDKs like Vercel AI SDK 6 integrate tool loops, agent primitives, and debugging into single libraries to reduce custom scaffolding. | objective: click | score: 8.33 | sources: 94e67fc7e17e
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
