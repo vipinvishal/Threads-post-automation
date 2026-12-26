@@ -48,8 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Why RAG quality often fails before retrieval starts | angle: Show how document cleaning and chunk boundaries corrupt otherwise good retrieval. | objective: share | score: 6.0 | sources: evergreen fallback
-- KV-cache pressure versus GPU utilization | angle: Explain why a busy GPU can still deliver poor inference throughput. | objective: reply | score: 5.5 | sources: evergreen fallback
+- Cross-Layer KV Cache Compression | angle: Break down how compressing tokens into a 2 KB int4 code retains 98.8% exact BF16 accuracy while scaling concurrency. | objective: reply | score: 8.67 | sources: f60471901607
+- Nvidia Dory2.0 Looped Layers | angle: Analyze how reusing middle layer blocks up to four times adds compute depth without increasing model parameter count. | objective: reply | score: 8.67 | sources: 0f6f5e424bb7
+- Ollama Local Coding Agent Runtime | angle: Walk through using the experimental agent runner inside local ollama CLI without standalone wrappers. | objective: click | score: 8.33 | sources: f4a18dc30cda
+- KeepL0 First-Layer KV Cache Protection | angle: Explain why protecting first-layer keys preserves quantized cache accuracy better than protecting last-layer keys. | objective: share | score: 8.33 | sources: 8379ec5def55
+- Agentic Hybrid RAG Architecture | angle: Provide a blueprint for local RAG pipelines that combine BM25, vector search, and self-evaluating agent loops. | objective: share | score: 8.33 | sources: 87cce29b0a0a, 3daa188ec21d
+- Cloudflare TEPD Disaggregation | angle: Explain how separating CPU tokenization and vision encoding from prefill-decode cuts first-token latency in multimodal serving. | objective: share | score: 8.17 | sources: ee2b36422f2d, 43e691dc7df0
+- Anthropic Opus 5.6 Rule Paranoia | angle: Discuss the production trade-offs when frontier models develop extreme rigidity around guardrails and rule adherence. | objective: reply | score: 8.17 | sources: hn-51053188
+- TensorBridge NVFP4 on Hopper | angle: Examine how serving native NVFP4 checkpoints using FP8 Tensor Cores without weight expansion works in practice. | objective: reply | score: 8.0 | sources: d231ec3cbd40
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
