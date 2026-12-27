@@ -48,8 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Why RAG quality often fails before retrieval starts | angle: Show how document cleaning and chunk boundaries corrupt otherwise good retrieval. | objective: share | score: 6.0 | sources: evergreen fallback
-- KV-cache pressure versus GPU utilization | angle: Explain why a busy GPU can still deliver poor inference throughput. | objective: reply | score: 5.5 | sources: evergreen fallback
+- Cloudflare Infire vs SGLang inference speed | angle: Explain why Cloudflare's open-source Infire engine achieves faster prefill and decode than SGLang on H200 GPUs. | objective: share | score: 8.5 | sources: d347b3bf31f9
+- FlashCUA open-source computer use | angle: Analyze how CMU's FlashCUA uses NVFP4 and fused megakernels to run GUI agents twice as fast as proprietary alternatives. | objective: click | score: 8.5 | sources: 38da9e5edf10
+- GLM-5.4 looped transformer architecture | angle: Break down how GLM-5.4 stores 78 layers and runs 106 layers of compute using a looped execution graph. | objective: share | score: 8.5 | sources: bc2c9c515e18
+- NVIDIA Dory2.0 looped model architecture | angle: Break down how Dory2.0's shared recurrent middle blocks let you scale per-token compute without switching model checkpoints. | objective: reply | score: 8.33 | sources: 9d94aa2197a7
+- Nvidia PRQ 1-bit weight compression | angle: Explore how Nvidia's upcoming PRQ format achieves 1.0625 bits per weight for local model inference. | objective: reply | score: 8.33 | sources: 13271b808b90
+- Xiaohongshu ExFold MoE acceleration framework | angle: Break down how ExFold folds non-executed expert outputs into routing weights to accelerate MoE prefill and decode. | objective: share | score: 8.33 | sources: 235a9c56d441
+- OScaR KV cache extreme compression | angle: Examine how addressing Token Norm Imbalance enables 2-bit INT2 KV cache quantization without degrading model accuracy. | objective: reply | score: 8.33 | sources: 9670a72aaa24
+- Cloudflare TEPD Disaggregation | angle: Analyze how tokenize-encode-prefill-decode disaggregation cuts p95 first-token latency in multimodal serverless inference. | objective: share | score: 8.33 | sources: ee2b36422f2d
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
