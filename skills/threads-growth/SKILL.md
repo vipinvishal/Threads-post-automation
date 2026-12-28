@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- NVIDIA Dory2.0 looped model architecture | angle: Break down how Dory2.0's shared recurrent middle blocks let you scale per-token compute dynamically without switching checkpoints. | objective: reply | score: 8.67 | sources: 9d94aa2197a7
+- NVIDIA Dory2.0 looped model architecture | angle: Break down how Dory2.0's shared recurrent middle blocks let you scale per-token compute dynamically without switching checkpoints. | objective: reply | score: 8.83 | sources: 9d94aa2197a7
 - Cloudflare Infire vs SGLang inference speed | angle: Explain why Cloudflare's open-source Rust Infire engine achieves faster prefill and decode than SGLang on H200 GPUs. | objective: share | score: 8.67 | sources: d347b3bf31f9
-- Xiaohongshu ExFold MoE acceleration framework | angle: Break down how ExFold folds non-executed expert outputs into routing weights to accelerate MoE prefill and decode without retraining. | objective: share | score: 8.67 | sources: 235a9c56d441
-- OpenAI GPT-Ada low-level chip code generation | angle: Examine how GPT-Ada generates low-level kernel code for both NVIDIA and AMD chips, challenging CUDA's software moat. | objective: reply | score: 8.67 | sources: c0a5cb9df523
-- Nvidia PRQ 1-bit weight compression | angle: Explore how Nvidia's upcoming PRQ format achieves 1.0625 bits per weight for local model inference. | objective: reply | score: 8.5 | sources: 13271b808b90
-- Magnitude Elastic Quants for Qwen4 35B | angle: Break down how nested EQ1-EQ4 quantizations slash Qwen4 35B memory footprints down to 6.5-19.2 GB while boosting benchmarks. | objective: click | score: 8.5 | sources: c955bbfe2feb
-- MARS whole-stack LLM cost optimization | angle: Explain why tuning engine settings on a fixed stack fails, and how searching instances, frameworks, and precision cuts costs by 20%. | objective: click | score: 8.5 | sources: f609dd60849e
-- TensorBridge Hopper 4-bit LLM serving | angle: Examine how TensorBridge creates FP8 operands from NVFP4 weights in registers right before matrix multiplication on Hopper GPUs. | objective: share | score: 8.33 | sources: ae05b9424984
+- MARS whole-stack LLM cost optimization | angle: Explain why tuning engine settings on a fixed stack fails, and how searching instances, frameworks, and precision cuts costs by 20%. | objective: click | score: 8.67 | sources: f609dd60849e
+- Nvidia PRQ 1-bit weight compression | angle: Explore how Nvidia's upcoming PRQ format achieves 1.0625 bits per weight for local model inference. | objective: reply | score: 8.67 | sources: 13271b808b90
+- KVBits method for LLM memory cache reduction | angle: Break down how compressing all layers' keys and values into a shared int4 code drastically cuts memory consumption during long contexts. | objective: share | score: 8.67 | sources: 2bc300ee3a41
+- OScaR token norm imbalance fix for low-bit quantization | angle: Explain how solving 'Token Norm Imbalance' lets extreme 2-bit quantization retain model intelligence without heavy performance drop. | objective: reply | score: 8.5 | sources: 9670a72aaa24
+- Causal Memory vs Flat Vector RAG for AI Agents | angle: Show why flat vector RAG fails when facts change over time, and how causal memory structures prevent stale overrides. | objective: click | score: 8.5 | sources: fef812ad19fe
+- Ling-3.3-flash model architecture and MoE efficiency | angle: Analyze how Ant Group's Ling-3.3-flash achieves up to 2.75x throughput gains at the same active parameter scale using native multimodal MoE. | objective: share | score: 8.33 | sources: 5c4c77526a54
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
