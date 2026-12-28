@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-28 IST
+Last refreshed: 2026-12-29 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- NVIDIA Dory2.0 looped model architecture | angle: Break down how Dory2.0's shared recurrent middle blocks let you scale per-token compute dynamically without switching checkpoints. | objective: reply | score: 8.83 | sources: 9d94aa2197a7
-- Cloudflare Infire vs SGLang inference speed | angle: Explain why Cloudflare's open-source Rust Infire engine achieves faster prefill and decode than SGLang on H200 GPUs. | objective: share | score: 8.67 | sources: d347b3bf31f9
-- MARS whole-stack LLM cost optimization | angle: Explain why tuning engine settings on a fixed stack fails, and how searching instances, frameworks, and precision cuts costs by 20%. | objective: click | score: 8.67 | sources: f609dd60849e
-- Nvidia PRQ 1-bit weight compression | angle: Explore how Nvidia's upcoming PRQ format achieves 1.0625 bits per weight for local model inference. | objective: reply | score: 8.67 | sources: 13271b808b90
 - KVBits method for LLM memory cache reduction | angle: Break down how compressing all layers' keys and values into a shared int4 code drastically cuts memory consumption during long contexts. | objective: share | score: 8.67 | sources: 2bc300ee3a41
-- OScaR token norm imbalance fix for low-bit quantization | angle: Explain how solving 'Token Norm Imbalance' lets extreme 2-bit quantization retain model intelligence without heavy performance drop. | objective: reply | score: 8.5 | sources: 9670a72aaa24
-- Causal Memory vs Flat Vector RAG for AI Agents | angle: Show why flat vector RAG fails when facts change over time, and how causal memory structures prevent stale overrides. | objective: click | score: 8.5 | sources: fef812ad19fe
-- Ling-3.3-flash model architecture and MoE efficiency | angle: Analyze how Ant Group's Ling-3.3-flash achieves up to 2.75x throughput gains at the same active parameter scale using native multimodal MoE. | objective: share | score: 8.33 | sources: 5c4c77526a54
+- Nvidia PRQ 1-bit weight compression | angle: Explore how Nvidia's upcoming PRQ format achieves 1.0625 bits per weight for local model inference. | objective: reply | score: 8.67 | sources: 13271b808b90
+- OScaR token norm imbalance fix for low-bit quantization | angle: Explain how solving 'Token Norm Imbalance' lets extreme quantization retain model intelligence without heavy performance drop. | objective: reply | score: 8.5 | sources: 9670a72aaa24
+- Claude Desktop hidden system checks controversy | angle: Discuss the system reliability and security implications of desktop AI tools running unannounced local checks. | objective: reply | score: 8.5 | sources: hn-51080837, hn-51092266
+- PHP-LLM local model runtime package | angle: Explain how running a 0.5B model directly inside shared PHP hosting works without Python or Docker dependencies. | objective: share | score: 8.33 | sources: 8260e4875382
+- Mistral AI credential rotation after sandbox breach | angle: Highlight the security risks of sandbox environments and why routine credential rotation is mandatory for AI devs. | objective: click | score: 8.33 | sources: hn-51091536
+- GLM-5.3 on AMD Instinct MI300X optimization | angle: Break down how custom serving engines deliver 4x higher revenue per GPU-hour compared to stock SGLang. | objective: click | score: 8.17 | sources: 4289950144ae
+- Ling-3.3-flash model architecture and MoE efficiency | angle: Analyze how Ant Group's Ling-3.3-flash achieves up to 2.75x throughput gains at the same active parameter scale using native multimodal MoE. | objective: share | score: 8.17 | sources: 5c4c77526a54
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
