@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- KVBits method for LLM memory cache reduction | angle: Break down how compressing all layers' keys and values into a shared int4 code drastically cuts memory consumption during long contexts. | objective: share | score: 8.67 | sources: 2bc300ee3a41
-- Nvidia PRQ 1-bit weight compression | angle: Explore how Nvidia's upcoming PRQ format achieves 1.0625 bits per weight for local model inference. | objective: reply | score: 8.67 | sources: 13271b808b90
-- OScaR token norm imbalance fix for low-bit quantization | angle: Explain how solving 'Token Norm Imbalance' lets extreme quantization retain model intelligence without heavy performance drop. | objective: reply | score: 8.5 | sources: 9670a72aaa24
-- Claude Desktop hidden system checks controversy | angle: Discuss the system reliability and security implications of desktop AI tools running unannounced local checks. | objective: reply | score: 8.5 | sources: hn-51080837, hn-51092266
-- PHP-LLM local model runtime package | angle: Explain how running a 0.5B model directly inside shared PHP hosting works without Python or Docker dependencies. | objective: share | score: 8.33 | sources: 8260e4875382
-- Mistral AI credential rotation after sandbox breach | angle: Highlight the security risks of sandbox environments and why routine credential rotation is mandatory for AI devs. | objective: click | score: 8.33 | sources: hn-51091536
-- GLM-5.3 on AMD Instinct MI300X optimization | angle: Break down how custom serving engines deliver 4x higher revenue per GPU-hour compared to stock SGLang. | objective: click | score: 8.17 | sources: 4289950144ae
-- Ling-3.3-flash model architecture and MoE efficiency | angle: Analyze how Ant Group's Ling-3.3-flash achieves up to 2.75x throughput gains at the same active parameter scale using native multimodal MoE. | objective: share | score: 8.17 | sources: 5c4c77526a54
+- Chiplet-Aware vLLM Serving | angle: Explain why standard monolithic LLM serving stacks fail on chiplet GPUs like the AMD MI300X, and how chiplet-aware vLLM achieves 5.08x throughput. | objective: share | score: 8.67 | sources: 7d96d0da1226
+- Duet LLM Decoding Architecture | angle: Break down how Duke and Meta's Duet framework separates compute-bound shared-weight FC layers from memory-bound private-KV attention to slash batching costs. | objective: share | score: 8.5 | sources: 6abf4f16f050
+- Chiral 3.5-bit Quantization | angle: Review the Chiral 3.5-bit weight format and microarchitecture, comparing its perplexity and SIMT kernel speed against MXFP4. | objective: share | score: 8.5 | sources: da22a8155f35
+- Basil 1B Block Diffusion Reasoning | angle: Analyze how Rhine AI Lab's Basil 1B block diffusion model matches 8B reasoning benchmarks at extreme token speeds. | objective: share | score: 8.5 | sources: f7f0ce0c569b
+- Knowledge Bases for AI Coding Agents | angle: Explain why standard documentation fails coding agents and how symbol-linked open-source knowledge bases like ClickHouse Loom prevent hallucinated API calls. | objective: share | score: 8.5 | sources: ab312bade8ce
+- GPT-Ada and the CUDA Software Moat | angle: Examine how OpenAI's GPT-Ada model writes low-level hardware kernels for both NVIDIA and AMD chips, challenging CUDA's long-standing software dominance. | objective: reply | score: 8.33 | sources: c0a5cb9df523
+- MAGI-2 Open MoE Diffusion Model | angle: Examine how Day-0 support in SGLang Diffusion enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.17 | sources: 16d4d4fb3827, dfabafddde4f
+- Claude Desktop Device Check Controversy | angle: Discuss the software reliability, privacy, and security implications of desktop AI clients running unannounced local hardware integrity checks. | objective: reply | score: 8.17 | sources: hn-51093851, hn-51097445
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
