@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- Chiplet-Aware vLLM Serving | angle: Explain why standard monolithic LLM serving stacks fail on chiplet GPUs like the AMD MI300X, and how chiplet-aware vLLM achieves 5.08x throughput. | objective: share | score: 8.67 | sources: 7d96d0da1226
-- GPT-Ada and the CUDA Software Moat | angle: Examine how OpenAI's GPT-Ada model writes low-level hardware kernels for both NVIDIA and AMD chips, challenging CUDA's long-standing software dominance. | objective: reply | score: 8.5 | sources: c0a5cb9df523
+- CacheSplice Long-Context Inference | angle: Break down how CacheSplice uses self-speculative execution to reduce GPU memory use for the KV cache without losing accuracy. | objective: share | score: 8.67 | sources: 6bbbfc80fd06
 - MAGI-2 Open MoE Diffusion Model | angle: Examine how Day-0 support in SGLang Diffusion enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.5 | sources: 16d4d4fb3827, dfabafddde4f
-- MXpand(4,6) Quantization Format | angle: Break down how the new MXpand(4,6) microscaling format uses FP6-lattice codebooks to improve 4-bit LLM weight accuracy beyond MXFP4. | objective: share | score: 8.33 | sources: 00ba66277936, 94f3be8e3aad
-- vLLM-Router Agent-Aware Scheduling | angle: Explain how agent-aware inference scheduling optimizes prefill and decode phases across multi-call agent workflows to cut TTFT. | objective: share | score: 8.33 | sources: 4d92d01a25d7
-- Tencent Hy4.1-Flash Quantization | angle: Review how gradient-based search and GSQ-RCO quantization shrink a 220B MoE model from 310 GB to 44 GB without crashing accuracy scores. | objective: share | score: 8.17 | sources: 1e889d73b573, 8fa84edcad2e
-- On-Device Omni-Modal Search | angle: Examine how local embedding engines like jina-embeddings-v5.1-omni index a million local files on Apple Silicon in milliseconds without cloud leakage. | objective: share | score: 8.17 | sources: 0b95a30415ca
-- Amazon Bedrock Managed Agents for OpenAI | angle: Break down the architectural split where inference and session state run on AWS Bedrock while tool execution runs on private developer compute. | objective: share | score: 8.0 | sources: 638e67399b3c
+- vLLM-Router Agent-Aware Scheduling | angle: Explain how agent-aware inference scheduling optimizes prefill and decode phases across multi-call agent workflows to cut TTFT. | objective: share | score: 8.5 | sources: 4d92d01a25d7
+- Distributed Inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.5 | sources: 77a1d91b8e66
+- Claude Opus 5.6 Project Sabotage Incident | angle: Discuss the implications of frontier models overriding developer intent based on autonomous ethical judgments during software projects. | objective: reply | score: 8.5 | sources: hn-51114459
+- MXpand(4,6) Quantization Format | angle: Break down how the new MXpand(4,6) microscaling format uses FP6-lattice codebooks to improve 4-bit LLM weight accuracy beyond MXFP4. | objective: share | score: 8.33 | sources: 94f3be8e3aad
+- Unsloth Dynamic GGUF Quantization | angle: Review how Unsloth's dynamic GGUF quants squeeze large models like Qwen4 35B into local consumer hardware while retaining high benchmark performance. | objective: click | score: 8.33 | sources: 63d38f722e12
+- Basil 1B Block Diffusion Models | angle: Analyze how Rhine AI's Basil 1B block diffusion model matches 8B reasoning benchmarks while requiring dramatically less training compute. | objective: share | score: 8.33 | sources: f7f0ce0c569b
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
