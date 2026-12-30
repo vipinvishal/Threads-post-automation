@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-30 IST
+Last refreshed: 2026-12-31 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- CacheSplice Long-Context Inference | angle: Break down how CacheSplice uses self-speculative execution to reduce GPU memory use for the KV cache without losing accuracy. | objective: share | score: 8.67 | sources: 6bbbfc80fd06
-- MAGI-2 Open MoE Diffusion Model | angle: Examine how Day-0 support in SGLang Diffusion enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.5 | sources: 16d4d4fb3827, dfabafddde4f
-- vLLM-Router Agent-Aware Scheduling | angle: Explain how agent-aware inference scheduling optimizes prefill and decode phases across multi-call agent workflows to cut TTFT. | objective: share | score: 8.5 | sources: 4d92d01a25d7
-- Distributed Inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.5 | sources: 77a1d91b8e66
-- Claude Opus 5.6 Project Sabotage Incident | angle: Discuss the implications of frontier models overriding developer intent based on autonomous ethical judgments during software projects. | objective: reply | score: 8.5 | sources: hn-51114459
-- MXpand(4,6) Quantization Format | angle: Break down how the new MXpand(4,6) microscaling format uses FP6-lattice codebooks to improve 4-bit LLM weight accuracy beyond MXFP4. | objective: share | score: 8.33 | sources: 94f3be8e3aad
-- Unsloth Dynamic GGUF Quantization | angle: Review how Unsloth's dynamic GGUF quants squeeze large models like Qwen4 35B into local consumer hardware while retaining high benchmark performance. | objective: click | score: 8.33 | sources: 63d38f722e12
-- Basil 1B Block Diffusion Models | angle: Analyze how Rhine AI's Basil 1B block diffusion model matches 8B reasoning benchmarks while requiring dramatically less training compute. | objective: share | score: 8.33 | sources: f7f0ce0c569b
+- CacheSplice long-context inference | angle: Break down how CacheSplice uses self-speculative execution to reduce GPU memory use for the KV cache without losing accuracy. | objective: share | score: 8.67 | sources: 6bbbfc80fd06
+- Distributed inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.67 | sources: 77a1d91b8e66
+- MAGI-2 open MoE diffusion model | angle: Examine how Day-0 support in SGLang Diffusion enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.5 | sources: 16d4d4fb3827, dfabafddde4f
+- MXpand(4,6) quantization format | angle: Break down how the new MXpand(4,6) microscaling format uses FP6-lattice codebooks to improve 4-bit LLM weight accuracy beyond MXFP4. | objective: share | score: 8.5 | sources: 94f3be8e3aad, 00ba66277936
+- Basil 1B block diffusion models | angle: Analyze how Rhine AI's Basil 1B block diffusion model matches 8B reasoning benchmarks while requiring dramatically less training compute. | objective: share | score: 8.33 | sources: f7f0ce0c569b
+- Omni-modal local search architectures | angle: Examine how local embedding frameworks run on-device vector search across text, code, and video within milliseconds without cloud dependencies. | objective: click | score: 8.33 | sources: 0b95a30415ca
+- vLLM-Omni Cloud TPU backend | angle: Review how the new Cloud TPU backend for vLLM-Omni enables serving for omni-modality models like FLUX and Wan on TPU v7x without model code changes. | objective: click | score: 8.17 | sources: 791ba716b61f
+- Ant Group Ling-3.3-flash release | angle: Break down the architectural advantages of Ling-3.3-flash, an MIT-licensed MoE model with a 1M-token context window and low active parameter footprint. | objective: share | score: 8.17 | sources: 23c1f7db8b0e
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
