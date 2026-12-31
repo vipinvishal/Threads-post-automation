@@ -49,13 +49,13 @@ Metric-backed learning:
 
 Current ranked opportunities:
 - CacheSplice long-context inference | angle: Break down how CacheSplice uses self-speculative execution to reduce GPU memory use for the KV cache without losing accuracy. | objective: share | score: 8.67 | sources: 6bbbfc80fd06
-- Distributed inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.67 | sources: 77a1d91b8e66
+- Distributed inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.5 | sources: 77a1d91b8e66
 - MAGI-2 open MoE diffusion model | angle: Examine how Day-0 support in SGLang Diffusion enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.5 | sources: 16d4d4fb3827, dfabafddde4f
-- MXpand(4,6) quantization format | angle: Break down how the new MXpand(4,6) microscaling format uses FP6-lattice codebooks to improve 4-bit LLM weight accuracy beyond MXFP4. | objective: share | score: 8.5 | sources: 94f3be8e3aad, 00ba66277936
-- Basil 1B block diffusion models | angle: Analyze how Rhine AI's Basil 1B block diffusion model matches 8B reasoning benchmarks while requiring dramatically less training compute. | objective: share | score: 8.33 | sources: f7f0ce0c569b
+- MXpand(4,6) quantization format | angle: Break down how the new MXpand(4,6) microscaling format uses FP6-lattice codebooks to improve 4-bit LLM weight accuracy beyond MXFP4. | objective: share | score: 8.33 | sources: 94f3be8e3aad
 - Omni-modal local search architectures | angle: Examine how local embedding frameworks run on-device vector search across text, code, and video within milliseconds without cloud dependencies. | objective: click | score: 8.33 | sources: 0b95a30415ca
-- vLLM-Omni Cloud TPU backend | angle: Review how the new Cloud TPU backend for vLLM-Omni enables serving for omni-modality models like FLUX and Wan on TPU v7x without model code changes. | objective: click | score: 8.17 | sources: 791ba716b61f
-- Ant Group Ling-3.3-flash release | angle: Break down the architectural advantages of Ling-3.3-flash, an MIT-licensed MoE model with a 1M-token context window and low active parameter footprint. | objective: share | score: 8.17 | sources: 23c1f7db8b0e
+- NVIDIA Dory 2.0 per-prompt reasoning depth | angle: Analyze how Dory 2.0 allows developers to control reasoning passes per request without deploying multiple model weights. | objective: click | score: 8.33 | sources: 46d92f166a50
+- BaseQuant quantisation fidelity | angle: Explain how BaseQuant cuts quantised LLM divergence by up to 81% on medium-size evaluations compared to standard reference methods. | objective: share | score: 8.17 | sources: 8892bfaf3263
+- Octave KV 3-bit cache optimization | angle: Explore how Octave KV enables higher user concurrency in long-context sessions on AMD Instinct GPUs using a 3-bit KV cache. | objective: share | score: 8.17 | sources: 8e2def14f827
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
