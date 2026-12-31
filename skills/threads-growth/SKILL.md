@@ -42,20 +42,20 @@ Only the section between the managed markers may be updated automatically. Perma
 <!-- DAILY_INTELLIGENCE_START -->
 ## Daily intelligence (managed automatically)
 
-Last refreshed: 2026-12-31 IST
+Last refreshed: 2027-01-01 IST
 
 Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- CacheSplice long-context inference | angle: Break down how CacheSplice uses self-speculative execution to reduce GPU memory use for the KV cache without losing accuracy. | objective: share | score: 8.67 | sources: 6bbbfc80fd06
-- Distributed inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.5 | sources: 77a1d91b8e66
-- MAGI-2 open MoE diffusion model | angle: Examine how Day-0 support in SGLang Diffusion enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.5 | sources: 16d4d4fb3827, dfabafddde4f
-- MXpand(4,6) quantization format | angle: Break down how the new MXpand(4,6) microscaling format uses FP6-lattice codebooks to improve 4-bit LLM weight accuracy beyond MXFP4. | objective: share | score: 8.33 | sources: 94f3be8e3aad
-- Omni-modal local search architectures | angle: Examine how local embedding frameworks run on-device vector search across text, code, and video within milliseconds without cloud dependencies. | objective: click | score: 8.33 | sources: 0b95a30415ca
-- NVIDIA Dory 2.0 per-prompt reasoning depth | angle: Analyze how Dory 2.0 allows developers to control reasoning passes per request without deploying multiple model weights. | objective: click | score: 8.33 | sources: 46d92f166a50
-- BaseQuant quantisation fidelity | angle: Explain how BaseQuant cuts quantised LLM divergence by up to 81% on medium-size evaluations compared to standard reference methods. | objective: share | score: 8.17 | sources: 8892bfaf3263
-- Octave KV 3-bit cache optimization | angle: Explore how Octave KV enables higher user concurrency in long-context sessions on AMD Instinct GPUs using a 3-bit KV cache. | objective: share | score: 8.17 | sources: 8e2def14f827
+- CacheSplice Long-Context Inference | angle: Break down how CacheSplice uses self-speculative execution to reduce GPU memory use for the KV cache without losing accuracy. | objective: share | score: 8.67 | sources: 6bbbfc80fd06
+- Distributed Inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.5 | sources: 77a1d91b8e66
+- MAGI-2 Open MoE Diffusion Model | angle: Examine how Day-0 support in vLLM-Omni enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.5 | sources: 16d4d4fb3827
+- BaseQuant Quantisation Fidelity | angle: Explain how BaseQuant cuts quantised LLM divergence by up to 81% on medium-size evaluations compared to standard reference methods. | objective: share | score: 8.33 | sources: 8892bfaf3263
+- Omni-Modal Local Search Architectures | angle: Examine how local embedding frameworks run on-device vector search across text, code, and video within milliseconds without cloud dependencies. | objective: click | score: 8.33 | sources: 0b95a30415ca
+- Octave KV 3-bit Cache Optimization | angle: Explore how Octave KV enables higher user concurrency in long-context sessions on AMD Instinct GPUs using a 3-bit KV cache. | objective: share | score: 8.17 | sources: 8e2def14f827
+- Diffusion Language Model Quantization | angle: Map out the memory versus accuracy trade-offs when applying post-training quantization to diffusion large language models. | objective: share | score: 8.0 | sources: 3557cf658c53
+- AMD MI350X MoE Inference Acceleration | angle: Break down how hardware-native Triton extensions (TLX) improve time per output token on massive open-weights MoE models. | objective: share | score: 8.0 | sources: c15b97d7f7ce
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
