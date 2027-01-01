@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- CacheSplice Long-Context Inference | angle: Break down how CacheSplice uses self-speculative execution to reduce GPU memory use for the KV cache without losing accuracy. | objective: share | score: 8.67 | sources: 6bbbfc80fd06
 - Distributed Inference with llm-d | angle: Explore how the CNCF Sandbox project llm-d handles cache-aware routing and tiered KV caching across mixed fleets of TPUs and GPUs. | objective: share | score: 8.5 | sources: 77a1d91b8e66
-- MAGI-2 Open MoE Diffusion Model | angle: Examine how Day-0 support in vLLM-Omni enables self-hosted 482B video-audio generation at a fraction of closed API costs. | objective: click | score: 8.5 | sources: 16d4d4fb3827
-- BaseQuant Quantisation Fidelity | angle: Explain how BaseQuant cuts quantised LLM divergence by up to 81% on medium-size evaluations compared to standard reference methods. | objective: share | score: 8.33 | sources: 8892bfaf3263
-- Omni-Modal Local Search Architectures | angle: Examine how local embedding frameworks run on-device vector search across text, code, and video within milliseconds without cloud dependencies. | objective: click | score: 8.33 | sources: 0b95a30415ca
+- Hy4.1-flash GGUF Quantization | angle: Examine how post-training quantization cuts a 220B MoE model down to fit local hardware while retaining benchmark accuracy. | objective: click | score: 8.5 | sources: 856f695909cd
+- AMD MI350X MoE Inference Acceleration | angle: Break down how hardware-native Triton extensions (TLX) improve time per output token on massive open-weights MoE models. | objective: share | score: 8.33 | sources: c15b97d7f7ce
+- NVIDIA Dory 2.0 Per-Prompt Reasoning Depth | angle: Analyze how sharing weight layers across variable reasoning loops lets developers control compute depth per request without deploying multiple models. | objective: share | score: 8.33 | sources: 46d92f166a50
 - Octave KV 3-bit Cache Optimization | angle: Explore how Octave KV enables higher user concurrency in long-context sessions on AMD Instinct GPUs using a 3-bit KV cache. | objective: share | score: 8.17 | sources: 8e2def14f827
-- Diffusion Language Model Quantization | angle: Map out the memory versus accuracy trade-offs when applying post-training quantization to diffusion large language models. | objective: share | score: 8.0 | sources: 3557cf658c53
-- AMD MI350X MoE Inference Acceleration | angle: Break down how hardware-native Triton extensions (TLX) improve time per output token on massive open-weights MoE models. | objective: share | score: 8.0 | sources: c15b97d7f7ce
+- NVIDIA Dynamo 1.8 Sidecar Architecture | angle: Break down how separating inference control logic via a Rust sidecar improves throughput without modifying the base vLLM or SGLang container. | objective: share | score: 8.17 | sources: dfe09b625e7c
+- Google SpannerCG Code Graph for Coding Agents | angle: Examine how queryable code graphs reduce token overhead for coding agents compared to raw file searches. | objective: click | score: 8.17 | sources: 954997918272
+- River-1-Base Open-Weight Model Launch | angle: Examine the architecture and training implications of massive open-weight models entering the ecosystem. | objective: reply | score: 8.0 | sources: hn-51136885
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
