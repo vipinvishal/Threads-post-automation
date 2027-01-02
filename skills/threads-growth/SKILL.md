@@ -48,14 +48,14 @@ Metric-backed learning:
 - Not enough completed insight snapshots yet; keep strategy exploratory.
 
 Current ranked opportunities:
-- NVIDIA Dory 2.0 Per-Prompt Reasoning Depth | angle: Analyze how sharing weight layers across variable reasoning loops lets developers control compute depth per request without deploying multiple models. | objective: share | score: 8.67 | sources: 46d92f166a50
 - AMD MI350X MoE Inference Acceleration | angle: Break down how hardware-native Triton extensions (TLX) improve time per output token on massive open-weights MoE models. | objective: share | score: 8.5 | sources: c15b97d7f7ce
-- Cube Sandbox Persistent Agent Workspaces | angle: Analyze how microVM-based isolation using RustVMM and KVM protects host infrastructure during autonomous AI agent execution. | objective: share | score: 8.33 | sources: 931ad0caf8ee
-- Octave KV 3-bit Cache Optimization | angle: Explore how Octave KV enables higher user concurrency in long-context sessions on AMD Instinct GPUs using a 3-bit KV cache. | objective: share | score: 8.17 | sources: 8e2def14f827
-- River-1-Base Open-Weight Model Launch | angle: Examine the architecture and training implications of massive open-weight models entering the ecosystem. | objective: reply | score: 8.17 | sources: hn-51136885, c9957a1b2436
-- Local-First RAG with Inspectable Citations | angle: Discuss architectural patterns for building privacy-first RAG systems that process local documents without third-party cloud APIs. | objective: click | score: 8.17 | sources: e883b5cc9545
-- TensorBridge Microscaled FP4 to FP8 Weight Conversion | angle: Break down how bridging FP4 weights to FP8 speeds up inference while maintaining zero-shot accuracy. | objective: share | score: 8.17 | sources: e54f3b87454b
-- DeerFlow 2.0 Super Agent Framework | angle: Examine the architecture of long-horizon agent runtimes that orchestrate sub-agents, memory, and sandboxed execution. | objective: share | score: 8.17 | sources: 918c439e45cd
+- River-1-Base Open-Weight Model Architecture | angle: Examine the mixture-of-experts architecture and compute allocation of the 2.66-trillion-parameter River-1-Base open model. | objective: reply | score: 8.5 | sources: hn-51136885, c9957a1b2436
+- Looped Transformer Mixture-of-Experts | angle: Break down how layer looping in models like GLM-5.4 and Neo-Flash achieves greater effective depth from shared weights. | objective: share | score: 8.5 | sources: 24c19364e639, 64a7f05c3656
+- Octave KV 3-bit Cache Optimization | angle: Explore how Octave KV enables higher user concurrency in long-context sessions on AMD Instinct GPUs using a 3-bit KV cache. | objective: share | score: 8.33 | sources: 2264c6e1db5a
+- Cube Sandbox Persistent Agent Workspaces | angle: Analyze how microVM-based isolation using RustVMM and KVM protects host infrastructure during autonomous AI agent execution. | objective: share | score: 8.17 | sources: f91e45f068d7
+- llama.cpp 1.3 Persistent Disk Prompt Cache | angle: Explain how on-disk prompt caching in local inference servers reduces cold-start latency for repeated long-context prompts. | objective: click | score: 8.17 | sources: cc983f6f6800
+- vLLM Unified-Memory Agent Density | angle: Examine how elastic unified-memory layers replace static host KV-cache pools to double local agent concurrency. | objective: share | score: 8.17 | sources: 9a940999f05b
+- Avoid AI Vendor Lock-In | angle: Discuss architectural patterns and open-source tools developers use to prevent proprietary platform lock-in. | objective: reply | score: 8.17 | sources: hn-51147014
 
 Daily data is advisory. Re-check cited source evidence before publishing any claim.
 <!-- DAILY_INTELLIGENCE_END -->
